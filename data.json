@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 09:59:37",
+ "updated": "2026-11-30 10:00:46",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
@@ -11,14 +11,14 @@
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63847.6,
-   "chg_pts": 806.7,
-   "chg_pct": 1.28
+   "ltp": 63882.65,
+   "chg_pts": 841.75,
+   "chg_pct": 1.34
   },
   {
    "name": "SENSEX",
-   "ltp": 84037.35,
-   "chg_pts": 698.09,
+   "ltp": 84038.6,
+   "chg_pts": 699.34,
    "chg_pct": 0.84
   },
   {
@@ -29,35 +29,35 @@
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7834,
-   "chg_pts": 101,
-   "chg_pct": 1.31
+   "ltp": 7831,
+   "chg_pts": 98,
+   "chg_pct": 1.27
   },
   {
    "name": "GOLD",
-   "ltp": 125409,
-   "chg_pts": 211,
-   "chg_pct": 0.17
+   "ltp": 125480,
+   "chg_pts": 282,
+   "chg_pct": 0.23
   },
   {
    "name": "SILVER",
-   "ltp": 153750,
-   "chg_pts": 1428,
-   "chg_pct": 0.94
+   "ltp": 153771,
+   "chg_pts": 1449,
+   "chg_pct": 0.95
   }
  ],
  "oc": {
-  "spot": 25810.6,
+  "spot": 25806.7,
   "expiry": "2026-12-01",
   "res_strike": 26000.0,
-  "res_oi": 22565075,
-  "res_pct": 0.73,
+  "res_oi": 22480900,
+  "res_pct": 0.75,
   "sup_strike": 25800.0,
-  "sup_oi": 18516355,
-  "sup_pct": 0.04,
+  "sup_oi": 18613985,
+  "sup_pct": 0.03,
   "max_pain": 25800.0,
-  "mp_pct": -0.04,
-  "pcr": 0.781,
+  "mp_pct": -0.03,
+  "pcr": 0.778,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -165,32 +165,39 @@
     "open": 25825.2,
     "high": 25825.25,
     "low": 25802.9,
-    "close": 25810.1
+    "close": 25805.55
+   },
+   {
+    "time": 1796013000,
+    "open": 25807.3,
+    "high": 25810.55,
+    "low": 25798.35,
+    "close": 25807.75
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "SHORT COVERING",
-   "time": "09:57",
-   "d_price": "6.5",
-   "d_oi": "-6890"
+   "cls": "SHORT BUILDUP",
+   "time": "10:00",
+   "d_price": "-16.6",
+   "d_oi": "7605"
   },
   "5": {
-   "cls": "LONG UNWINDING",
-   "time": "09:55",
-   "d_price": "-20.4",
-   "d_oi": "-16575"
+   "cls": "SHORT BUILDUP",
+   "time": "10:00",
+   "d_price": "-2.9",
+   "d_oi": "2275"
   },
   "15": {
-   "cls": "SHORT COVERING",
-   "time": "09:45",
-   "d_price": "24.9",
-   "d_oi": "-11570"
+   "cls": "LONG UNWINDING",
+   "time": "10:00",
+   "d_price": "-43.0",
+   "d_oi": "-9685"
   }
  },
- "decision": "LONG",
- "decision_score": 1,
+ "decision": "STRONG SHORT",
+ "decision_score": -3,
  "signals": [
   {
    "time": "09:30",
@@ -461,6 +468,51 @@
    "score": "1",
    "decision_score": "1",
    "decision": "LONG"
+  },
+  {
+   "time": "10:00",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25918.3",
+   "close": "25901.7",
+   "oi_start": "12331280",
+   "oi_end": "12338885",
+   "d_price": "-16.6",
+   "d_oi": "7605",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-1",
+   "decision": "SHORT"
+  },
+  {
+   "time": "10:00",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25904.6",
+   "close": "25901.7",
+   "oi_start": "12336610",
+   "oi_end": "12338885",
+   "d_price": "-2.9",
+   "d_oi": "2275",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-1",
+   "decision": "SHORT"
+  },
+  {
+   "time": "10:00",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "25944.7",
+   "close": "25901.7",
+   "oi_start": "12348570",
+   "oi_end": "12338885",
+   "d_price": "-43.0",
+   "d_oi": "-9685",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "-3",
+   "decision": "STRONG SHORT"
   }
  ],
  "trades": [
@@ -480,6 +532,23 @@
    "pts": -2.6,
    "rs": -319,
    "strat": "v1"
+  },
+  {
+   "date": "2026-11-30",
+   "expiry": "2026-12-01",
+   "side": "SHORT",
+   "opt_type": "PE",
+   "strike": 25800,
+   "entry_t": "10:00",
+   "entry_px": 108.65,
+   "score": -3,
+   "spot_entry": 25807.5,
+   "strat": "v1",
+   "exit_t": null,
+   "exit_px": 108.65,
+   "reason": "OPEN",
+   "pts": 0.0,
+   "rs": 0
   }
  ],
  "instrument": {
@@ -490,7 +559,7 @@
   "books": {
    "v1": {
     "desc": "3/5/15/60m, enter at |score|>=3",
-    "open": false,
+    "open": true,
     "total_trades": 64,
     "total_rs": 2506
    },
