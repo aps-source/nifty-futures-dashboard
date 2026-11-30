@@ -1,19 +1,63 @@
 {
- "updated": "2026-11-30 13:00:36",
+ "updated": "2026-11-30 13:01:58",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25915.9,
+   "chg_pts": 308.7,
+   "chg_pct": 1.21
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 64080.7,
+   "chg_pts": 1039.8,
+   "chg_pct": 1.65
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 84510.22,
+   "chg_pts": 1170.96,
+   "chg_pct": 1.41
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 15.78,
+   "chg_pts": -0.77,
+   "chg_pct": -4.65
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7763,
+   "chg_pts": 30,
+   "chg_pct": 0.39
+  },
+  {
+   "name": "GOLD",
+   "ltp": 125000,
+   "chg_pts": -198,
+   "chg_pct": -0.16
+  },
+  {
+   "name": "SILVER",
+   "ltp": 152949,
+   "chg_pts": 627,
+   "chg_pct": 0.41
+  }
+ ],
  "oc": {
-  "spot": 25916.8,
+  "spot": 25914.8,
   "expiry": "2026-12-01",
   "res_strike": 26000.0,
-  "res_oi": 22713665,
-  "res_pct": 0.32,
+  "res_oi": 22916270,
+  "res_pct": 0.33,
   "sup_strike": 25800.0,
-  "sup_oi": 23990720,
-  "sup_pct": 0.45,
+  "sup_oi": 23999820,
+  "sup_pct": 0.44,
   "max_pain": 25850.0,
-  "mp_pct": -0.26,
-  "pcr": 1.023,
+  "mp_pct": -0.25,
+  "pcr": 1.019,
   "suggests": "Balanced"
  },
  "charts": {
@@ -548,7 +592,7 @@
     "open": 25915.95,
     "high": 25918.4,
     "low": 25913.8,
-    "close": 25916.6
+    "close": 25914.75
    }
   ]
  },
@@ -2463,10 +2507,10 @@
    "spot_entry": 25846.25,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 151.4,
+   "exit_px": 152.9,
    "reason": "OPEN",
-   "pts": 40.55,
-   "rs": 2636
+   "pts": 42.05,
+   "rs": 2733
   },
   {
    "date": "2026-11-30",
@@ -2566,12 +2610,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001B805191950>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
