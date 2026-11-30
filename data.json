@@ -1,19 +1,63 @@
 {
- "updated": "2026-11-30 11:51:31",
+ "updated": "2026-11-30 11:52:45",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25848.6,
+   "chg_pts": 241.4,
+   "chg_pct": 0.94
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 63850.95,
+   "chg_pts": 810.05,
+   "chg_pct": 1.28
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 84252.56,
+   "chg_pts": 913.3,
+   "chg_pct": 1.1
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 15.85,
+   "chg_pts": -0.7,
+   "chg_pct": -4.23
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7825,
+   "chg_pts": 92,
+   "chg_pct": 1.19
+  },
+  {
+   "name": "GOLD",
+   "ltp": 125172,
+   "chg_pts": -26,
+   "chg_pct": -0.02
+  },
+  {
+   "name": "SILVER",
+   "ltp": 153557,
+   "chg_pts": 1235,
+   "chg_pct": 0.81
+  }
+ ],
  "oc": {
-  "spot": 25854.8,
+  "spot": 25848.7,
   "expiry": "2026-12-01",
   "res_strike": 26000.0,
-  "res_oi": 23763480,
-  "res_pct": 0.56,
+  "res_oi": 23980125,
+  "res_pct": 0.59,
   "sup_strike": 25800.0,
-  "sup_oi": 23099830,
-  "sup_pct": 0.21,
+  "sup_oi": 22984000,
+  "sup_pct": 0.19,
   "max_pain": 25800.0,
-  "mp_pct": -0.21,
-  "pcr": 0.858,
+  "mp_pct": -0.19,
+  "pcr": 0.855,
   "suggests": "Balanced"
  },
  "charts": {
@@ -386,8 +430,8 @@
     "time": 1796019660,
     "open": 25859.55,
     "high": 25860.4,
-    "low": 25854.55,
-    "close": 25855.45
+    "low": 25845.7,
+    "close": 25849.1
    }
   ]
  },
@@ -1820,10 +1864,10 @@
    "spot_entry": 25858.85,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 91.2,
+   "exit_px": 86.65,
    "reason": "OPEN",
-   "pts": -0.25,
-   "rs": -16
+   "pts": -4.8,
+   "rs": -312
   },
   {
    "date": "2026-11-30",
@@ -1888,10 +1932,10 @@
    "spot_entry": 25847.3,
    "strat": "C",
    "exit_t": null,
-   "exit_px": 114,
+   "exit_px": 109.1,
    "reason": "OPEN",
-   "pts": 1.45,
-   "rs": 94
+   "pts": -3.45,
+   "rs": -224
   }
  ],
  "instrument": {
@@ -1923,12 +1967,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
