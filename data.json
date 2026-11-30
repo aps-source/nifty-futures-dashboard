@@ -1,63 +1,19 @@
 {
- "updated": "2026-11-30 10:03:19",
+ "updated": "2026-11-30 10:04:30",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25803.35,
-   "chg_pts": 196.15,
-   "chg_pct": 0.77
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63913.6,
-   "chg_pts": 872.7,
-   "chg_pct": 1.38
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84037.5,
-   "chg_pts": 698.24,
-   "chg_pct": 0.84
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 16.15,
-   "chg_pts": -0.4,
-   "chg_pct": -2.42
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7837,
-   "chg_pts": 104,
-   "chg_pct": 1.34
-  },
-  {
-   "name": "GOLD",
-   "ltp": 125576,
-   "chg_pts": 378,
-   "chg_pct": 0.3
-  },
-  {
-   "name": "SILVER",
-   "ltp": 154124,
-   "chg_pts": 1802,
-   "chg_pct": 1.18
-  }
- ],
  "oc": {
-  "spot": 25802.5,
+  "spot": 25788.7,
   "expiry": "2026-12-01",
   "res_strike": 26000.0,
-  "res_oi": 22738235,
-  "res_pct": 0.77,
+  "res_oi": 22209135,
+  "res_pct": 0.82,
   "sup_strike": 25800.0,
-  "sup_oi": 18570370,
-  "sup_pct": 0.01,
+  "sup_oi": 18744050,
+  "sup_pct": -0.04,
   "max_pain": 25800.0,
-  "mp_pct": -0.01,
-  "pcr": 0.769,
+  "mp_pct": 0.04,
+  "pcr": 0.776,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -178,8 +134,8 @@
     "time": 1796013180,
     "open": 25807.0,
     "high": 25807.0,
-    "low": 25801.7,
-    "close": 25802.3
+    "low": 25786.45,
+    "close": 25789.3
    }
   ]
  },
@@ -567,10 +523,10 @@
    "spot_entry": 25807.5,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 116.35,
+   "exit_px": 120.75,
    "reason": "OPEN",
-   "pts": 7.7,
-   "rs": 500
+   "pts": 12.1,
+   "rs": 786
   }
  ],
  "instrument": {
@@ -602,10 +558,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
