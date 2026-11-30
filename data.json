@@ -1,19 +1,63 @@
 {
- "updated": "2026-11-30 12:06:12",
+ "updated": "2026-11-30 12:07:36",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25866,
+   "chg_pts": 258.8,
+   "chg_pct": 1.01
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 63892.7,
+   "chg_pts": 851.8,
+   "chg_pct": 1.35
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 84327.11,
+   "chg_pts": 987.85,
+   "chg_pct": 1.19
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 15.89,
+   "chg_pts": -0.66,
+   "chg_pct": -3.99
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7828,
+   "chg_pts": 95,
+   "chg_pct": 1.23
+  },
+  {
+   "name": "GOLD",
+   "ltp": 124900,
+   "chg_pts": -298,
+   "chg_pct": -0.24
+  },
+  {
+   "name": "SILVER",
+   "ltp": 152665,
+   "chg_pts": 343,
+   "chg_pct": 0.23
+  }
+ ],
  "oc": {
-  "spot": 25866.6,
+  "spot": 25868.3,
   "expiry": "2026-12-01",
   "res_strike": 26000.0,
-  "res_oi": 23675405,
-  "res_pct": 0.52,
+  "res_oi": 23784150,
+  "res_pct": 0.51,
   "sup_strike": 25800.0,
-  "sup_oi": 22312420,
+  "sup_oi": 22451065,
   "sup_pct": 0.26,
   "max_pain": 25800.0,
   "mp_pct": -0.26,
-  "pcr": 0.865,
+  "pcr": 0.867,
   "suggests": "Balanced"
  },
  "charts": {
@@ -420,9 +464,9 @@
    {
     "time": 1796020560,
     "open": 25866.9,
-    "high": 25869.3,
-    "low": 25864.5,
-    "close": 25865.75
+    "high": 25871.0,
+    "low": 25864.2,
+    "close": 25867.0
    }
   ]
  },
@@ -2007,10 +2051,10 @@
    "spot_entry": 25846.25,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 122.5,
+   "exit_px": 123.2,
    "reason": "OPEN",
-   "pts": 11.65,
-   "rs": 757
+   "pts": 12.35,
+   "rs": 803
   },
   {
    "date": "2026-11-30",
@@ -2110,12 +2154,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001B805191950>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
