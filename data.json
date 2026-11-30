@@ -1,43 +1,43 @@
 {
- "updated": "2026-11-30 09:29:27",
+ "updated": "2026-11-30 09:30:39",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25825,
-   "chg_pts": 217.8,
-   "chg_pct": 0.85
+   "ltp": 25833.3,
+   "chg_pts": 226.1,
+   "chg_pct": 0.88
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63847.35,
-   "chg_pts": 806.45,
-   "chg_pct": 1.28
+   "ltp": 63896.4,
+   "chg_pts": 855.5,
+   "chg_pct": 1.36
   },
   {
    "name": "SENSEX",
-   "ltp": 84096.64,
-   "chg_pts": 757.38,
-   "chg_pct": 0.91
+   "ltp": 84120.59,
+   "chg_pts": 781.33,
+   "chg_pct": 0.94
   },
   {
    "name": "INDIA VIX",
-   "ltp": 15.66,
-   "chg_pts": -0.89,
-   "chg_pct": -5.38
+   "ltp": 15.89,
+   "chg_pts": -0.66,
+   "chg_pct": -3.99
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7827,
-   "chg_pts": 94,
-   "chg_pct": 1.22
+   "ltp": 7823,
+   "chg_pts": 90,
+   "chg_pct": 1.16
   },
   {
    "name": "GOLD",
-   "ltp": 125344,
-   "chg_pts": 146,
-   "chg_pct": 0.12
+   "ltp": 125360,
+   "chg_pts": 162,
+   "chg_pct": 0.13
   },
   {
    "name": "SILVER",
@@ -47,17 +47,17 @@
   }
  ],
  "oc": {
-  "spot": 25823.2,
+  "spot": 25834.7,
   "expiry": "2026-12-01",
   "res_strike": 26000.0,
-  "res_oi": 19804655,
-  "res_pct": 0.68,
+  "res_oi": 19879925,
+  "res_pct": 0.64,
   "sup_strike": 25800.0,
-  "sup_oi": 13657540,
-  "sup_pct": 0.09,
+  "sup_oi": 14298375,
+  "sup_pct": 0.13,
   "max_pain": 25800.0,
-  "mp_pct": -0.09,
-  "pcr": 0.719,
+  "mp_pct": -0.13,
+  "pcr": 0.724,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -95,15 +95,105 @@
     "open": 25809.9,
     "high": 25829.0,
     "low": 25807.35,
-    "close": 25822.15
+    "close": 25819.85
+   },
+   {
+    "time": 1796011200,
+    "open": 25820.5,
+    "high": 25837.35,
+    "low": 25818.05,
+    "close": 25836.7
    }
   ]
  },
- "mtf": {},
- "decision": null,
- "decision_score": null,
- "signals": [],
- "trades": [],
+ "mtf": {
+  "3": {
+   "cls": "LONG BUILDUP",
+   "time": "09:30",
+   "d_price": "0.8",
+   "d_oi": "0"
+  },
+  "5": {
+   "cls": "LONG BUILDUP",
+   "time": "09:30",
+   "d_price": "0.8",
+   "d_oi": "0"
+  },
+  "15": {
+   "cls": "LONG BUILDUP",
+   "time": "09:30",
+   "d_price": "0.8",
+   "d_oi": "0"
+  }
+ },
+ "decision": "STRONG LONG",
+ "decision_score": 3,
+ "signals": [
+  {
+   "time": "09:30",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25919",
+   "close": "25919.8",
+   "oi_start": "12360140",
+   "oi_end": "12360140",
+   "d_price": "0.8",
+   "d_oi": "0",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "1",
+   "decision": "LONG"
+  },
+  {
+   "time": "09:30",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25919",
+   "close": "25919.8",
+   "oi_start": "12360140",
+   "oi_end": "12360140",
+   "d_price": "0.8",
+   "d_oi": "0",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "09:30",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "25919",
+   "close": "25919.8",
+   "oi_start": "12360140",
+   "oi_end": "12360140",
+   "d_price": "0.8",
+   "d_oi": "0",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "3",
+   "decision": "STRONG LONG"
+  }
+ ],
+ "trades": [
+  {
+   "date": "2026-11-30",
+   "expiry": "2026-12-01",
+   "side": "LONG",
+   "opt_type": "CE",
+   "strike": 25850,
+   "entry_t": "09:30",
+   "entry_px": 122.75,
+   "score": 3,
+   "spot_entry": 25833.3,
+   "strat": "v1",
+   "exit_t": null,
+   "exit_px": 122.75,
+   "reason": "OPEN",
+   "pts": 0.0,
+   "rs": 0
+  }
+ ],
  "instrument": {
   "type": "NIFTY 1-OTM option buy (Call when votes up, Put when down)",
   "expiry": "2026-12-01"
@@ -112,7 +202,7 @@
   "books": {
    "v1": {
     "desc": "3/5/15/60m, enter at |score|>=3",
-    "open": false,
+    "open": true,
     "total_trades": 63,
     "total_rs": 2825
    },
@@ -138,7 +228,7 @@
   "within_window": true,
   "quotes_ok": true,
   "oc_ok": true,
-  "tracker_running": false,
+  "tracker_running": true,
   "weekday": true
  }
 }
