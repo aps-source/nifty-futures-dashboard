@@ -1,65 +1,51 @@
 {
- "updated": "2026-11-30 14:45:50",
+ "updated": "2026-11-30 14:47:00",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25930.2,
-   "chg_pts": 323.0,
-   "chg_pct": 1.26
+   "ltp": 25939.1,
+   "chg_pts": 331.9,
+   "chg_pct": 1.3
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63918,
-   "chg_pts": 877.1,
-   "chg_pct": 1.39
+   "ltp": 63958.8,
+   "chg_pts": 917.9,
+   "chg_pct": 1.46
   },
   {
    "name": "SENSEX",
-   "ltp": 84506.25,
-   "chg_pts": 1166.99,
-   "chg_pct": 1.4
+   "ltp": 84549.74,
+   "chg_pts": 1210.48,
+   "chg_pct": 1.45
   },
   {
    "name": "INDIA VIX",
-   "ltp": 16.16,
-   "chg_pts": -0.39,
-   "chg_pct": -2.36
+   "ltp": 16.15,
+   "chg_pts": -0.4,
+   "chg_pct": -2.42
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7767,
-   "chg_pts": 34,
-   "chg_pct": 0.44
+   "ltp": 7757,
+   "chg_pts": 24,
+   "chg_pct": 0.31
   },
   {
    "name": "GOLD",
-   "ltp": 124648,
-   "chg_pts": -550,
-   "chg_pct": -0.44
+   "ltp": 124708,
+   "chg_pts": -490,
+   "chg_pct": -0.39
   },
   {
    "name": "SILVER",
-   "ltp": 152112,
-   "chg_pts": -210,
-   "chg_pct": -0.14
+   "ltp": 152137,
+   "chg_pts": -185,
+   "chg_pct": -0.12
   }
  ],
- "oc": {
-  "spot": 25929.0,
-  "expiry": "2026-12-01",
-  "res_strike": 26000.0,
-  "res_oi": 21656505,
-  "res_pct": 0.27,
-  "sup_strike": 25800.0,
-  "sup_oi": 22483370,
-  "sup_pct": 0.5,
-  "max_pain": 25900.0,
-  "mp_pct": -0.11,
-  "pcr": 1.146,
-  "suggests": "Balanced"
- },
  "charts": {
   "NIFTY": [
    {
@@ -835,9 +821,9 @@
    {
     "time": 1796030100,
     "open": 25923.05,
-    "high": 25931.15,
+    "high": 25940.9,
     "low": 25920.25,
-    "close": 25928.5
+    "close": 25937.3
    }
   ]
  },
@@ -2855,11 +2841,13 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001B8055DF750>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": true,
+  "oc_ok": false,
   "tracker_running": true,
   "weekday": true
  }
