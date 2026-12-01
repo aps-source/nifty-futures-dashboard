@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-01 13:21:28",
+ "updated": "2026-12-01 13:22:38",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25906.45,
-   "chg_pts": -244.1,
-   "chg_pct": -0.93
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 64345.5,
-   "chg_pts": -441.65,
-   "chg_pct": -0.68
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84401.21,
-   "chg_pts": -619.81,
-   "chg_pct": -0.73
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 15.69,
-   "chg_pts": -0.47,
-   "chg_pct": -2.91
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7743,
-   "chg_pts": 34,
-   "chg_pct": 0.44
-  },
-  {
-   "name": "GOLD",
-   "ltp": 124213,
-   "chg_pts": 214,
-   "chg_pct": 0.17
-  },
-  {
-   "name": "SILVER",
-   "ltp": 151395,
-   "chg_pts": 1165,
-   "chg_pct": 0.78
-  }
- ],
  "oc": {
-  "spot": 25905.2,
+  "spot": 25900.8,
   "expiry": "2026-12-01",
   "res_strike": 26000.0,
-  "res_oi": 47030555,
-  "res_pct": 0.37,
+  "res_oi": 47220485,
+  "res_pct": 0.38,
   "sup_strike": 25800.0,
-  "sup_oi": 28867670,
-  "sup_pct": 0.41,
+  "sup_oi": 29061760,
+  "sup_pct": 0.39,
   "max_pain": 25900.0,
-  "mp_pct": -0.02,
-  "pcr": 0.754,
+  "mp_pct": -0.0,
+  "pcr": 0.755,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -640,8 +596,8 @@
     "time": 1796111460,
     "open": 25907.0,
     "high": 25909.75,
-    "low": 25904.4,
-    "close": 25905.75
+    "low": 25899.3,
+    "close": 25900.7
    }
   ]
  },
@@ -2693,10 +2649,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
