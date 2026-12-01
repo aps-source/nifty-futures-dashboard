@@ -1,19 +1,63 @@
 {
- "updated": "2026-12-01 13:34:46",
+ "updated": "2026-12-01 13:36:16",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25921.1,
+   "chg_pts": -229.45,
+   "chg_pct": -0.88
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 64349.85,
+   "chg_pts": -437.3,
+   "chg_pct": -0.67
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 84465.65,
+   "chg_pts": -555.37,
+   "chg_pct": -0.65
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 15.6,
+   "chg_pts": -0.56,
+   "chg_pct": -3.47
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7739,
+   "chg_pts": 30,
+   "chg_pct": 0.39
+  },
+  {
+   "name": "GOLD",
+   "ltp": 124147,
+   "chg_pts": 148,
+   "chg_pct": 0.12
+  },
+  {
+   "name": "SILVER",
+   "ltp": 151180,
+   "chg_pts": 950,
+   "chg_pct": 0.63
+  }
+ ],
  "oc": {
-  "spot": 25920,
+  "spot": 25920.1,
   "expiry": "2026-12-01",
   "res_strike": 26000.0,
-  "res_oi": 48885395,
+  "res_oi": 49067200,
   "res_pct": 0.31,
   "sup_strike": 25900.0,
-  "sup_oi": 28845570,
+  "sup_oi": 29143270,
   "sup_pct": 0.08,
   "max_pain": 25900.0,
   "mp_pct": -0.08,
-  "pcr": 0.732,
+  "pcr": 0.734,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -625,22 +669,29 @@
     "open": 25924.75,
     "high": 25928.0,
     "low": 25917.1,
-    "close": 25919.85
+    "close": 25923.5
+   },
+   {
+    "time": 1796112360,
+    "open": 25923.45,
+    "high": 25925.3,
+    "low": 25919.65,
+    "close": 25919.9
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG BUILDUP",
-   "time": "13:33",
-   "d_price": "6.2",
-   "d_oi": "520"
+   "cls": "SHORT BUILDUP",
+   "time": "13:36",
+   "d_price": "-2",
+   "d_oi": "1560"
   },
   "5": {
    "cls": "LONG BUILDUP",
-   "time": "13:30",
-   "d_price": "20.8",
-   "d_oi": "3640"
+   "time": "13:35",
+   "d_price": "12.2",
+   "d_oi": "1885"
   },
   "15": {
    "cls": "LONG BUILDUP",
@@ -655,39 +706,9 @@
    "d_oi": "161915"
   }
  },
- "decision": "LONG",
- "decision_score": 2,
+ "decision": "NEUTRAL",
+ "decision_score": 0,
  "signals": [
-  {
-   "time": "10:20",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "26097",
-   "close": "26066",
-   "oi_start": "12470835",
-   "oi_end": "12471940",
-   "d_price": "-31",
-   "d_oi": "1105",
-   "classification": "SHORT BUILDUP",
-   "score": "-1",
-   "decision_score": "-2",
-   "decision": "SHORT"
-  },
-  {
-   "time": "10:21",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "26082",
-   "close": "26079.8",
-   "oi_start": "12470835",
-   "oi_end": "12469730",
-   "d_price": "-2.2",
-   "d_oi": "-1105",
-   "classification": "LONG UNWINDING",
-   "score": "-1",
-   "decision_score": "-2",
-   "decision": "SHORT"
-  },
   {
    "time": "10:24",
    "symbol": "NIFTY",
@@ -2457,6 +2478,36 @@
    "score": "1",
    "decision_score": "2",
    "decision": "LONG"
+  },
+  {
+   "time": "13:35",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "26045.8",
+   "close": "26058",
+   "oi_start": "12561640",
+   "oi_end": "12563525",
+   "d_price": "12.2",
+   "d_oi": "1885",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "13:36",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "26052",
+   "close": "26050",
+   "oi_start": "12562160",
+   "oi_end": "12563720",
+   "d_price": "-2",
+   "d_oi": "1560",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
   }
  ],
  "trades": [
@@ -2677,12 +2728,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001C517FB1BD0>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
