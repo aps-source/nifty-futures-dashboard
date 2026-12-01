@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 15:29:52",
+ "updated": "2026-12-01 15:31:10",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
@@ -29,35 +29,35 @@
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7739,
-   "chg_pts": 30,
-   "chg_pct": 0.39
+   "ltp": 7757,
+   "chg_pts": 48,
+   "chg_pct": 0.62
   },
   {
    "name": "GOLD",
-   "ltp": 124440,
-   "chg_pts": 441,
-   "chg_pct": 0.36
+   "ltp": 124460,
+   "chg_pts": 461,
+   "chg_pct": 0.37
   },
   {
    "name": "SILVER",
-   "ltp": 152401,
-   "chg_pts": 2171,
-   "chg_pct": 1.45
+   "ltp": 152450,
+   "chg_pts": 2220,
+   "chg_pct": 1.48
   }
  ],
  "oc": {
   "spot": 25893.2,
   "expiry": "2026-12-01",
   "res_strike": 26000.0,
-  "res_oi": 32510335,
+  "res_oi": 29925740,
   "res_pct": 0.41,
   "sup_strike": 25900.0,
-  "sup_oi": 21762260,
+  "sup_oi": 20665515,
   "sup_pct": -0.03,
   "max_pain": 25900.0,
   "mp_pct": 0.03,
-  "pcr": 0.78,
+  "pcr": 0.785,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -936,27 +936,34 @@
     "high": 25989.7,
     "low": 25893.25,
     "close": 25893.25
+   },
+   {
+    "time": 1796119200,
+    "open": 25893.25,
+    "high": 25893.25,
+    "low": 25893.25,
+    "close": 25893.25
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG BUILDUP",
-   "time": "15:27",
-   "d_price": "7.9",
-   "d_oi": "5980"
+   "cls": "LONG UNWINDING",
+   "time": "15:30",
+   "d_price": "-22.9",
+   "d_oi": "-6695"
   },
   "5": {
-   "cls": "SHORT BUILDUP",
-   "time": "15:25",
-   "d_price": "-16.3",
-   "d_oi": "8190"
+   "cls": "LONG UNWINDING",
+   "time": "15:30",
+   "d_price": "-19.8",
+   "d_oi": "-3380"
   },
   "15": {
-   "cls": "LONG BUILDUP",
-   "time": "15:15",
-   "d_price": "35",
-   "d_oi": "20930"
+   "cls": "SHORT BUILDUP",
+   "time": "15:30",
+   "d_price": "-35",
+   "d_oi": "12350"
   },
   "60": {
    "cls": "LONG BUILDUP",
@@ -965,54 +972,9 @@
    "d_oi": "57460"
   }
  },
- "decision": "LONG",
- "decision_score": 2,
+ "decision": "SHORT",
+ "decision_score": -2,
  "signals": [
-  {
-   "time": "12:15",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "26055",
-   "close": "26064.8",
-   "oi_start": "12388740",
-   "oi_end": "12390300",
-   "d_price": "9.8",
-   "d_oi": "1560",
-   "classification": "LONG BUILDUP",
-   "score": "1",
-   "decision_score": "2",
-   "decision": "LONG"
-  },
-  {
-   "time": "12:15",
-   "symbol": "NIFTY",
-   "tf_min": "15",
-   "open": "26003",
-   "close": "26064.8",
-   "oi_start": "12391275",
-   "oi_end": "12390300",
-   "d_price": "61.8",
-   "d_oi": "-975",
-   "classification": "SHORT COVERING",
-   "score": "1",
-   "decision_score": "2",
-   "decision": "LONG"
-  },
-  {
-   "time": "12:15",
-   "symbol": "NIFTY",
-   "tf_min": "60",
-   "open": "26035.6",
-   "close": "26064.8",
-   "oi_start": "12473045",
-   "oi_end": "12390300",
-   "d_price": "29.2",
-   "d_oi": "-82745",
-   "classification": "SHORT COVERING",
-   "score": "1",
-   "decision_score": "4",
-   "decision": "STRONG LONG"
-  },
   {
    "time": "12:18",
    "symbol": "NIFTY",
@@ -2767,6 +2729,51 @@
    "score": "1",
    "decision_score": "2",
    "decision": "LONG"
+  },
+  {
+   "time": "15:30",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "26097.9",
+   "close": "26075",
+   "oi_start": "12706265",
+   "oi_end": "12699570",
+   "d_price": "-22.9",
+   "d_oi": "-6695",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "15:30",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "26094.8",
+   "close": "26075",
+   "oi_start": "12702950",
+   "oi_end": "12699570",
+   "d_price": "-19.8",
+   "d_oi": "-3380",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "15:30",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "26110",
+   "close": "26075",
+   "oi_start": "12687220",
+   "oi_end": "12699570",
+   "d_price": "-35",
+   "d_oi": "12350",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-2",
+   "decision": "SHORT"
   }
  ],
  "trades": [
