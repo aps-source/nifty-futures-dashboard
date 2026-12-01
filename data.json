@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-01 12:29:51",
+ "updated": "2026-12-01 12:31:11",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25990.35,
-   "chg_pts": -160.2,
-   "chg_pct": -0.61
+   "ltp": 25985.7,
+   "chg_pts": -164.85,
+   "chg_pct": -0.63
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 64577.15,
-   "chg_pts": -210.0,
-   "chg_pct": -0.32
+   "ltp": 64561.45,
+   "chg_pts": -225.7,
+   "chg_pct": -0.35
   },
   {
    "name": "SENSEX",
-   "ltp": 84659.42,
-   "chg_pts": -361.6,
-   "chg_pct": -0.43
+   "ltp": 84645.11,
+   "chg_pts": -375.91,
+   "chg_pct": -0.44
   },
   {
    "name": "INDIA VIX",
-   "ltp": 15.63,
-   "chg_pts": -0.53,
-   "chg_pct": -3.28
+   "ltp": 15.59,
+   "chg_pts": -0.57,
+   "chg_pct": -3.53
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7741,
-   "chg_pts": 32,
-   "chg_pct": 0.42
+   "ltp": 7739,
+   "chg_pts": 30,
+   "chg_pct": 0.39
   },
   {
    "name": "GOLD",
-   "ltp": 123680,
-   "chg_pts": -319,
-   "chg_pct": -0.26
+   "ltp": 123720,
+   "chg_pts": -279,
+   "chg_pct": -0.23
   },
   {
    "name": "SILVER",
-   "ltp": 150664,
-   "chg_pts": 434,
-   "chg_pct": 0.29
+   "ltp": 150763,
+   "chg_pts": 533,
+   "chg_pct": 0.35
   }
  ],
  "oc": {
-  "spot": 25990.3,
+  "spot": 25985.0,
   "expiry": "2026-12-01",
   "res_strike": 26000.0,
-  "res_oi": 36094370,
-  "res_pct": 0.04,
+  "res_oi": 36386285,
+  "res_pct": 0.06,
   "sup_strike": 25900.0,
-  "sup_oi": 28617030,
-  "sup_pct": 0.35,
+  "sup_oi": 28418715,
+  "sup_pct": 0.33,
   "max_pain": 25950.0,
-  "mp_pct": -0.16,
-  "pcr": 0.889,
+  "mp_pct": -0.13,
+  "pcr": 0.886,
   "suggests": "Balanced"
  },
  "charts": {
@@ -515,28 +515,35 @@
     "open": 26012.5,
     "high": 26020.7,
     "low": 25987.7,
-    "close": 25989.9
+    "close": 25989.45
+   },
+   {
+    "time": 1796108400,
+    "open": 25990.1,
+    "high": 26003.05,
+    "low": 25983.15,
+    "close": 25985.85
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG BUILDUP",
-   "time": "12:27",
-   "d_price": "0",
-   "d_oi": "33735"
+   "cls": "SHORT BUILDUP",
+   "time": "12:30",
+   "d_price": "-10",
+   "d_oi": "15275"
   },
   "5": {
-   "cls": "LONG BUILDUP",
-   "time": "12:25",
-   "d_price": "28.1",
-   "d_oi": "23075"
+   "cls": "SHORT BUILDUP",
+   "time": "12:30",
+   "d_price": "-4",
+   "d_oi": "22620"
   },
   "15": {
-   "cls": "SHORT COVERING",
-   "time": "12:15",
-   "d_price": "61.8",
-   "d_oi": "-975"
+   "cls": "LONG BUILDUP",
+   "time": "12:30",
+   "d_price": "50.2",
+   "d_oi": "26260"
   },
   "60": {
    "cls": "SHORT COVERING",
@@ -545,8 +552,8 @@
    "d_oi": "-82745"
   }
  },
- "decision": "STRONG LONG",
- "decision_score": 4,
+ "decision": "NEUTRAL",
+ "decision_score": 0,
  "signals": [
   {
    "time": "09:18",
@@ -2302,6 +2309,51 @@
    "score": "1",
    "decision_score": "4",
    "decision": "STRONG LONG"
+  },
+  {
+   "time": "12:30",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "26125",
+   "close": "26115",
+   "oi_start": "12401285",
+   "oi_end": "12416560",
+   "d_price": "-10",
+   "d_oi": "15275",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "12:30",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "26119",
+   "close": "26115",
+   "oi_start": "12393940",
+   "oi_end": "12416560",
+   "d_price": "-4",
+   "d_oi": "22620",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "12:30",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "26064.8",
+   "close": "26115",
+   "oi_start": "12390300",
+   "oi_end": "12416560",
+   "d_price": "50.2",
+   "d_oi": "26260",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
   }
  ],
  "trades": [
@@ -2419,10 +2471,10 @@
    "spot_entry": 25946.2,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 83.3,
+   "exit_px": 75.2,
    "reason": "OPEN",
-   "pts": 23.0,
-   "rs": 1495
+   "pts": 14.9,
+   "rs": 968
   },
   {
    "date": "2026-12-01",
