@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-01 13:01:08",
+ "updated": "2026-12-01 13:02:31",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "oc": {
+  "spot": 25884.3,
+  "expiry": "2026-12-01",
+  "res_strike": 26000.0,
+  "res_oi": 43904250,
+  "res_pct": 0.45,
+  "sup_strike": 25800.0,
+  "sup_oi": 28575885,
+  "sup_pct": 0.33,
+  "max_pain": 25900.0,
+  "mp_pct": 0.06,
+  "pcr": 0.763,
+  "suggests": "CALL side heavy - PUT bias"
+ },
  "charts": {
   "NIFTY": [
    {
@@ -533,8 +547,8 @@
     "time": 1796110200,
     "open": 25894.6,
     "high": 25902.65,
-    "low": 25891.6,
-    "close": 25895.85
+    "low": 25880.55,
+    "close": 25883.75
    }
   ]
  },
@@ -2587,13 +2601,12 @@
   "live_book": "v2"
  },
  "errors": [
-  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote",
-  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001C517FB1BD0>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
  ],
  "checklist": {
   "within_window": true,
   "quotes_ok": false,
-  "oc_ok": false,
+  "oc_ok": true,
   "tracker_running": true,
   "weekday": true
  }
