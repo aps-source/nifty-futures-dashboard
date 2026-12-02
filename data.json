@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-02 11:50:52",
+ "updated": "2026-12-02 11:52:06",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25579.9,
-   "chg_pts": -313.35,
-   "chg_pct": -1.21
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63370.4,
-   "chg_pts": -797.65,
-   "chg_pct": -1.24
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 83354.7,
-   "chg_pts": -1128.38,
-   "chg_pct": -1.34
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 16.05,
-   "chg_pts": 0.28,
-   "chg_pct": 1.78
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 8131,
-   "chg_pts": 149,
-   "chg_pct": 1.87
-  },
-  {
-   "name": "GOLD",
-   "ltp": 123300,
-   "chg_pts": 487,
-   "chg_pct": 0.4
-  },
-  {
-   "name": "SILVER",
-   "ltp": 150500,
-   "chg_pts": 1005,
-   "chg_pct": 0.67
-  }
- ],
  "oc": {
-  "spot": 25579.8,
+  "spot": 25579.7,
   "expiry": "2026-12-08",
   "res_strike": 26000.0,
-  "res_oi": 12894180,
+  "res_oi": 12910365,
   "res_pct": 1.64,
   "sup_strike": 25000.0,
-  "sup_oi": 9368320,
+  "sup_oi": 9350380,
   "sup_pct": 2.27,
   "max_pain": 25700.0,
   "mp_pct": 0.47,
-  "pcr": 0.686,
+  "pcr": 0.685,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -424,16 +380,23 @@
     "open": 25587.45,
     "high": 25587.45,
     "low": 25572.0,
-    "close": 25580.35
+    "close": 25579.95
+   },
+   {
+    "time": 1796192460,
+    "open": 25579.95,
+    "high": 25586.9,
+    "low": 25579.2,
+    "close": 25580.15
    }
   ]
  },
  "mtf": {
   "3": {
    "cls": "SHORT BUILDUP",
-   "time": "11:48",
-   "d_price": "-32.4",
-   "d_oi": "3900"
+   "time": "11:51",
+   "d_price": "-8.2",
+   "d_oi": "1170"
   },
   "5": {
    "cls": "SHORT BUILDUP",
@@ -1866,6 +1829,21 @@
    "score": "-1",
    "decision_score": "-2",
    "decision": "SHORT"
+  },
+  {
+   "time": "11:51",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25712",
+   "close": "25703.8",
+   "oi_start": "12309180",
+   "oi_end": "12310350",
+   "d_price": "-8.2",
+   "d_oi": "1170",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-2",
+   "decision": "SHORT"
   }
  ],
  "trades": [
@@ -2069,10 +2047,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
