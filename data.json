@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-02 14:41:59",
+ "updated": "2026-12-02 14:43:10",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25631.65,
-   "chg_pts": -261.6,
-   "chg_pct": -1.01
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63716.85,
-   "chg_pts": -451.2,
-   "chg_pct": -0.7
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 83569.61,
-   "chg_pts": -913.47,
-   "chg_pct": -1.08
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 16.04,
-   "chg_pts": 0.27,
-   "chg_pct": 1.71
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 8108,
-   "chg_pts": 126,
-   "chg_pct": 1.58
-  },
-  {
-   "name": "GOLD",
-   "ltp": 124173,
-   "chg_pts": 1360,
-   "chg_pct": 1.11
-  },
-  {
-   "name": "SILVER",
-   "ltp": 151699,
-   "chg_pts": 2204,
-   "chg_pct": 1.47
-  }
- ],
  "oc": {
-  "spot": 25630.8,
+  "spot": 25634.8,
   "expiry": "2026-12-08",
   "res_strike": 26000.0,
-  "res_oi": 13004745,
-  "res_pct": 1.44,
+  "res_oi": 12975820,
+  "res_pct": 1.42,
   "sup_strike": 25000.0,
-  "sup_oi": 9418435,
-  "sup_pct": 2.46,
+  "sup_oi": 9418695,
+  "sup_pct": 2.48,
   "max_pain": 25700.0,
-  "mp_pct": 0.27,
-  "pcr": 0.712,
+  "mp_pct": 0.25,
+  "pcr": 0.713,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -828,9 +784,9 @@
    {
     "time": 1796202720,
     "open": 25630.7,
-    "high": 25631.7,
+    "high": 25638.65,
     "low": 25630.0,
-    "close": 25630.15
+    "close": 25635.65
    }
   ]
  },
@@ -2899,10 +2855,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002525E1C0F50>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
