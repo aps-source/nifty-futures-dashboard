@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 15:26:23",
+ "updated": "2026-12-02 15:27:32",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
@@ -18,8 +18,8 @@
   {
    "name": "SENSEX",
    "ltp": 83422.61,
-   "chg_pts": -248.27,
-   "chg_pct": -0.3
+   "chg_pts": -231.47,
+   "chg_pct": -0.28
   },
   {
    "name": "INDIA VIX",
@@ -35,8 +35,8 @@
   },
   {
    "name": "GOLD",
-   "ltp": 124000,
-   "chg_pts": 1187,
+   "ltp": 123999,
+   "chg_pts": 1186,
    "chg_pct": 0.97
   },
   {
@@ -50,14 +50,14 @@
   "spot": 25597.8,
   "expiry": "2026-12-08",
   "res_strike": 26000.0,
-  "res_oi": 12441845,
+  "res_oi": 12405055,
   "res_pct": 1.57,
   "sup_strike": 25000.0,
-  "sup_oi": 9251645,
+  "sup_oi": 9219015,
   "sup_pct": 2.34,
   "max_pain": 25700.0,
   "mp_pct": 0.4,
-  "pcr": 0.698,
+  "pcr": 0.697,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -929,15 +929,22 @@
     "high": 25597.85,
     "low": 25597.85,
     "close": 25597.85
+   },
+   {
+    "time": 1796205420,
+    "open": 25597.85,
+    "high": 25597.85,
+    "low": 25597.85,
+    "close": 25597.85
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG UNWINDING",
-   "time": "15:24",
-   "d_price": "-12",
-   "d_oi": "-1040"
+   "cls": "SHORT COVERING",
+   "time": "15:27",
+   "d_price": "2",
+   "d_oi": "-7020"
   },
   "5": {
    "cls": "SHORT COVERING",
@@ -958,24 +965,9 @@
    "d_oi": "3445"
   }
  },
- "decision": "SHORT",
- "decision_score": -2,
+ "decision": "NEUTRAL",
+ "decision_score": 0,
  "signals": [
-  {
-   "time": "12:15",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25700",
-   "close": "25695.1",
-   "oi_start": "12357085",
-   "oi_end": "12368265",
-   "d_price": "-4.9",
-   "d_oi": "11180",
-   "classification": "SHORT BUILDUP",
-   "score": "-1",
-   "decision_score": "0",
-   "decision": "NEUTRAL"
-  },
   {
    "time": "12:15",
    "symbol": "NIFTY",
@@ -2760,6 +2752,21 @@
    "score": "1",
    "decision_score": "-2",
    "decision": "SHORT"
+  },
+  {
+   "time": "15:27",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25725",
+   "close": "25727",
+   "oi_start": "12383995",
+   "oi_end": "12376975",
+   "d_price": "2",
+   "d_oi": "-7020",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
   }
  ],
  "trades": [
