@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-02 12:14:20",
+ "updated": "2026-12-02 12:15:33",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25564.4,
-   "chg_pts": -328.85,
-   "chg_pct": -1.27
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63321.15,
-   "chg_pts": -846.9,
+   "ltp": 25551.6,
+   "chg_pts": -341.65,
    "chg_pct": -1.32
   },
   {
+   "name": "BANKNIFTY",
+   "ltp": 63298.3,
+   "chg_pts": -869.75,
+   "chg_pct": -1.36
+  },
+  {
    "name": "SENSEX",
-   "ltp": 83298.14,
-   "chg_pts": -1184.94,
-   "chg_pct": -1.4
+   "ltp": 83283.08,
+   "chg_pts": -1200.0,
+   "chg_pct": -1.42
   },
   {
    "name": "INDIA VIX",
-   "ltp": 16.12,
-   "chg_pts": 0.35,
-   "chg_pct": 2.22
+   "ltp": 16.09,
+   "chg_pts": 0.32,
+   "chg_pct": 2.03
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 8132,
-   "chg_pts": 150,
-   "chg_pct": 1.88
+   "ltp": 8137,
+   "chg_pts": 155,
+   "chg_pct": 1.94
   },
   {
    "name": "GOLD",
@@ -47,17 +47,17 @@
   }
  ],
  "oc": {
-  "spot": 25568.2,
+  "spot": 25549.8,
   "expiry": "2026-12-08",
   "res_strike": 26000.0,
-  "res_oi": 13284635,
-  "res_pct": 1.69,
+  "res_oi": 13265005,
+  "res_pct": 1.76,
   "sup_strike": 25000.0,
-  "sup_oi": 9237280,
-  "sup_pct": 2.22,
+  "sup_oi": 9274395,
+  "sup_pct": 2.15,
   "max_pain": 25650.0,
-  "mp_pct": 0.32,
-  "pcr": 0.632,
+  "mp_pct": 0.39,
+  "pcr": 0.635,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -480,38 +480,45 @@
     "open": 25567.45,
     "high": 25579.95,
     "low": 25563.05,
-    "close": 25569.2
+    "close": 25567.25
+   },
+   {
+    "time": 1796193900,
+    "open": 25566.9,
+    "high": 25567.25,
+    "low": 25548.85,
+    "close": 25549.1
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG BUILDUP",
-   "time": "12:12",
-   "d_price": "29.8",
-   "d_oi": "18200"
+   "cls": "SHORT BUILDUP",
+   "time": "12:15",
+   "d_price": "-4.9",
+   "d_oi": "11180"
   },
   "5": {
    "cls": "LONG BUILDUP",
-   "time": "12:10",
-   "d_price": "7.1",
-   "d_oi": "10465"
+   "time": "12:15",
+   "d_price": "16.1",
+   "d_oi": "27885"
   },
   "15": {
-   "cls": "SHORT BUILDUP",
-   "time": "12:00",
-   "d_price": "-57.3",
-   "d_oi": "16185"
+   "cls": "LONG BUILDUP",
+   "time": "12:15",
+   "d_price": "8.0",
+   "d_oi": "46800"
   },
   "60": {
-   "cls": "SHORT COVERING",
-   "time": "11:15",
-   "d_price": "7.2",
-   "d_oi": "-7930"
+   "cls": "SHORT BUILDUP",
+   "time": "12:15",
+   "d_price": "-17.9",
+   "d_oi": "78520"
   }
  },
- "decision": "LONG",
- "decision_score": 2,
+ "decision": "NEUTRAL",
+ "decision_score": 0,
  "signals": [
   {
    "time": "09:18",
@@ -2117,6 +2124,66 @@
    "score": "1",
    "decision_score": "2",
    "decision": "LONG"
+  },
+  {
+   "time": "12:15",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25700",
+   "close": "25695.1",
+   "oi_start": "12357085",
+   "oi_end": "12368265",
+   "d_price": "-4.9",
+   "d_oi": "11180",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "12:15",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25679",
+   "close": "25695.1",
+   "oi_start": "12340380",
+   "oi_end": "12368265",
+   "d_price": "16.1",
+   "d_oi": "27885",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "12:15",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "25687.1",
+   "close": "25695.1",
+   "oi_start": "12321465",
+   "oi_end": "12368265",
+   "d_price": "8.0",
+   "d_oi": "46800",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "12:15",
+   "symbol": "NIFTY",
+   "tf_min": "60",
+   "open": "25713",
+   "close": "25695.1",
+   "oi_start": "12289745",
+   "oi_end": "12368265",
+   "d_price": "-17.9",
+   "d_oi": "78520",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
   }
  ],
  "trades": [
