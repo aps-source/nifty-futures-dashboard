@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 15:17:55",
+ "updated": "2026-12-02 15:19:06",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
@@ -23,15 +23,15 @@
   },
   {
    "name": "INDIA VIX",
-   "ltp": 16.13,
-   "chg_pts": 0.36,
-   "chg_pct": 2.28
+   "ltp": 16.14,
+   "chg_pts": 0.37,
+   "chg_pct": 2.35
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 8146,
-   "chg_pts": 164,
-   "chg_pct": 2.05
+   "ltp": 8148,
+   "chg_pts": 166,
+   "chg_pct": 2.08
   },
   {
    "name": "GOLD",
@@ -41,19 +41,19 @@
   },
   {
    "name": "SILVER",
-   "ltp": 151639,
-   "chg_pts": 2144,
-   "chg_pct": 1.43
+   "ltp": 151618,
+   "chg_pts": 2123,
+   "chg_pct": 1.42
   }
  ],
  "oc": {
   "spot": 25597.8,
   "expiry": "2026-12-08",
   "res_strike": 26000.0,
-  "res_oi": 12902565,
+  "res_oi": 12838280,
   "res_pct": 1.57,
   "sup_strike": 25000.0,
-  "sup_oi": 9376640,
+  "sup_oi": 9361560,
   "sup_pct": 2.34,
   "max_pain": 25700.0,
   "mp_pct": 0.4,
@@ -920,10 +920,10 @@
  },
  "mtf": {
   "3": {
-   "cls": "LONG UNWINDING",
-   "time": "15:15",
-   "d_price": "-16.7",
-   "d_oi": "-1170"
+   "cls": "SHORT COVERING",
+   "time": "15:18",
+   "d_price": "11.7",
+   "d_oi": "-5005"
   },
   "5": {
    "cls": "SHORT BUILDUP",
@@ -944,24 +944,9 @@
    "d_oi": "3445"
   }
  },
- "decision": "STRONG SHORT",
- "decision_score": -4,
+ "decision": "SHORT",
+ "decision_score": -2,
  "signals": [
-  {
-   "time": "12:05",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "25687.1",
-   "close": "25671.9",
-   "oi_start": "12321465",
-   "oi_end": "12329915",
-   "d_price": "-15.2",
-   "d_oi": "8450",
-   "classification": "SHORT BUILDUP",
-   "score": "-1",
-   "decision_score": "-2",
-   "decision": "SHORT"
-  },
   {
    "time": "12:06",
    "symbol": "NIFTY",
@@ -2746,6 +2731,21 @@
    "score": "-1",
    "decision_score": "-4",
    "decision": "STRONG SHORT"
+  },
+  {
+   "time": "15:18",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25718.3",
+   "close": "25730",
+   "oi_start": "12391795",
+   "oi_end": "12386790",
+   "d_price": "11.7",
+   "d_oi": "-5005",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "-2",
+   "decision": "SHORT"
   }
  ],
  "trades": [
@@ -2897,10 +2897,10 @@
    "spot_entry": 25592.15,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 154.45,
+   "exit_px": 155.65,
    "reason": "OPEN",
-   "pts": -1.95,
-   "rs": -127
+   "pts": -0.75,
+   "rs": -49
   },
   {
    "date": "2026-12-02",
