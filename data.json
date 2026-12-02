@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-02 15:20:17",
+ "updated": "2026-12-02 15:21:28",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25597.85,
-   "chg_pts": -295.4,
-   "chg_pct": -1.14
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63599.85,
-   "chg_pts": -568.2,
-   "chg_pct": -0.89
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 83422.61,
-   "chg_pts": 1342.73,
-   "chg_pct": 1.64
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 16.17,
-   "chg_pts": 0.4,
-   "chg_pct": 2.54
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 8152,
-   "chg_pts": 170,
-   "chg_pct": 2.13
-  },
-  {
-   "name": "GOLD",
-   "ltp": 124077,
-   "chg_pts": 1264,
-   "chg_pct": 1.03
-  },
-  {
-   "name": "SILVER",
-   "ltp": 151600,
-   "chg_pts": 2105,
-   "chg_pct": 1.41
-  }
- ],
  "oc": {
   "spot": 25597.8,
   "expiry": "2026-12-08",
   "res_strike": 26000.0,
-  "res_oi": 12811955,
+  "res_oi": 12678380,
   "res_pct": 1.57,
   "sup_strike": 25000.0,
-  "sup_oi": 9364940,
+  "sup_oi": 9292660,
   "sup_pct": 2.34,
   "max_pain": 25700.0,
   "mp_pct": 0.4,
-  "pcr": 0.704,
+  "pcr": 0.701,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -915,21 +871,28 @@
     "high": 25597.85,
     "low": 25597.85,
     "close": 25597.85
+   },
+   {
+    "time": 1796205060,
+    "open": 25597.85,
+    "high": 25597.85,
+    "low": 25597.85,
+    "close": 25597.85
    }
   ]
  },
  "mtf": {
   "3": {
    "cls": "SHORT COVERING",
-   "time": "15:18",
-   "d_price": "11.7",
-   "d_oi": "-5005"
+   "time": "15:21",
+   "d_price": "7",
+   "d_oi": "-1755"
   },
   "5": {
-   "cls": "SHORT BUILDUP",
-   "time": "15:15",
-   "d_price": "-4.1",
-   "d_oi": "130"
+   "cls": "SHORT COVERING",
+   "time": "15:20",
+   "d_price": "17.7",
+   "d_oi": "-3900"
   },
   "15": {
    "cls": "SHORT BUILDUP",
@@ -944,39 +907,9 @@
    "d_oi": "3445"
   }
  },
- "decision": "SHORT",
- "decision_score": -2,
+ "decision": "NEUTRAL",
+ "decision_score": 0,
  "signals": [
-  {
-   "time": "12:06",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25674.4",
-   "close": "25663.9",
-   "oi_start": "12329005",
-   "oi_end": "12332580",
-   "d_price": "-10.5",
-   "d_oi": "3575",
-   "classification": "SHORT BUILDUP",
-   "score": "-1",
-   "decision_score": "-2",
-   "decision": "SHORT"
-  },
-  {
-   "time": "12:09",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25663.9",
-   "close": "25670.2",
-   "oi_start": "12332580",
-   "oi_end": "12338885",
-   "d_price": "6.3",
-   "d_oi": "6305",
-   "classification": "LONG BUILDUP",
-   "score": "1",
-   "decision_score": "0",
-   "decision": "NEUTRAL"
-  },
   {
    "time": "12:10",
    "symbol": "NIFTY",
@@ -2746,6 +2679,36 @@
    "score": "1",
    "decision_score": "-2",
    "decision": "SHORT"
+  },
+  {
+   "time": "15:20",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25718.3",
+   "close": "25736",
+   "oi_start": "12391795",
+   "oi_end": "12387895",
+   "d_price": "17.7",
+   "d_oi": "-3900",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "15:21",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25730",
+   "close": "25737",
+   "oi_start": "12386790",
+   "oi_end": "12385035",
+   "d_price": "7",
+   "d_oi": "-1755",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
   }
  ],
  "trades": [
@@ -2897,10 +2860,10 @@
    "spot_entry": 25592.15,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 152.85,
+   "exit_px": 152.5,
    "reason": "OPEN",
-   "pts": -3.55,
-   "rs": -231
+   "pts": -3.9,
+   "rs": -254
   },
   {
    "date": "2026-12-02",
@@ -3000,10 +2963,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
