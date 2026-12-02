@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-02 11:15:39",
+ "updated": "2026-12-02 11:17:07",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25586.15,
-   "chg_pts": -307.1,
-   "chg_pct": -1.19
+   "ltp": 25594.9,
+   "chg_pts": -298.35,
+   "chg_pct": -1.15
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63403.25,
-   "chg_pts": -764.8,
-   "chg_pct": -1.19
+   "ltp": 63419.45,
+   "chg_pts": -748.6,
+   "chg_pct": -1.17
   },
   {
    "name": "SENSEX",
-   "ltp": 83372.77,
-   "chg_pts": -1110.31,
-   "chg_pct": -1.31
+   "ltp": 83404.04,
+   "chg_pts": -1079.04,
+   "chg_pct": -1.28
   },
   {
    "name": "INDIA VIX",
-   "ltp": 16.16,
-   "chg_pts": 0.39,
-   "chg_pct": 2.47
+   "ltp": 16.2,
+   "chg_pts": 0.43,
+   "chg_pct": 2.73
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 8124,
-   "chg_pts": 142,
-   "chg_pct": 1.78
+   "ltp": 8125,
+   "chg_pts": 143,
+   "chg_pct": 1.79
   },
   {
    "name": "GOLD",
@@ -46,6 +46,20 @@
    "chg_pct": 0.34
   }
  ],
+ "oc": {
+  "spot": 25593.6,
+  "expiry": "2026-12-08",
+  "res_strike": 26000.0,
+  "res_oi": 12787970,
+  "res_pct": 1.59,
+  "sup_strike": 25000.0,
+  "sup_oi": 8665410,
+  "sup_pct": 2.32,
+  "max_pain": 25700.0,
+  "mp_pct": 0.42,
+  "pcr": 0.659,
+  "suggests": "CALL side heavy - PUT bias"
+ },
  "charts": {
   "NIFTY": [
    {
@@ -333,7 +347,7 @@
     "open": 25594.05,
     "high": 25598.1,
     "low": 25584.55,
-    "close": 25593.8
+    "close": 25595.8
    }
   ]
  },
@@ -1644,13 +1658,11 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252639E3750>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": false,
+  "oc_ok": true,
   "tracker_running": true,
   "weekday": true
  }
