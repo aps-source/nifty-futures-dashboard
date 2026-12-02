@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 15:29:51",
+ "updated": "2026-12-02 15:31:00",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
@@ -17,27 +17,27 @@
   },
   {
    "name": "SENSEX",
-   "ltp": 83422.61,
-   "chg_pts": -208.08,
-   "chg_pct": -0.25
+   "ltp": 83630.69,
+   "chg_pts": 0.0,
+   "chg_pct": 0.0
   },
   {
    "name": "INDIA VIX",
-   "ltp": 16.08,
-   "chg_pts": 0.31,
-   "chg_pct": 1.97
+   "ltp": 16.1,
+   "chg_pts": 0.33,
+   "chg_pct": 2.09
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 8165,
-   "chg_pts": 183,
-   "chg_pct": 2.29
+   "ltp": 8169,
+   "chg_pts": 187,
+   "chg_pct": 2.34
   },
   {
    "name": "GOLD",
-   "ltp": 123999,
-   "chg_pts": 1186,
-   "chg_pct": 0.97
+   "ltp": 123890,
+   "chg_pts": 1077,
+   "chg_pct": 0.88
   },
   {
    "name": "SILVER",
@@ -50,14 +50,14 @@
   "spot": 25670,
   "expiry": "2026-12-08",
   "res_strike": 26000.0,
-  "res_oi": 12291955,
+  "res_oi": 12231440,
   "res_pct": 1.29,
   "sup_strike": 25000.0,
-  "sup_oi": 9131655,
+  "sup_oi": 9103250,
   "sup_pct": 2.61,
   "max_pain": 25700.0,
   "mp_pct": 0.12,
-  "pcr": 0.695,
+  "pcr": 0.693,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -936,27 +936,34 @@
     "high": 25670.0,
     "low": 25597.85,
     "close": 25670.0
+   },
+   {
+    "time": 1796205600,
+    "open": 25670.0,
+    "high": 25670.0,
+    "low": 25670.0,
+    "close": 25670.0
    }
   ]
  },
  "mtf": {
   "3": {
    "cls": "SHORT COVERING",
-   "time": "15:27",
-   "d_price": "2",
-   "d_oi": "-7020"
+   "time": "15:30",
+   "d_price": "10.9",
+   "d_oi": "-910"
   },
   "5": {
-   "cls": "SHORT COVERING",
-   "time": "15:25",
-   "d_price": "4",
-   "d_oi": "-5135"
+   "cls": "LONG UNWINDING",
+   "time": "15:30",
+   "d_price": "-2.1",
+   "d_oi": "-6695"
   },
   "15": {
-   "cls": "SHORT BUILDUP",
-   "time": "15:15",
-   "d_price": "-3.3",
-   "d_oi": "8710"
+   "cls": "SHORT COVERING",
+   "time": "15:30",
+   "d_price": "19.6",
+   "d_oi": "-15730"
   },
   "60": {
    "cls": "SHORT BUILDUP",
@@ -968,51 +975,6 @@
  "decision": "NEUTRAL",
  "decision_score": 0,
  "signals": [
-  {
-   "time": "12:15",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "25679",
-   "close": "25695.1",
-   "oi_start": "12340380",
-   "oi_end": "12368265",
-   "d_price": "16.1",
-   "d_oi": "27885",
-   "classification": "LONG BUILDUP",
-   "score": "1",
-   "decision_score": "0",
-   "decision": "NEUTRAL"
-  },
-  {
-   "time": "12:15",
-   "symbol": "NIFTY",
-   "tf_min": "15",
-   "open": "25687.1",
-   "close": "25695.1",
-   "oi_start": "12321465",
-   "oi_end": "12368265",
-   "d_price": "8.0",
-   "d_oi": "46800",
-   "classification": "LONG BUILDUP",
-   "score": "1",
-   "decision_score": "2",
-   "decision": "LONG"
-  },
-  {
-   "time": "12:15",
-   "symbol": "NIFTY",
-   "tf_min": "60",
-   "open": "25713",
-   "close": "25695.1",
-   "oi_start": "12289745",
-   "oi_end": "12368265",
-   "d_price": "-17.9",
-   "d_oi": "78520",
-   "classification": "SHORT BUILDUP",
-   "score": "-1",
-   "decision_score": "0",
-   "decision": "NEUTRAL"
-  },
   {
    "time": "12:18",
    "symbol": "NIFTY",
@@ -2763,6 +2725,51 @@
    "oi_end": "12376975",
    "d_price": "2",
    "d_oi": "-7020",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "15:30",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25727",
+   "close": "25737.9",
+   "oi_start": "12376975",
+   "oi_end": "12376065",
+   "d_price": "10.9",
+   "d_oi": "-910",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "15:30",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25740",
+   "close": "25737.9",
+   "oi_start": "12382760",
+   "oi_end": "12376065",
+   "d_price": "-2.1",
+   "d_oi": "-6695",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "-2",
+   "decision": "SHORT"
+  },
+  {
+   "time": "15:30",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "25718.3",
+   "close": "25737.9",
+   "oi_start": "12391795",
+   "oi_end": "12376065",
+   "d_price": "19.6",
+   "d_oi": "-15730",
    "classification": "SHORT COVERING",
    "score": "1",
    "decision_score": "0",
