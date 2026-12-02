@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-02 11:14:29",
+ "updated": "2026-12-02 11:15:39",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25597.35,
-   "chg_pts": -295.9,
-   "chg_pct": -1.14
+   "ltp": 25586.15,
+   "chg_pts": -307.1,
+   "chg_pct": -1.19
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63437.05,
-   "chg_pts": -731.0,
-   "chg_pct": -1.14
+   "ltp": 63403.25,
+   "chg_pts": -764.8,
+   "chg_pct": -1.19
   },
   {
    "name": "SENSEX",
-   "ltp": 83422.06,
-   "chg_pts": -1061.02,
-   "chg_pct": -1.26
+   "ltp": 83372.77,
+   "chg_pts": -1110.31,
+   "chg_pct": -1.31
   },
   {
    "name": "INDIA VIX",
@@ -29,9 +29,9 @@
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 8119,
-   "chg_pts": 137,
-   "chg_pct": 1.72
+   "ltp": 8124,
+   "chg_pts": 142,
+   "chg_pct": 1.78
   },
   {
    "name": "GOLD",
@@ -46,20 +46,6 @@
    "chg_pct": 0.34
   }
  ],
- "oc": {
-  "spot": 25597.7,
-  "expiry": "2026-12-08",
-  "res_strike": 26000.0,
-  "res_oi": 12762815,
-  "res_pct": 1.57,
-  "sup_strike": 25000.0,
-  "sup_oi": 8615880,
-  "sup_pct": 2.33,
-  "max_pain": 25700.0,
-  "mp_pct": 0.4,
-  "pcr": 0.654,
-  "suggests": "CALL side heavy - PUT bias"
- },
  "charts": {
   "NIFTY": [
    {
@@ -340,38 +326,45 @@
     "open": 25601.85,
     "high": 25602.45,
     "low": 25588.35,
-    "close": 25597.7
+    "close": 25594.05
+   },
+   {
+    "time": 1796190300,
+    "open": 25594.05,
+    "high": 25598.1,
+    "low": 25584.55,
+    "close": 25593.8
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG BUILDUP",
-   "time": "11:12",
-   "d_price": "3.6",
-   "d_oi": "1365"
+   "cls": "LONG UNWINDING",
+   "time": "11:15",
+   "d_price": "-10.6",
+   "d_oi": "-390"
   },
   "5": {
-   "cls": "LONG BUILDUP",
-   "time": "11:10",
-   "d_price": "1.9",
-   "d_oi": "9490"
+   "cls": "LONG UNWINDING",
+   "time": "11:15",
+   "d_price": "-8",
+   "d_oi": "-1950"
   },
   "15": {
-   "cls": "SHORT COVERING",
-   "time": "11:00",
-   "d_price": "24.7",
-   "d_oi": "-22100"
+   "cls": "LONG BUILDUP",
+   "time": "11:15",
+   "d_price": "3",
+   "d_oi": "15015"
   },
   "60": {
-   "cls": "SHORT BUILDUP",
-   "time": "10:15",
-   "d_price": "-180.5",
-   "d_oi": "182390"
+   "cls": "SHORT COVERING",
+   "time": "11:15",
+   "d_price": "7.2",
+   "d_oi": "-7930"
   }
  },
- "decision": "LONG",
- "decision_score": 2,
+ "decision": "NEUTRAL",
+ "decision_score": 0,
  "signals": [
   {
    "time": "09:18",
@@ -1422,6 +1415,66 @@
    "score": "1",
    "decision_score": "2",
    "decision": "LONG"
+  },
+  {
+   "time": "11:15",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25723.6",
+   "close": "25713",
+   "oi_start": "12290135",
+   "oi_end": "12289745",
+   "d_price": "-10.6",
+   "d_oi": "-390",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "11:15",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25721",
+   "close": "25713",
+   "oi_start": "12291695",
+   "oi_end": "12289745",
+   "d_price": "-8",
+   "d_oi": "-1950",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "-2",
+   "decision": "SHORT"
+  },
+  {
+   "time": "11:15",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "25710",
+   "close": "25713",
+   "oi_start": "12274730",
+   "oi_end": "12289745",
+   "d_price": "3",
+   "d_oi": "15015",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "-2",
+   "decision": "SHORT"
+  },
+  {
+   "time": "11:15",
+   "symbol": "NIFTY",
+   "tf_min": "60",
+   "open": "25705.8",
+   "close": "25713",
+   "oi_start": "12297675",
+   "oi_end": "12289745",
+   "d_price": "7.2",
+   "d_oi": "-7930",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
   }
  ],
  "trades": [
@@ -1591,11 +1644,13 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252639E3750>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": true,
+  "oc_ok": false,
   "tracker_running": true,
   "weekday": true
  }
