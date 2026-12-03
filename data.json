@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-03 14:34:57",
+ "updated": "2026-12-03 14:36:13",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25606.1,
-   "chg_pts": -63.9,
-   "chg_pct": -0.25
+   "ltp": 25603.2,
+   "chg_pts": -66.8,
+   "chg_pct": -0.26
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63173.75,
-   "chg_pts": -611.8,
-   "chg_pct": -0.96
+   "ltp": 63155.5,
+   "chg_pts": -630.05,
+   "chg_pct": -0.99
   },
   {
    "name": "SENSEX",
-   "ltp": 83397.58,
-   "chg_pts": -233.11,
+   "ltp": 83392.38,
+   "chg_pts": -238.31,
    "chg_pct": -0.28
   },
   {
    "name": "INDIA VIX",
-   "ltp": 15.56,
-   "chg_pts": -0.54,
-   "chg_pct": -3.35
+   "ltp": 15.57,
+   "chg_pts": -0.53,
+   "chg_pct": -3.29
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 8050,
-   "chg_pts": -43,
-   "chg_pct": -0.53
+   "ltp": 8048,
+   "chg_pts": -45,
+   "chg_pct": -0.56
   },
   {
    "name": "GOLD",
@@ -47,17 +47,17 @@
   }
  ],
  "oc": {
-  "spot": 25606.8,
+  "spot": 25600.8,
   "expiry": "2026-12-08",
   "res_strike": 27000.0,
-  "res_oi": 13700570,
-  "res_pct": 5.44,
+  "res_oi": 13803530,
+  "res_pct": 5.47,
   "sup_strike": 25000.0,
-  "sup_oi": 10551385,
-  "sup_pct": 2.37,
+  "sup_oi": 10575370,
+  "sup_pct": 2.35,
   "max_pain": 25700.0,
-  "mp_pct": 0.36,
-  "pcr": 0.73,
+  "mp_pct": 0.39,
+  "pcr": 0.731,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -808,23 +808,30 @@
     "time": 1796288580,
     "open": 25614.15,
     "high": 25621.25,
-    "low": 25604.15,
-    "close": 25607.05
+    "low": 25602.8,
+    "close": 25606.1
+   },
+   {
+    "time": 1796288760,
+    "open": 25606.2,
+    "high": 25608.55,
+    "low": 25600.75,
+    "close": 25601.6
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "SHORT COVERING",
-   "time": "14:33",
-   "d_price": "10",
-   "d_oi": "-65"
+   "cls": "LONG UNWINDING",
+   "time": "14:36",
+   "d_price": "-17",
+   "d_oi": "-195"
   },
   "5": {
-   "cls": "SHORT COVERING",
-   "time": "14:30",
-   "d_price": "20",
-   "d_oi": "-325"
+   "cls": "LONG UNWINDING",
+   "time": "14:35",
+   "d_price": "-2.4",
+   "d_oi": "-65"
   },
   "15": {
    "cls": "LONG BUILDUP",
@@ -839,39 +846,9 @@
    "d_oi": "-123890"
   }
  },
- "decision": "STRONG LONG",
- "decision_score": 4,
+ "decision": "NEUTRAL",
+ "decision_score": 0,
  "signals": [
-  {
-   "time": "11:20",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "25792",
-   "close": "25791.3",
-   "oi_start": "12151360",
-   "oi_end": "12135370",
-   "d_price": "-0.7",
-   "d_oi": "-15990",
-   "classification": "LONG UNWINDING",
-   "score": "-1",
-   "decision_score": "2",
-   "decision": "LONG"
-  },
-  {
-   "time": "11:21",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25794.8",
-   "close": "25797",
-   "oi_start": "12141090",
-   "oi_end": "12136670",
-   "d_price": "2.2",
-   "d_oi": "-4420",
-   "classification": "SHORT COVERING",
-   "score": "1",
-   "decision_score": "2",
-   "decision": "LONG"
-  },
   {
    "time": "11:24",
    "symbol": "NIFTY",
@@ -2641,6 +2618,36 @@
    "score": "1",
    "decision_score": "4",
    "decision": "STRONG LONG"
+  },
+  {
+   "time": "14:35",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25780",
+   "close": "25777.6",
+   "oi_start": "12183925",
+   "oi_end": "12183860",
+   "d_price": "-2.4",
+   "d_oi": "-65",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "14:36",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25790",
+   "close": "25773",
+   "oi_start": "12183860",
+   "oi_end": "12183665",
+   "d_price": "-17",
+   "d_oi": "-195",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
   }
  ],
  "trades": [
@@ -2758,10 +2765,10 @@
    "spot_entry": 25614.9,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": null,
+   "exit_px": 190,
    "reason": "OPEN",
-   "pts": null,
-   "rs": null
+   "pts": -1.05,
+   "rs": -68
   },
   {
    "date": "2026-12-03",
