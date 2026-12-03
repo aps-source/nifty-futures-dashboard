@@ -1,19 +1,63 @@
 {
- "updated": "2026-12-03 12:37:12",
+ "updated": "2026-12-03 12:38:44",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25509.9,
+   "chg_pts": -160.1,
+   "chg_pct": -0.62
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 62983.7,
+   "chg_pts": -801.85,
+   "chg_pct": -1.26
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 83085.56,
+   "chg_pts": -545.13,
+   "chg_pct": -0.65
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 15.72,
+   "chg_pts": -0.38,
+   "chg_pct": -2.36
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 8082,
+   "chg_pts": -11,
+   "chg_pct": -0.14
+  },
+  {
+   "name": "GOLD",
+   "ltp": 125832,
+   "chg_pts": 1065,
+   "chg_pct": 0.85
+  },
+  {
+   "name": "SILVER",
+   "ltp": 157273,
+   "chg_pts": 2763,
+   "chg_pct": 1.79
+  }
+ ],
  "oc": {
-  "spot": 25516.2,
+  "spot": 25509.8,
   "expiry": "2026-12-08",
   "res_strike": 26000.0,
-  "res_oi": 14750645,
-  "res_pct": 1.9,
+  "res_oi": 14744210,
+  "res_pct": 1.92,
   "sup_strike": 25000.0,
-  "sup_oi": 10156640,
-  "sup_pct": 2.02,
+  "sup_oi": 10163530,
+  "sup_pct": 2.0,
   "max_pain": 25650.0,
-  "mp_pct": 0.52,
-  "pcr": 0.634,
+  "mp_pct": 0.55,
+  "pcr": 0.633,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -490,9 +534,9 @@
    {
     "time": 1796281560,
     "open": 25512.4,
-    "high": 25517.1,
+    "high": 25519.6,
     "low": 25506.05,
-    "close": 25514.45
+    "close": 25509.65
    }
   ]
  },
@@ -2493,12 +2537,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000204FAB51BD0>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
