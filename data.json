@@ -1,18 +1,62 @@
 {
- "updated": "2026-12-03 14:33:46",
+ "updated": "2026-12-03 14:34:57",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25606.1,
+   "chg_pts": -63.9,
+   "chg_pct": -0.25
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 63173.75,
+   "chg_pts": -611.8,
+   "chg_pct": -0.96
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 83397.58,
+   "chg_pts": -233.11,
+   "chg_pct": -0.28
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 15.56,
+   "chg_pts": -0.54,
+   "chg_pct": -3.35
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 8050,
+   "chg_pts": -43,
+   "chg_pct": -0.53
+  },
+  {
+   "name": "GOLD",
+   "ltp": 125092,
+   "chg_pts": 325,
+   "chg_pct": 0.26
+  },
+  {
+   "name": "SILVER",
+   "ltp": 156286,
+   "chg_pts": 1776,
+   "chg_pct": 1.15
+  }
+ ],
  "oc": {
-  "spot": 25616.7,
+  "spot": 25606.8,
   "expiry": "2026-12-08",
   "res_strike": 27000.0,
-  "res_oi": 13701415,
-  "res_pct": 5.4,
+  "res_oi": 13700570,
+  "res_pct": 5.44,
   "sup_strike": 25000.0,
-  "sup_oi": 10546120,
-  "sup_pct": 2.41,
+  "sup_oi": 10551385,
+  "sup_pct": 2.37,
   "max_pain": 25700.0,
-  "mp_pct": 0.33,
+  "mp_pct": 0.36,
   "pcr": 0.73,
   "suggests": "CALL side heavy - PUT bias"
  },
@@ -763,9 +807,9 @@
    {
     "time": 1796288580,
     "open": 25614.15,
-    "high": 25619.95,
-    "low": 25613.55,
-    "close": 25617.0
+    "high": 25621.25,
+    "low": 25604.15,
+    "close": 25607.05
    }
   ]
  },
@@ -2714,10 +2758,10 @@
    "spot_entry": 25614.9,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 200.35,
+   "exit_px": null,
    "reason": "OPEN",
-   "pts": 9.3,
-   "rs": 604
+   "pts": null,
+   "rs": null
   },
   {
    "date": "2026-12-03",
@@ -2817,12 +2861,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
