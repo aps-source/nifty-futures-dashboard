@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-03 09:33:57",
+ "updated": "2026-12-03 09:35:08",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25766.15,
-   "chg_pts": 96.15,
-   "chg_pct": 0.37
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63837.95,
-   "chg_pts": 52.4,
-   "chg_pct": 0.08
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 83992.48,
-   "chg_pts": 361.79,
-   "chg_pct": 0.43
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 15.12,
-   "chg_pts": -0.98,
-   "chg_pct": -6.09
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 8118,
-   "chg_pts": 25,
-   "chg_pct": 0.31
-  },
-  {
-   "name": "GOLD",
-   "ltp": 125722,
-   "chg_pts": 955,
-   "chg_pct": 0.77
-  },
-  {
-   "name": "SILVER",
-   "ltp": 157975,
-   "chg_pts": 3465,
-   "chg_pct": 2.24
-  }
- ],
  "oc": {
-  "spot": 25758.5,
+  "spot": 25750,
   "expiry": "2026-12-08",
   "res_strike": 27000.0,
-  "res_oi": 11756355,
-  "res_pct": 4.82,
+  "res_oi": 11689600,
+  "res_pct": 4.85,
   "sup_strike": 25000.0,
-  "sup_oi": 8867040,
-  "sup_pct": 2.94,
+  "sup_oi": 8940685,
+  "sup_pct": 2.91,
   "max_pain": 25750.0,
-  "mp_pct": -0.03,
-  "pcr": 0.751,
+  "mp_pct": 0.0,
+  "pcr": 0.752,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -108,8 +64,8 @@
     "time": 1796270580,
     "open": 25776.0,
     "high": 25778.6,
-    "low": 25757.25,
-    "close": 25757.9
+    "low": 25746.7,
+    "close": 25749.25
    }
   ]
  },
@@ -121,10 +77,10 @@
    "d_oi": "3055"
   },
   "5": {
-   "cls": "LONG BUILDUP",
-   "time": "09:30",
-   "d_price": "50.8",
-   "d_oi": "16120"
+   "cls": "SHORT BUILDUP",
+   "time": "09:35",
+   "d_price": "-26",
+   "d_oi": "13975"
   },
   "15": {
    "cls": "SHORT COVERING",
@@ -133,8 +89,8 @@
    "d_oi": "-93405"
   }
  },
- "decision": "STRONG LONG",
- "decision_score": 3,
+ "decision": "LONG",
+ "decision_score": 1,
  "signals": [
   {
    "time": "09:18",
@@ -285,6 +241,21 @@
    "score": "1",
    "decision_score": "3",
    "decision": "STRONG LONG"
+  },
+  {
+   "time": "09:35",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25908",
+   "close": "25882",
+   "oi_start": "11944530",
+   "oi_end": "11958505",
+   "d_price": "-26",
+   "d_oi": "13975",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "1",
+   "decision": "LONG"
   }
  ],
  "trades": [
@@ -300,10 +271,10 @@
    "spot_entry": 25777.85,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 179,
+   "exit_px": 176.9,
    "reason": "OPEN",
-   "pts": -8.35,
-   "rs": -543
+   "pts": -10.45,
+   "rs": -679
   }
  ],
  "instrument": {
@@ -335,10 +306,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
