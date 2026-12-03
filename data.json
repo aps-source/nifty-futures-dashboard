@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-03 10:10:36",
+ "updated": "2026-12-03 10:11:47",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25610.8,
-   "chg_pts": -59.2,
-   "chg_pct": -0.23
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63526.9,
-   "chg_pts": -258.65,
-   "chg_pct": -0.41
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 83458.26,
-   "chg_pts": -172.43,
-   "chg_pct": -0.21
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 15.56,
-   "chg_pts": -0.54,
-   "chg_pct": -3.35
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 8115,
-   "chg_pts": 22,
-   "chg_pct": 0.27
-  },
-  {
-   "name": "GOLD",
-   "ltp": 125643,
-   "chg_pts": 876,
-   "chg_pct": 0.7
-  },
-  {
-   "name": "SILVER",
-   "ltp": 157540,
-   "chg_pts": 3030,
-   "chg_pct": 1.96
-  }
- ],
  "oc": {
-  "spot": 25606.7,
+  "spot": 25602.2,
   "expiry": "2026-12-08",
   "res_strike": 26000.0,
-  "res_oi": 12815205,
-  "res_pct": 1.54,
+  "res_oi": 12978355,
+  "res_pct": 1.55,
   "sup_strike": 25000.0,
-  "sup_oi": 9028695,
-  "sup_pct": 2.37,
+  "sup_oi": 9059245,
+  "sup_pct": 2.35,
   "max_pain": 25700.0,
-  "mp_pct": 0.36,
-  "pcr": 0.686,
+  "mp_pct": 0.38,
+  "pcr": 0.685,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -193,7 +149,7 @@
     "open": 25584.7,
     "high": 25615.7,
     "low": 25584.7,
-    "close": 25607.3
+    "close": 25603.8
    }
   ]
  },
@@ -748,10 +704,10 @@
    "spot_entry": 25607.9,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 159.9,
+   "exit_px": 159.6,
    "reason": "OPEN",
-   "pts": -0.15,
-   "rs": -10
+   "pts": -0.45,
+   "rs": -29
   }
  ],
  "instrument": {
@@ -783,10 +739,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
