@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-03 11:21:51",
+ "updated": "2026-12-03 11:23:23",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25644.2,
-   "chg_pts": -25.8,
-   "chg_pct": -0.1
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63433.65,
-   "chg_pts": -351.9,
-   "chg_pct": -0.55
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 83531.7,
-   "chg_pts": -98.99,
-   "chg_pct": -0.12
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 15.41,
-   "chg_pts": -0.69,
-   "chg_pct": -4.29
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 8036,
-   "chg_pts": -57,
-   "chg_pct": -0.7
-  },
-  {
-   "name": "GOLD",
-   "ltp": 124760,
-   "chg_pts": -7,
-   "chg_pct": -0.01
-  },
-  {
-   "name": "SILVER",
-   "ltp": 155991,
-   "chg_pts": 1481,
-   "chg_pct": 0.96
-  }
- ],
  "oc": {
-  "spot": 25647.8,
+  "spot": 25653.6,
   "expiry": "2026-12-08",
   "res_strike": 27000.0,
-  "res_oi": 13894855,
-  "res_pct": 5.27,
+  "res_oi": 13821145,
+  "res_pct": 5.25,
   "sup_strike": 25000.0,
-  "sup_oi": 9287200,
-  "sup_pct": 2.53,
+  "sup_oi": 9261200,
+  "sup_pct": 2.55,
   "max_pain": 25700.0,
-  "mp_pct": 0.2,
-  "pcr": 0.692,
+  "mp_pct": 0.18,
+  "pcr": 0.693,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -359,18 +315,25 @@
    {
     "time": 1796277060,
     "open": 25638.45,
-    "high": 25648.15,
+    "high": 25650.75,
     "low": 25635.6,
-    "close": 25644.15
+    "close": 25650.75
+   },
+   {
+    "time": 1796277240,
+    "open": 25650.75,
+    "high": 25656.8,
+    "low": 25645.15,
+    "close": 25649.95
    }
   ]
  },
  "mtf": {
   "3": {
    "cls": "SHORT COVERING",
-   "time": "11:21",
-   "d_price": "2.2",
-   "d_oi": "-4420"
+   "time": "11:24",
+   "d_price": "18",
+   "d_oi": "-1625"
   },
   "5": {
    "cls": "LONG UNWINDING",
@@ -1548,6 +1511,21 @@
    "score": "1",
    "decision_score": "2",
    "decision": "LONG"
+  },
+  {
+   "time": "11:24",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25797",
+   "close": "25815",
+   "oi_start": "12136670",
+   "oi_end": "12135045",
+   "d_price": "18",
+   "d_oi": "-1625",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
   }
  ],
  "trades": [
@@ -1614,10 +1592,10 @@
    "spot_entry": 25631.8,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 212.1,
+   "exit_px": 218.85,
    "reason": "OPEN",
-   "pts": 7.85,
-   "rs": 510
+   "pts": 14.6,
+   "rs": 949
   },
   {
    "date": "2026-12-03",
@@ -1682,10 +1660,10 @@
    "spot_entry": 25631.8,
    "strat": "C",
    "exit_t": null,
-   "exit_px": 212.1,
+   "exit_px": 218.85,
    "reason": "OPEN",
-   "pts": 7.85,
-   "rs": 510
+   "pts": 14.6,
+   "rs": 949
   }
  ],
  "instrument": {
@@ -1717,10 +1695,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1077)')))"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
