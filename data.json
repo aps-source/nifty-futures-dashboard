@@ -1,18 +1,62 @@
 {
- "updated": "2026-12-03 14:57:59",
+ "updated": "2026-12-03 14:59:25",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25571.1,
+   "chg_pts": -98.9,
+   "chg_pct": -0.39
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 63070.2,
+   "chg_pts": -715.35,
+   "chg_pct": -1.12
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 83270.88,
+   "chg_pts": -359.81,
+   "chg_pct": -0.43
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 15.6,
+   "chg_pts": -0.5,
+   "chg_pct": -3.11
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 8055,
+   "chg_pts": -38,
+   "chg_pct": -0.47
+  },
+  {
+   "name": "GOLD",
+   "ltp": 125216,
+   "chg_pts": 449,
+   "chg_pct": 0.36
+  },
+  {
+   "name": "SILVER",
+   "ltp": 156500,
+   "chg_pts": 1990,
+   "chg_pct": 1.29
+  }
+ ],
  "oc": {
-  "spot": 25566,
+  "spot": 25570.9,
   "expiry": "2026-12-08",
   "res_strike": 27000.0,
-  "res_oi": 13937625,
-  "res_pct": 5.61,
+  "res_oi": 13891475,
+  "res_pct": 5.59,
   "sup_strike": 25000.0,
-  "sup_oi": 10620610,
-  "sup_pct": 2.21,
+  "sup_oi": 10638875,
+  "sup_pct": 2.23,
   "max_pain": 25700.0,
-  "mp_pct": 0.52,
+  "mp_pct": 0.5,
   "pcr": 0.72,
   "suggests": "CALL side heavy - PUT bias"
  },
@@ -821,7 +865,7 @@
     "open": 25577.7,
     "high": 25579.65,
     "low": 25564.15,
-    "close": 25566.4
+    "close": 25570.35
    }
   ]
  },
@@ -2873,12 +2917,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000204FAB51BD0>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
