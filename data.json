@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-03 13:45:54",
+ "updated": "2026-12-03 13:47:05",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25606.35,
-   "chg_pts": -63.65,
-   "chg_pct": -0.25
+   "ltp": 25598.65,
+   "chg_pts": -71.35,
+   "chg_pct": -0.28
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63234.05,
-   "chg_pts": -551.5,
-   "chg_pct": -0.86
+   "ltp": 63207,
+   "chg_pts": -578.55,
+   "chg_pct": -0.91
   },
   {
    "name": "SENSEX",
-   "ltp": 83415.18,
-   "chg_pts": -215.51,
-   "chg_pct": -0.26
+   "ltp": 83377.15,
+   "chg_pts": -253.54,
+   "chg_pct": -0.3
   },
   {
    "name": "INDIA VIX",
-   "ltp": 15.65,
-   "chg_pts": -0.45,
-   "chg_pct": -2.8
+   "ltp": 15.68,
+   "chg_pts": -0.42,
+   "chg_pct": -2.61
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 8074,
-   "chg_pts": -19,
-   "chg_pct": -0.23
+   "ltp": 8079,
+   "chg_pts": -14,
+   "chg_pct": -0.17
   },
   {
    "name": "GOLD",
@@ -46,20 +46,6 @@
    "chg_pct": 1.56
   }
  ],
- "oc": {
-  "spot": 25605,
-  "expiry": "2026-12-08",
-  "res_strike": 27000.0,
-  "res_oi": 13591370,
-  "res_pct": 5.45,
-  "sup_strike": 25000.0,
-  "sup_oi": 10351770,
-  "sup_pct": 2.36,
-  "max_pain": 25700.0,
-  "mp_pct": 0.37,
-  "pcr": 0.696,
-  "suggests": "CALL side heavy - PUT bias"
- },
  "charts": {
   "NIFTY": [
    {
@@ -696,8 +682,8 @@
     "time": 1796285700,
     "open": 25618.4,
     "high": 25620.5,
-    "low": 25604.7,
-    "close": 25606.65
+    "low": 25595.65,
+    "close": 25596.35
    }
   ]
  },
@@ -2629,10 +2615,10 @@
    "spot_entry": 25577.75,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 226.65,
+   "exit_px": 222.3,
    "reason": "OPEN",
-   "pts": 16.2,
-   "rs": 1053
+   "pts": 11.85,
+   "rs": 770
   },
   {
    "date": "2026-12-03",
@@ -2732,11 +2718,13 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002048703B250>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": true,
+  "oc_ok": false,
   "tracker_running": true,
   "weekday": true
  }
