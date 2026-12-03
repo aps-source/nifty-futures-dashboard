@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-03 14:21:24",
+ "updated": "2026-12-03 14:22:33",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25587.5,
-   "chg_pts": -82.5,
-   "chg_pct": -0.32
+   "ltp": 25591.75,
+   "chg_pts": -78.25,
+   "chg_pct": -0.3
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63122,
-   "chg_pts": -663.55,
-   "chg_pct": -1.04
+   "ltp": 63129.55,
+   "chg_pts": -656.0,
+   "chg_pct": -1.03
   },
   {
    "name": "SENSEX",
-   "ltp": 83351.43,
-   "chg_pts": -279.26,
+   "ltp": 83353.18,
+   "chg_pts": -277.51,
    "chg_pct": -0.33
   },
   {
    "name": "INDIA VIX",
-   "ltp": 15.67,
-   "chg_pts": -0.43,
-   "chg_pct": -2.67
+   "ltp": 15.64,
+   "chg_pts": -0.46,
+   "chg_pct": -2.86
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 8056,
-   "chg_pts": -37,
-   "chg_pct": -0.46
+   "ltp": 8053,
+   "chg_pts": -40,
+   "chg_pct": -0.49
   },
   {
    "name": "GOLD",
@@ -46,20 +46,6 @@
    "chg_pct": 1.42
   }
  ],
- "oc": {
-  "spot": 25587.1,
-  "expiry": "2026-12-08",
-  "res_strike": 27000.0,
-  "res_oi": 13379470,
-  "res_pct": 5.52,
-  "sup_strike": 25000.0,
-  "sup_oi": 10518300,
-  "sup_pct": 2.29,
-  "max_pain": 25700.0,
-  "mp_pct": 0.44,
-  "pcr": 0.735,
-  "suggests": "CALL side heavy - PUT bias"
- },
  "charts": {
   "NIFTY": [
    {
@@ -779,9 +765,9 @@
    {
     "time": 1796287860,
     "open": 25586.2,
-    "high": 25593.25,
+    "high": 25596.45,
     "low": 25584.15,
-    "close": 25588.55
+    "close": 25589.4
    }
   ]
  },
@@ -2816,11 +2802,13 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002048703B4D0>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": true,
+  "oc_ok": false,
   "tracker_running": true,
   "weekday": true
  }
