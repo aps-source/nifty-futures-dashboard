@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-07 13:57:51",
+ "updated": "2026-12-07 13:59:07",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25753.05,
-   "chg_pts": 54.15,
-   "chg_pct": 0.21
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63897.45,
-   "chg_pts": -221.3,
-   "chg_pct": -0.35
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 83956.63,
-   "chg_pts": 159.69,
-   "chg_pct": 0.19
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 15.08,
-   "chg_pts": 0.02,
-   "chg_pct": 0.13
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7883,
-   "chg_pts": 165,
-   "chg_pct": 2.14
-  },
-  {
-   "name": "GOLD",
-   "ltp": 130929,
-   "chg_pts": 687,
-   "chg_pct": 0.53
-  },
-  {
-   "name": "SILVER",
-   "ltp": 162207,
-   "chg_pts": -172,
-   "chg_pct": -0.11
-  }
- ],
  "oc": {
-  "spot": 25754.8,
+  "spot": 25751.8,
   "expiry": "2026-12-08",
   "res_strike": 25800.0,
-  "res_oi": 24578515,
-  "res_pct": 0.18,
+  "res_oi": 24686935,
+  "res_pct": 0.19,
   "sup_strike": 25700.0,
-  "sup_oi": 24230245,
-  "sup_pct": 0.21,
+  "sup_oi": 24053705,
+  "sup_pct": 0.2,
   "max_pain": 25750.0,
-  "mp_pct": -0.02,
-  "pcr": 0.931,
+  "mp_pct": -0.01,
+  "pcr": 0.928,
   "suggests": "Balanced"
  },
  "charts": {
@@ -723,9 +679,9 @@
    {
     "time": 1796632020,
     "open": 25747.4,
-    "high": 25754.9,
+    "high": 25757.15,
     "low": 25745.65,
-    "close": 25754.0
+    "close": 25749.85
    }
   ]
  },
@@ -2674,10 +2630,10 @@
    "spot_entry": 25746.85,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 95.9,
+   "exit_px": 95.85,
    "reason": "OPEN",
-   "pts": 2.8,
-   "rs": 182
+   "pts": 2.75,
+   "rs": 179
   },
   {
    "date": "2026-12-07",
@@ -2777,10 +2733,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
