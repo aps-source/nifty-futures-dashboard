@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-07 11:29:08",
+ "updated": "2026-12-07 11:30:18",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25758.3,
-   "chg_pts": 59.4,
-   "chg_pct": 0.23
+   "ltp": 25751.85,
+   "chg_pts": 52.95,
+   "chg_pct": 0.21
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63960.65,
-   "chg_pts": -158.1,
-   "chg_pct": -0.25
+   "ltp": 63941.9,
+   "chg_pts": -176.85,
+   "chg_pct": -0.28
   },
   {
    "name": "SENSEX",
-   "ltp": 83967.09,
-   "chg_pts": 170.15,
-   "chg_pct": 0.2
+   "ltp": 83955.57,
+   "chg_pts": 158.63,
+   "chg_pct": 0.19
   },
   {
    "name": "INDIA VIX",
@@ -35,8 +35,8 @@
   },
   {
    "name": "GOLD",
-   "ltp": 129450,
-   "chg_pts": -792,
+   "ltp": 129444,
+   "chg_pts": -798,
    "chg_pct": -0.61
   },
   {
@@ -47,17 +47,17 @@
   }
  ],
  "oc": {
-  "spot": 25759.6,
+  "spot": 25752,
   "expiry": "2026-12-08",
-  "res_strike": 25800.0,
-  "res_oi": 22787440,
-  "res_pct": 0.16,
+  "res_strike": 26000.0,
+  "res_oi": 22475180,
+  "res_pct": 0.96,
   "sup_strike": 25700.0,
-  "sup_oi": 23521290,
-  "sup_pct": 0.23,
+  "sup_oi": 23676120,
+  "sup_pct": 0.2,
   "max_pain": 25750.0,
-  "mp_pct": -0.04,
-  "pcr": 1.03,
+  "mp_pct": -0.01,
+  "pcr": 1.035,
   "suggests": "Balanced"
  },
  "charts": {
@@ -374,29 +374,36 @@
     "time": 1796623020,
     "open": 25762.5,
     "high": 25769.75,
-    "low": 25758.1,
-    "close": 25759.5
+    "low": 25752.75,
+    "close": 25754.45
+   },
+   {
+    "time": 1796623200,
+    "open": 25754.0,
+    "high": 25755.9,
+    "low": 25751.0,
+    "close": 25752.4
    }
   ]
  },
  "mtf": {
   "3": {
    "cls": "SHORT BUILDUP",
-   "time": "11:27",
-   "d_price": "-5.0",
-   "d_oi": "4030"
+   "time": "11:30",
+   "d_price": "-4.3",
+   "d_oi": "130"
   },
   "5": {
    "cls": "SHORT BUILDUP",
-   "time": "11:25",
-   "d_price": "-17.5",
-   "d_oi": "2600"
+   "time": "11:30",
+   "d_price": "-19",
+   "d_oi": "2795"
   },
   "15": {
-   "cls": "SHORT COVERING",
-   "time": "11:15",
-   "d_price": "49.7",
-   "d_oi": "-7345"
+   "cls": "SHORT BUILDUP",
+   "time": "11:30",
+   "d_price": "-22",
+   "d_oi": "13000"
   },
   "60": {
    "cls": "SHORT COVERING",
@@ -405,8 +412,8 @@
    "d_oi": "-21645"
   }
  },
- "decision": "NEUTRAL",
- "decision_score": 0,
+ "decision": "SHORT",
+ "decision_score": -2,
  "signals": [
   {
    "time": "09:18",
@@ -1607,6 +1614,51 @@
    "score": "-1",
    "decision_score": "0",
    "decision": "NEUTRAL"
+  },
+  {
+   "time": "11:30",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25892.3",
+   "close": "25888",
+   "oi_start": "12063220",
+   "oi_end": "12063350",
+   "d_price": "-4.3",
+   "d_oi": "130",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "11:30",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25907",
+   "close": "25888",
+   "oi_start": "12060555",
+   "oi_end": "12063350",
+   "d_price": "-19",
+   "d_oi": "2795",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "11:30",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "25910",
+   "close": "25888",
+   "oi_start": "12050350",
+   "oi_end": "12063350",
+   "d_price": "-22",
+   "d_oi": "13000",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-2",
+   "decision": "SHORT"
   }
  ],
  "trades": [
@@ -1671,12 +1723,12 @@
    "entry_px": 105.1,
    "score": 4,
    "spot_entry": 25788.8,
-   "strat": "v1",
-   "exit_t": null,
-   "exit_px": 89.95,
-   "reason": "OPEN",
-   "pts": -15.15,
-   "rs": -985
+   "exit_t": "11:30",
+   "exit_px": 85.35,
+   "reason": "score flip (-2)",
+   "pts": -19.75,
+   "rs": -1434,
+   "strat": "v1"
   },
   {
    "date": "2026-12-07",
@@ -1755,9 +1807,9 @@
   "books": {
    "v1": {
     "desc": "3/5/15/60m, enter at |score|>=3",
-    "open": true,
-    "total_trades": 97,
-    "total_rs": -8250
+    "open": false,
+    "total_trades": 98,
+    "total_rs": -9684
    },
    "v2": {
     "desc": "5/15/60m all agree, max 2/day",
