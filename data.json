@@ -1,21 +1,51 @@
 {
- "updated": "2026-12-07 13:34:44",
+ "updated": "2026-12-07 13:35:57",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "oc": {
-  "spot": 25754.3,
-  "expiry": "2026-12-08",
-  "res_strike": 25800.0,
-  "res_oi": 24059620,
-  "res_pct": 0.18,
-  "sup_strike": 25700.0,
-  "sup_oi": 24782290,
-  "sup_pct": 0.21,
-  "max_pain": 25750.0,
-  "mp_pct": -0.02,
-  "pcr": 0.956,
-  "suggests": "Balanced"
- },
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25751.65,
+   "chg_pts": 52.75,
+   "chg_pct": 0.21
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 63923.25,
+   "chg_pts": -195.5,
+   "chg_pct": -0.3
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 83939.66,
+   "chg_pts": 142.72,
+   "chg_pct": 0.17
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 15.12,
+   "chg_pts": 0.06,
+   "chg_pct": 0.4
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7851,
+   "chg_pts": 133,
+   "chg_pct": 1.72
+  },
+  {
+   "name": "GOLD",
+   "ltp": 130304,
+   "chg_pts": 62,
+   "chg_pct": 0.05
+  },
+  {
+   "name": "SILVER",
+   "ltp": 161148,
+   "chg_pts": -1231,
+   "chg_pct": -0.76
+  }
+ ],
  "charts": {
   "NIFTY": [
    {
@@ -623,24 +653,31 @@
    {
     "time": 1796630580,
     "open": 25751.4,
-    "high": 25755.3,
+    "high": 25756.25,
     "low": 25747.4,
-    "close": 25754.4
+    "close": 25752.2
+   },
+   {
+    "time": 1796630760,
+    "open": 25751.6,
+    "high": 25752.9,
+    "low": 25748.9,
+    "close": 25749.8
    }
   ]
  },
  "mtf": {
   "3": {
    "cls": "LONG BUILDUP",
-   "time": "13:33",
-   "d_price": "9.2",
-   "d_oi": "1365"
+   "time": "13:36",
+   "d_price": "0",
+   "d_oi": "2990"
   },
   "5": {
-   "cls": "SHORT BUILDUP",
-   "time": "13:30",
-   "d_price": "-2.4",
-   "d_oi": "2015"
+   "cls": "LONG BUILDUP",
+   "time": "13:35",
+   "d_price": "9.2",
+   "d_oi": "1495"
   },
   "15": {
    "cls": "LONG UNWINDING",
@@ -655,39 +692,9 @@
    "d_oi": "70915"
   }
  },
- "decision": "NEUTRAL",
- "decision_score": 0,
+ "decision": "LONG",
+ "decision_score": 2,
  "signals": [
-  {
-   "time": "10:20",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "25830",
-   "close": "25835",
-   "oi_start": "12071995",
-   "oi_end": "12057825",
-   "d_price": "5",
-   "d_oi": "-14170",
-   "classification": "SHORT COVERING",
-   "score": "1",
-   "decision_score": "0",
-   "decision": "NEUTRAL"
-  },
-  {
-   "time": "10:21",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25835",
-   "close": "25858",
-   "oi_start": "12059515",
-   "oi_end": "12057825",
-   "d_price": "23",
-   "d_oi": "-1690",
-   "classification": "SHORT COVERING",
-   "score": "1",
-   "decision_score": "0",
-   "decision": "NEUTRAL"
-  },
   {
    "time": "10:24",
    "symbol": "NIFTY",
@@ -2457,6 +2464,36 @@
    "score": "1",
    "decision_score": "0",
    "decision": "NEUTRAL"
+  },
+  {
+   "time": "13:35",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25885.8",
+   "close": "25895",
+   "oi_start": "12124970",
+   "oi_end": "12126465",
+   "d_price": "9.2",
+   "d_oi": "1495",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "13:36",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25895",
+   "close": "25895",
+   "oi_start": "12126335",
+   "oi_end": "12129325",
+   "d_price": "0",
+   "d_oi": "2990",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
   }
  ],
  "trades": [
@@ -2661,12 +2698,12 @@
   "live_book": "v2"
  },
  "errors": [
-  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001E2AA307750>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
  ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
-  "oc_ok": true,
+  "quotes_ok": true,
+  "oc_ok": false,
   "tracker_running": true,
   "weekday": true
  }
