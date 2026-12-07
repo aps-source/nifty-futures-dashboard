@@ -1,19 +1,63 @@
 {
- "updated": "2026-12-07 09:48:04",
+ "updated": "2026-12-07 09:49:15",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25780,
+   "chg_pts": 81.1,
+   "chg_pct": 0.32
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 64051.75,
+   "chg_pts": -67.0,
+   "chg_pct": -0.1
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 84038.77,
+   "chg_pts": 241.83,
+   "chg_pct": 0.29
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 15.14,
+   "chg_pts": 0.08,
+   "chg_pct": 0.53
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7851,
+   "chg_pts": 133,
+   "chg_pct": 1.72
+  },
+  {
+   "name": "GOLD",
+   "ltp": 129991,
+   "chg_pts": -251,
+   "chg_pct": -0.19
+  },
+  {
+   "name": "SILVER",
+   "ltp": 160967,
+   "chg_pts": -1412,
+   "chg_pct": -0.87
+  }
+ ],
  "oc": {
-  "spot": 25783.2,
+  "spot": 25778.5,
   "expiry": "2026-12-08",
   "res_strike": 25800.0,
-  "res_oi": 19159400,
-  "res_pct": 0.07,
+  "res_oi": 19140550,
+  "res_pct": 0.08,
   "sup_strike": 25700.0,
-  "sup_oi": 20613710,
-  "sup_pct": 0.32,
+  "sup_oi": 20871630,
+  "sup_pct": 0.3,
   "max_pain": 25750.0,
-  "mp_pct": -0.13,
-  "pcr": 1.012,
+  "mp_pct": -0.11,
+  "pcr": 1.018,
   "suggests": "Balanced"
  },
  "charts": {
@@ -99,8 +143,8 @@
     "time": 1796617080,
     "open": 25785.8,
     "high": 25785.8,
-    "low": 25780.2,
-    "close": 25782.55
+    "low": 25775.5,
+    "close": 25779.4
    }
   ]
  },
@@ -426,10 +470,10 @@
    "spot_entry": 25777.8,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 111.15,
+   "exit_px": 110.2,
    "reason": "OPEN",
-   "pts": 0.6,
-   "rs": 39
+   "pts": -0.35,
+   "rs": -23
   }
  ],
  "instrument": {
@@ -461,12 +505,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
