@@ -1,65 +1,51 @@
 {
- "updated": "2026-12-08 11:58:20",
+ "updated": "2026-12-08 11:59:33",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 26054.9,
-   "chg_pts": 133.7,
-   "chg_pct": 0.52
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 64232.4,
-   "chg_pts": -33.2,
-   "chg_pct": -0.05
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84953.04,
-   "chg_pts": 474.91,
-   "chg_pct": 0.56
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 14.47,
-   "chg_pts": -0.49,
-   "chg_pct": -3.28
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7540,
-   "chg_pts": -101,
-   "chg_pct": -1.32
-  },
-  {
-   "name": "GOLD",
-   "ltp": 130288,
-   "chg_pts": 746,
+   "ltp": 26070.3,
+   "chg_pts": 149.1,
    "chg_pct": 0.58
   },
   {
+   "name": "BANKNIFTY",
+   "ltp": 64290.7,
+   "chg_pts": 25.1,
+   "chg_pct": 0.04
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 84990.88,
+   "chg_pts": 512.75,
+   "chg_pct": 0.61
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 14.51,
+   "chg_pts": -0.45,
+   "chg_pct": -3.01
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7542,
+   "chg_pts": -99,
+   "chg_pct": -1.3
+  },
+  {
+   "name": "GOLD",
+   "ltp": 130300,
+   "chg_pts": 758,
+   "chg_pct": 0.59
+  },
+  {
    "name": "SILVER",
-   "ltp": 160670,
-   "chg_pts": 2652,
+   "ltp": 160677,
+   "chg_pts": 2659,
    "chg_pct": 1.68
   }
  ],
- "oc": {
-  "spot": 26060.5,
-  "expiry": "2026-12-08",
-  "res_strike": 26200.0,
-  "res_oi": 28917070,
-  "res_pct": 0.54,
-  "sup_strike": 26000.0,
-  "sup_oi": 36394150,
-  "sup_pct": 0.23,
-  "max_pain": 26050.0,
-  "mp_pct": -0.04,
-  "pcr": 1.494,
-  "suggests": "PUT side heavy - CALL bias"
- },
  "charts": {
   "NIFTY": [
    {
@@ -443,9 +429,9 @@
    {
     "time": 1796711220,
     "open": 26060.15,
-    "high": 26064.1,
+    "high": 26072.1,
     "low": 26053.8,
-    "close": 26059.35
+    "close": 26068.35
    }
   ]
  },
@@ -2082,11 +2068,13 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001F986F3F750>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": true,
+  "oc_ok": false,
   "tracker_running": true,
   "weekday": true
  }
