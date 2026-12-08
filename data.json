@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-08 14:28:45",
+ "updated": "2026-12-08 14:29:57",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25982.4,
-   "chg_pts": 61.2,
-   "chg_pct": 0.24
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 64209.85,
-   "chg_pts": -55.75,
-   "chg_pct": -0.09
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84686.65,
-   "chg_pts": 208.52,
-   "chg_pct": 0.25
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 14.4,
-   "chg_pts": -0.56,
-   "chg_pct": -3.74
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7607,
-   "chg_pts": -34,
-   "chg_pct": -0.44
-  },
-  {
-   "name": "GOLD",
-   "ltp": 129925,
-   "chg_pts": 383,
-   "chg_pct": 0.3
-  },
-  {
-   "name": "SILVER",
-   "ltp": 160410,
-   "chg_pts": 2392,
-   "chg_pct": 1.51
-  }
- ],
  "oc": {
-  "spot": 25985.5,
+  "spot": 25987.2,
   "expiry": "2026-12-08",
   "res_strike": 26000.0,
-  "res_oi": 47241285,
-  "res_pct": 0.06,
+  "res_oi": 44129865,
+  "res_pct": 0.05,
   "sup_strike": 25900.0,
-  "sup_oi": 38040665,
-  "sup_pct": 0.33,
+  "sup_oi": 36028135,
+  "sup_pct": 0.34,
   "max_pain": 26000.0,
-  "mp_pct": 0.06,
-  "pcr": 0.932,
+  "mp_pct": 0.05,
+  "pcr": 0.946,
   "suggests": "Balanced"
  },
  "charts": {
@@ -793,9 +749,16 @@
    {
     "time": 1796720220,
     "open": 25963.4,
-    "high": 25985.45,
+    "high": 25994.55,
     "low": 25960.2,
-    "close": 25985.05
+    "close": 25987.55
+   },
+   {
+    "time": 1796720400,
+    "open": 25987.75,
+    "high": 25988.35,
+    "low": 25986.4,
+    "close": 25988.35
    }
   ]
  },
@@ -2744,10 +2707,10 @@
    "spot_entry": 25982.9,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 7.45,
+   "exit_px": 7.4,
    "reason": "OPEN",
-   "pts": -0.4,
-   "rs": -26
+   "pts": -0.45,
+   "rs": -29
   },
   {
    "date": "2026-12-08",
@@ -2847,10 +2810,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
