@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-09 14:54:35",
+ "updated": "2026-12-09 14:55:45",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25931.15,
-   "chg_pts": -4.2,
-   "chg_pct": -0.02
+   "ltp": 25916.35,
+   "chg_pts": -19.0,
+   "chg_pct": -0.07
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 64294.7,
-   "chg_pts": 139.05,
-   "chg_pct": 0.22
+   "ltp": 64255.4,
+   "chg_pts": 99.75,
+   "chg_pct": 0.16
   },
   {
    "name": "SENSEX",
-   "ltp": 84546.73,
-   "chg_pts": 139.79,
-   "chg_pct": 0.17
+   "ltp": 84509.83,
+   "chg_pts": 102.89,
+   "chg_pct": 0.12
   },
   {
    "name": "INDIA VIX",
-   "ltp": 14.52,
-   "chg_pts": 0.09,
-   "chg_pct": 0.62
+   "ltp": 14.57,
+   "chg_pts": 0.14,
+   "chg_pct": 0.97
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7655,
-   "chg_pts": 54,
-   "chg_pct": 0.71
+   "ltp": 7658,
+   "chg_pts": 57,
+   "chg_pct": 0.75
   },
   {
    "name": "GOLD",
-   "ltp": 129770,
-   "chg_pts": 13,
-   "chg_pct": 0.01
+   "ltp": 129750,
+   "chg_pts": -7,
+   "chg_pct": -0.01
   },
   {
    "name": "SILVER",
-   "ltp": 158720,
-   "chg_pts": 37,
-   "chg_pct": 0.02
+   "ltp": 158655,
+   "chg_pts": -28,
+   "chg_pct": -0.02
   }
  ],
  "oc": {
-  "spot": 25930.4,
+  "spot": 25917.0,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 10877555,
-  "res_pct": 0.27,
+  "res_oi": 10799685,
+  "res_pct": 0.32,
   "sup_strike": 26000.0,
-  "sup_oi": 8204365,
-  "sup_pct": -0.27,
+  "sup_oi": 8139950,
+  "sup_pct": -0.32,
   "max_pain": 26000.0,
-  "mp_pct": 0.27,
-  "pcr": 0.875,
+  "mp_pct": 0.32,
+  "pcr": 0.881,
   "suggests": "Balanced"
  },
  "charts": {
@@ -857,8 +857,8 @@
     "time": 1796808240,
     "open": 25931.1,
     "high": 25932.4,
-    "low": 25928.05,
-    "close": 25930.9
+    "low": 25913.55,
+    "close": 25915.9
    }
   ]
  },
@@ -870,10 +870,10 @@
    "d_oi": "-7735"
   },
   "5": {
-   "cls": "SHORT COVERING",
-   "time": "14:50",
-   "d_price": "8.1",
-   "d_oi": "-7735"
+   "cls": "LONG UNWINDING",
+   "time": "14:55",
+   "d_price": "-3",
+   "d_oi": "-7085"
   },
   "15": {
    "cls": "SHORT COVERING",
@@ -888,24 +888,9 @@
    "d_oi": "-46735"
   }
  },
- "decision": "NEUTRAL",
- "decision_score": 0,
+ "decision": "SHORT",
+ "decision_score": -2,
  "signals": [
-  {
-   "time": "11:40",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "26088",
-   "close": "26099",
-   "oi_start": "12264070",
-   "oi_end": "12259650",
-   "d_price": "11",
-   "d_oi": "-4420",
-   "classification": "SHORT COVERING",
-   "score": "1",
-   "decision_score": "2",
-   "decision": "LONG"
-  },
   {
    "time": "11:42",
    "symbol": "NIFTY",
@@ -2690,6 +2675,21 @@
    "score": "-1",
    "decision_score": "0",
    "decision": "NEUTRAL"
+  },
+  {
+   "time": "14:55",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "26092",
+   "close": "26089",
+   "oi_start": "12212200",
+   "oi_end": "12205115",
+   "d_price": "-3",
+   "d_oi": "-7085",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "-2",
+   "decision": "SHORT"
   }
  ],
  "trades": [
