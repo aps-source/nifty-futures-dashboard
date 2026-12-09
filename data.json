@@ -1,19 +1,63 @@
 {
- "updated": "2026-12-09 14:08:50",
+ "updated": "2026-12-09 14:10:27",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25876.9,
+   "chg_pts": -58.45,
+   "chg_pct": -0.23
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 64091.8,
+   "chg_pts": -63.85,
+   "chg_pct": -0.1
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 84373.8,
+   "chg_pts": -33.14,
+   "chg_pct": -0.04
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 14.41,
+   "chg_pts": -0.02,
+   "chg_pct": -0.14
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7668,
+   "chg_pts": 67,
+   "chg_pct": 0.88
+  },
+  {
+   "name": "GOLD",
+   "ltp": 129421,
+   "chg_pts": -336,
+   "chg_pct": -0.26
+  },
+  {
+   "name": "SILVER",
+   "ltp": 158497,
+   "chg_pts": -186,
+   "chg_pct": -0.12
+  }
+ ],
  "oc": {
-  "spot": 25875.0,
+  "spot": 25876.0,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 13151385,
+  "res_oi": 13153465,
   "res_pct": 0.48,
   "sup_strike": 26000.0,
-  "sup_oi": 8303230,
+  "sup_oi": 8302775,
   "sup_pct": -0.48,
   "max_pain": 25950.0,
   "mp_pct": 0.29,
-  "pcr": 0.791,
+  "pcr": 0.79,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -707,24 +751,24 @@
    {
     "time": 1796805540,
     "open": 25876.75,
-    "high": 25876.75,
-    "low": 25874.1,
-    "close": 25874.65
+    "high": 25881.7,
+    "low": 25873.6,
+    "close": 25875.25
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG UNWINDING",
-   "time": "14:06",
-   "d_price": "-1.1",
-   "d_oi": "-3380"
+   "cls": "SHORT COVERING",
+   "time": "14:09",
+   "d_price": "4",
+   "d_oi": "-1300"
   },
   "5": {
    "cls": "SHORT COVERING",
-   "time": "14:05",
-   "d_price": "30",
-   "d_oi": "-1885"
+   "time": "14:10",
+   "d_price": "8",
+   "d_oi": "-6045"
   },
   "15": {
    "cls": "SHORT BUILDUP",
@@ -739,39 +783,9 @@
    "d_oi": "28210"
   }
  },
- "decision": "SHORT",
- "decision_score": -2,
+ "decision": "NEUTRAL",
+ "decision_score": 0,
  "signals": [
-  {
-   "time": "10:54",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "26025",
-   "close": "26036.2",
-   "oi_start": "12250095",
-   "oi_end": "12248730",
-   "d_price": "11.2",
-   "d_oi": "-1365",
-   "classification": "SHORT COVERING",
-   "score": "1",
-   "decision_score": "2",
-   "decision": "LONG"
-  },
-  {
-   "time": "10:55",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "26041.4",
-   "close": "26035",
-   "oi_start": "12250095",
-   "oi_end": "12248535",
-   "d_price": "-6.4",
-   "d_oi": "-1560",
-   "classification": "LONG UNWINDING",
-   "score": "-1",
-   "decision_score": "0",
-   "decision": "NEUTRAL"
-  },
   {
    "time": "10:57",
    "symbol": "NIFTY",
@@ -2541,6 +2555,36 @@
    "score": "-1",
    "decision_score": "-2",
    "decision": "SHORT"
+  },
+  {
+   "time": "14:09",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "26030",
+   "close": "26034",
+   "oi_start": "12255035",
+   "oi_end": "12253735",
+   "d_price": "4",
+   "d_oi": "-1300",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "14:10",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "26035",
+   "close": "26043",
+   "oi_start": "12258155",
+   "oi_end": "12252110",
+   "d_price": "8",
+   "d_oi": "-6045",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
   }
  ],
  "trades": [
@@ -2692,10 +2736,10 @@
    "spot_entry": 25892,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 138.45,
+   "exit_px": 139.5,
    "reason": "OPEN",
-   "pts": 1.6,
-   "rs": 104
+   "pts": 2.65,
+   "rs": 172
   },
   {
    "date": "2026-12-09",
@@ -2795,12 +2839,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001B1A65D1590>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
