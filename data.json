@@ -1,51 +1,65 @@
 {
- "updated": "2026-12-09 14:15:28",
+ "updated": "2026-12-09 14:16:45",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25874.1,
-   "chg_pts": -61.25,
-   "chg_pct": -0.24
+   "ltp": 25870.6,
+   "chg_pts": -64.75,
+   "chg_pct": -0.25
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 64105,
-   "chg_pts": -50.65,
-   "chg_pct": -0.08
+   "ltp": 64097.95,
+   "chg_pts": -57.7,
+   "chg_pct": -0.09
   },
   {
    "name": "SENSEX",
-   "ltp": 84349.85,
-   "chg_pts": -57.09,
+   "ltp": 84350.79,
+   "chg_pts": -56.15,
    "chg_pct": -0.07
   },
   {
    "name": "INDIA VIX",
-   "ltp": 14.42,
-   "chg_pts": -0.01,
-   "chg_pct": -0.07
+   "ltp": 14.41,
+   "chg_pts": -0.02,
+   "chg_pct": -0.14
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7673,
-   "chg_pts": 72,
-   "chg_pct": 0.95
+   "ltp": 7661,
+   "chg_pts": 60,
+   "chg_pct": 0.79
   },
   {
    "name": "GOLD",
-   "ltp": 129502,
-   "chg_pts": -255,
-   "chg_pct": -0.2
+   "ltp": 129479,
+   "chg_pts": -278,
+   "chg_pct": -0.21
   },
   {
    "name": "SILVER",
-   "ltp": 158582,
-   "chg_pts": -101,
-   "chg_pct": -0.06
+   "ltp": 158334,
+   "chg_pts": -349,
+   "chg_pct": -0.22
   }
  ],
+ "oc": {
+  "spot": 25868.9,
+  "expiry": "2026-12-15",
+  "res_strike": 26000.0,
+  "res_oi": 13074360,
+  "res_pct": 0.51,
+  "sup_strike": 26000.0,
+  "sup_oi": 8408920,
+  "sup_pct": -0.51,
+  "max_pain": 25950.0,
+  "mp_pct": 0.31,
+  "pcr": 0.798,
+  "suggests": "CALL side heavy - PUT bias"
+ },
  "charts": {
   "NIFTY": [
    {
@@ -752,8 +766,8 @@
     "time": 1796805900,
     "open": 25874.6,
     "high": 25875.55,
-    "low": 25872.25,
-    "close": 25872.8
+    "low": 25867.7,
+    "close": 25868.3
    }
   ]
  },
@@ -2736,10 +2750,10 @@
    "spot_entry": 25892,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 138.75,
+   "exit_px": 141,
    "reason": "OPEN",
-   "pts": 1.9,
-   "rs": 124
+   "pts": 4.15,
+   "rs": 270
   },
   {
    "date": "2026-12-09",
@@ -2839,13 +2853,11 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "oc: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/optionchain"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": false,
+  "oc_ok": true,
   "tracker_running": true,
   "weekday": true
  }
