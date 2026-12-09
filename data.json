@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-09 10:52:48",
+ "updated": "2026-12-09 10:53:58",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25901.4,
-   "chg_pts": -33.95,
-   "chg_pct": -0.13
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 64076.7,
-   "chg_pts": -78.95,
-   "chg_pct": -0.12
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84457.32,
-   "chg_pts": 50.38,
-   "chg_pct": 0.06
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 14.71,
-   "chg_pts": 0.28,
-   "chg_pct": 1.94
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7637,
-   "chg_pts": 36,
-   "chg_pct": 0.47
-  },
-  {
-   "name": "GOLD",
-   "ltp": 129329,
-   "chg_pts": -428,
-   "chg_pct": -0.33
-  },
-  {
-   "name": "SILVER",
-   "ltp": 158200,
-   "chg_pts": -483,
-   "chg_pct": -0.3
-  }
- ],
  "oc": {
-  "spot": 25900.8,
+  "spot": 25901.8,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 11811085,
+  "res_oi": 11934455,
   "res_pct": 0.38,
   "sup_strike": 26000.0,
-  "sup_oi": 9649640,
+  "sup_oi": 9652305,
   "sup_pct": -0.38,
   "max_pain": 26000.0,
   "mp_pct": 0.38,
-  "pcr": 0.88,
+  "pcr": 0.877,
   "suggests": "Balanced"
  },
  "charts": {
@@ -291,7 +247,14 @@
     "open": 25892.2,
     "high": 25905.25,
     "low": 25888.65,
-    "close": 25900.55
+    "close": 25903.05
+   },
+   {
+    "time": 1796793840,
+    "open": 25902.95,
+    "high": 25904.15,
+    "low": 25901.45,
+    "close": 25902.5
    }
   ]
  },
@@ -1328,10 +1291,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001B1A65D1590>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
