@@ -1,18 +1,62 @@
 {
- "updated": "2026-12-09 13:27:23",
+ "updated": "2026-12-09 13:28:45",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25881.8,
+   "chg_pts": -53.55,
+   "chg_pct": -0.21
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 64093.4,
+   "chg_pts": -62.25,
+   "chg_pct": -0.1
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 84378.42,
+   "chg_pts": -28.52,
+   "chg_pct": -0.03
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 14.49,
+   "chg_pts": 0.06,
+   "chg_pct": 0.42
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7665,
+   "chg_pts": 64,
+   "chg_pct": 0.84
+  },
+  {
+   "name": "GOLD",
+   "ltp": 129470,
+   "chg_pts": -287,
+   "chg_pct": -0.22
+  },
+  {
+   "name": "SILVER",
+   "ltp": 158758,
+   "chg_pts": 75,
+   "chg_pct": 0.05
+  }
+ ],
  "oc": {
-  "spot": 25896.8,
+  "spot": 25878.8,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 12615135,
-  "res_pct": 0.4,
+  "res_oi": 12588225,
+  "res_pct": 0.47,
   "sup_strike": 26000.0,
-  "sup_oi": 9604335,
-  "sup_pct": -0.4,
+  "sup_oi": 9458280,
+  "sup_pct": -0.47,
   "max_pain": 26000.0,
-  "mp_pct": 0.4,
+  "mp_pct": 0.47,
   "pcr": 0.835,
   "suggests": "Balanced"
  },
@@ -610,8 +654,8 @@
     "time": 1796803020,
     "open": 25895.15,
     "high": 25900.75,
-    "low": 25894.85,
-    "close": 25895.8
+    "low": 25878.05,
+    "close": 25878.6
    }
   ]
  },
@@ -2594,10 +2638,10 @@
    "spot_entry": 25892,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 139.75,
+   "exit_px": 148,
    "reason": "OPEN",
-   "pts": 2.9,
-   "rs": 188
+   "pts": 11.15,
+   "rs": 725
   },
   {
    "date": "2026-12-09",
@@ -2697,12 +2741,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001B1A65D1590>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
