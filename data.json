@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-09 09:29:13",
+ "updated": "2026-12-09 09:30:24",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25984.4,
-   "chg_pts": 49.05,
-   "chg_pct": 0.19
+   "ltp": 25989.95,
+   "chg_pts": 54.6,
+   "chg_pct": 0.21
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 64426.6,
-   "chg_pts": 270.95,
-   "chg_pct": 0.42
+   "ltp": 64420.7,
+   "chg_pts": 265.05,
+   "chg_pct": 0.41
   },
   {
    "name": "SENSEX",
-   "ltp": 84719.44,
-   "chg_pts": 312.5,
-   "chg_pct": 0.37
+   "ltp": 84747.05,
+   "chg_pts": 340.11,
+   "chg_pct": 0.4
   },
   {
    "name": "INDIA VIX",
-   "ltp": 14.41,
-   "chg_pts": -0.02,
-   "chg_pct": -0.14
+   "ltp": 14.46,
+   "chg_pts": 0.03,
+   "chg_pct": 0.21
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7646,
-   "chg_pts": 45,
-   "chg_pct": 0.59
+   "ltp": 7644,
+   "chg_pts": 43,
+   "chg_pct": 0.57
   },
   {
    "name": "GOLD",
-   "ltp": 129801,
-   "chg_pts": 44,
-   "chg_pct": 0.03
+   "ltp": 129849,
+   "chg_pts": 92,
+   "chg_pct": 0.07
   },
   {
    "name": "SILVER",
-   "ltp": 159209,
-   "chg_pts": 526,
-   "chg_pct": 0.33
+   "ltp": 159274,
+   "chg_pts": 591,
+   "chg_pct": 0.37
   }
  ],
  "oc": {
-  "spot": 25984.0,
+  "spot": 25987.8,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 8854625,
-  "res_pct": 0.06,
+  "res_oi": 8839740,
+  "res_pct": 0.05,
   "sup_strike": 26000.0,
-  "sup_oi": 7845435,
-  "sup_pct": -0.06,
+  "sup_oi": 7982390,
+  "sup_pct": -0.05,
   "max_pain": 26000.0,
-  "mp_pct": 0.06,
-  "pcr": 0.925,
+  "mp_pct": 0.05,
+  "pcr": 0.933,
   "suggests": "Balanced"
  },
  "charts": {
@@ -93,28 +93,41 @@
    {
     "time": 1796788620,
     "open": 25974.8,
-    "high": 25986.85,
+    "high": 25987.6,
     "low": 25963.35,
-    "close": 25985.55
+    "close": 25984.15
+   },
+   {
+    "time": 1796788800,
+    "open": 25983.95,
+    "high": 25991.45,
+    "low": 25983.95,
+    "close": 25988.9
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "SHORT BUILDUP",
-   "time": "09:27",
-   "d_price": "-6",
-   "d_oi": "10725"
+   "cls": "SHORT COVERING",
+   "time": "09:30",
+   "d_price": "19",
+   "d_oi": "-8710"
   },
   "5": {
    "cls": "LONG BUILDUP",
-   "time": "09:25",
-   "d_price": "13.8",
-   "d_oi": "5720"
+   "time": "09:30",
+   "d_price": "18",
+   "d_oi": "1170"
+  },
+  "15": {
+   "cls": "LONG BUILDUP",
+   "time": "09:30",
+   "d_price": "43",
+   "d_oi": "21255"
   }
  },
- "decision": "NEUTRAL",
- "decision_score": 0,
+ "decision": "STRONG LONG",
+ "decision_score": 3,
  "signals": [
   {
    "time": "09:18",
@@ -205,9 +218,72 @@
    "score": "-1",
    "decision_score": "0",
    "decision": "NEUTRAL"
+  },
+  {
+   "time": "09:30",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "26099",
+   "close": "26118",
+   "oi_start": "12237940",
+   "oi_end": "12229230",
+   "d_price": "19",
+   "d_oi": "-8710",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "09:30",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "26100",
+   "close": "26118",
+   "oi_start": "12228060",
+   "oi_end": "12229230",
+   "d_price": "18",
+   "d_oi": "1170",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "09:30",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "26075",
+   "close": "26118",
+   "oi_start": "12207975",
+   "oi_end": "12229230",
+   "d_price": "43",
+   "d_oi": "21255",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "3",
+   "decision": "STRONG LONG"
   }
  ],
- "trades": [],
+ "trades": [
+  {
+   "date": "2026-12-09",
+   "expiry": "2026-12-15",
+   "side": "LONG",
+   "opt_type": "CE",
+   "strike": 26000,
+   "entry_t": "09:30",
+   "entry_px": 216.3,
+   "score": 3,
+   "spot_entry": 25989.95,
+   "strat": "v1",
+   "exit_t": null,
+   "exit_px": 216.3,
+   "reason": "OPEN",
+   "pts": 0.0,
+   "rs": 0
+  }
+ ],
  "instrument": {
   "type": "NIFTY 1-OTM option buy (Call when votes up, Put when down)",
   "expiry": "2026-12-15"
@@ -216,7 +292,7 @@
   "books": {
    "v1": {
     "desc": "3/5/15/60m, enter at |score|>=3",
-    "open": false,
+    "open": true,
     "total_trades": 109,
     "total_rs": -9797
    },
