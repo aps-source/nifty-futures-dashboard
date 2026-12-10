@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-10 09:50:25",
+ "updated": "2026-12-10 09:51:37",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25890.95,
-   "chg_pts": -72.4,
-   "chg_pct": -0.28
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 64144.7,
-   "chg_pts": -151.25,
-   "chg_pct": -0.24
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84419.79,
-   "chg_pts": -92.66,
-   "chg_pct": -0.11
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 14.28,
-   "chg_pts": -0.17,
-   "chg_pct": -1.18
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7602,
-   "chg_pts": -26,
-   "chg_pct": -0.34
-  },
-  {
-   "name": "GOLD",
-   "ltp": 130021,
-   "chg_pts": -61,
-   "chg_pct": -0.05
-  },
-  {
-   "name": "SILVER",
-   "ltp": 160045,
-   "chg_pts": -700,
-   "chg_pct": -0.44
-  }
- ],
  "oc": {
-  "spot": 25891.9,
+  "spot": 25895.7,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 11918855,
-  "res_pct": 0.42,
+  "res_oi": 11974105,
+  "res_pct": 0.4,
   "sup_strike": 26000.0,
-  "sup_oi": 8370375,
-  "sup_pct": -0.42,
+  "sup_oi": 8391890,
+  "sup_pct": -0.4,
   "max_pain": 25950.0,
-  "mp_pct": 0.22,
-  "pcr": 0.876,
+  "mp_pct": 0.21,
+  "pcr": 0.875,
   "suggests": "Balanced"
  },
  "charts": {
@@ -144,16 +100,23 @@
     "open": 25905.75,
     "high": 25907.75,
     "low": 25888.9,
-    "close": 25891.5
+    "close": 25900.4
+   },
+   {
+    "time": 1796876460,
+    "open": 25902.8,
+    "high": 25903.35,
+    "low": 25892.95,
+    "close": 25896.05
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "SHORT BUILDUP",
-   "time": "09:48",
-   "d_price": "-34",
-   "d_oi": "2275"
+   "cls": "LONG BUILDUP",
+   "time": "09:51",
+   "d_price": "5",
+   "d_oi": "3575"
   },
   "5": {
    "cls": "SHORT BUILDUP",
@@ -168,8 +131,8 @@
    "d_oi": "78195"
   }
  },
- "decision": "STRONG SHORT",
- "decision_score": -3,
+ "decision": "SHORT",
+ "decision_score": -1,
  "signals": [
   {
    "time": "09:18",
@@ -470,6 +433,21 @@
    "score": "-1",
    "decision_score": "-3",
    "decision": "STRONG SHORT"
+  },
+  {
+   "time": "09:51",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25991",
+   "close": "25996",
+   "oi_start": "12177230",
+   "oi_end": "12180805",
+   "d_price": "5",
+   "d_oi": "3575",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "-1",
+   "decision": "SHORT"
   }
  ],
  "trades": [
@@ -502,10 +480,10 @@
    "spot_entry": 25903.25,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 157.9,
+   "exit_px": 155.95,
    "reason": "OPEN",
-   "pts": 0.85,
-   "rs": 55
+   "pts": -1.1,
+   "rs": -72
   }
  ],
  "instrument": {
@@ -537,10 +515,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000019237BB0F50>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
