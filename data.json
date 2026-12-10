@@ -1,19 +1,63 @@
 {
- "updated": "2026-12-10 11:00:19",
+ "updated": "2026-12-10 11:01:39",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25871.85,
+   "chg_pts": -91.5,
+   "chg_pct": -0.35
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 64219.9,
+   "chg_pts": -76.05,
+   "chg_pct": -0.12
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 84315.44,
+   "chg_pts": -197.01,
+   "chg_pct": -0.23
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 14.32,
+   "chg_pts": -0.13,
+   "chg_pct": -0.9
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7613,
+   "chg_pts": -15,
+   "chg_pct": -0.2
+  },
+  {
+   "name": "GOLD",
+   "ltp": 130400,
+   "chg_pts": 318,
+   "chg_pct": 0.24
+  },
+  {
+   "name": "SILVER",
+   "ltp": 160398,
+   "chg_pts": -347,
+   "chg_pct": -0.22
+  }
+ ],
  "oc": {
-  "spot": 25875.0,
+  "spot": 25869.7,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 13873145,
-  "res_pct": 0.48,
+  "res_oi": 13906165,
+  "res_pct": 0.5,
   "sup_strike": 25900.0,
-  "sup_oi": 9040395,
-  "sup_pct": -0.1,
+  "sup_oi": 9184630,
+  "sup_pct": -0.12,
   "max_pain": 25900.0,
-  "mp_pct": 0.1,
-  "pcr": 0.792,
+  "mp_pct": 0.12,
+  "pcr": 0.796,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -267,8 +311,8 @@
     "time": 1796880600,
     "open": 25882.0,
     "high": 25882.0,
-    "low": 25873.55,
-    "close": 25874.65
+    "low": 25867.0,
+    "close": 25872.15
    }
   ]
  },
@@ -1337,6 +1381,23 @@
    "side": "LONG",
    "opt_type": "CE",
    "strike": 25900,
+   "entry_t": "11:01",
+   "entry_px": 164.5,
+   "score": 3,
+   "spot_entry": 25871.85,
+   "strat": "v2",
+   "exit_t": null,
+   "exit_px": 164.5,
+   "reason": "OPEN",
+   "pts": 0.0,
+   "rs": 0
+  },
+  {
+   "date": "2026-12-10",
+   "expiry": "2026-12-15",
+   "side": "LONG",
+   "opt_type": "CE",
+   "strike": 25900,
    "entry_t": "10:26",
    "entry_px": 170.4,
    "score": 4,
@@ -1363,7 +1424,7 @@
    },
    "v2": {
     "desc": "5/15/60m all agree, max 2/day",
-    "open": false,
+    "open": true,
     "total_trades": 23,
     "total_rs": -13890
    },
@@ -1378,12 +1439,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
