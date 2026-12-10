@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-10 13:50:11",
+ "updated": "2026-12-10 13:51:21",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25787.2,
-   "chg_pts": -176.15,
-   "chg_pct": -0.68
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 64112.15,
-   "chg_pts": -183.8,
-   "chg_pct": -0.29
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84084.98,
-   "chg_pts": -427.47,
-   "chg_pct": -0.51
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 14.26,
-   "chg_pts": -0.19,
-   "chg_pct": -1.31
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7590,
-   "chg_pts": -38,
-   "chg_pct": -0.5
-  },
-  {
-   "name": "GOLD",
-   "ltp": 129582,
-   "chg_pts": -500,
-   "chg_pct": -0.38
-  },
-  {
-   "name": "SILVER",
-   "ltp": 158621,
-   "chg_pts": -2124,
-   "chg_pct": -1.32
-  }
- ],
  "oc": {
-  "spot": 25789.5,
+  "spot": 25790.1,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 16855215,
-  "res_pct": 0.82,
+  "res_oi": 16913780,
+  "res_pct": 0.81,
   "sup_strike": 25000.0,
-  "sup_oi": 8470930,
+  "sup_oi": 8458970,
   "sup_pct": 3.06,
   "max_pain": 25900.0,
   "mp_pct": 0.43,
-  "pcr": 0.676,
+  "pcr": 0.672,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -703,23 +659,30 @@
     "time": 1796890680,
     "open": 25798.0,
     "high": 25798.45,
-    "low": 25786.4,
-    "close": 25788.35
+    "low": 25786.0,
+    "close": 25790.1
+   },
+   {
+    "time": 1796890860,
+    "open": 25793.95,
+    "high": 25793.95,
+    "low": 25788.4,
+    "close": 25789.5
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG UNWINDING",
-   "time": "13:48",
-   "d_price": "-2.4",
-   "d_oi": "-520"
+   "cls": "SHORT BUILDUP",
+   "time": "13:51",
+   "d_price": "-6.7",
+   "d_oi": "1300"
   },
   "5": {
    "cls": "LONG UNWINDING",
-   "time": "13:45",
-   "d_price": "-0.9",
-   "d_oi": "-5265"
+   "time": "13:50",
+   "d_price": "-11.1",
+   "d_oi": "-1105"
   },
   "15": {
    "cls": "SHORT BUILDUP",
@@ -737,36 +700,6 @@
  "decision": "STRONG SHORT",
  "decision_score": -4,
  "signals": [
-  {
-   "time": "10:35",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "25975.8",
-   "close": "25966",
-   "oi_start": "12194455",
-   "oi_end": "12190165",
-   "d_price": "-9.8",
-   "d_oi": "-4290",
-   "classification": "LONG UNWINDING",
-   "score": "-1",
-   "decision_score": "-2",
-   "decision": "SHORT"
-  },
-  {
-   "time": "10:36",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25972",
-   "close": "25965.8",
-   "oi_start": "12191075",
-   "oi_end": "12190490",
-   "d_price": "-6.2",
-   "d_oi": "-585",
-   "classification": "LONG UNWINDING",
-   "score": "-1",
-   "decision_score": "-2",
-   "decision": "SHORT"
-  },
   {
    "time": "10:39",
    "symbol": "NIFTY",
@@ -2536,6 +2469,36 @@
    "score": "-1",
    "decision_score": "-4",
    "decision": "STRONG SHORT"
+  },
+  {
+   "time": "13:50",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25919.1",
+   "close": "25908",
+   "oi_start": "12224745",
+   "oi_end": "12223640",
+   "d_price": "-11.1",
+   "d_oi": "-1105",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "-4",
+   "decision": "STRONG SHORT"
+  },
+  {
+   "time": "13:51",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25916.7",
+   "close": "25910",
+   "oi_start": "12224225",
+   "oi_end": "12225525",
+   "d_price": "-6.7",
+   "d_oi": "1300",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-4",
+   "decision": "STRONG SHORT"
   }
  ],
  "trades": [
@@ -2619,10 +2582,10 @@
    "spot_entry": 25815.65,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 145.4,
+   "exit_px": 142.15,
    "reason": "OPEN",
-   "pts": 14.75,
-   "rs": 959
+   "pts": 11.5,
+   "rs": 748
   },
   {
    "date": "2026-12-10",
@@ -2722,10 +2685,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
