@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-10 10:28:37",
+ "updated": "2026-12-10 10:30:18",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25866.5,
-   "chg_pts": -96.85,
-   "chg_pct": -0.37
+   "ltp": 25873.85,
+   "chg_pts": -89.5,
+   "chg_pct": -0.34
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 64127,
-   "chg_pts": -168.95,
-   "chg_pct": -0.26
+   "ltp": 64163.25,
+   "chg_pts": -132.7,
+   "chg_pct": -0.21
   },
   {
    "name": "SENSEX",
-   "ltp": 84328.45,
-   "chg_pts": -184.0,
-   "chg_pct": -0.22
+   "ltp": 84342.77,
+   "chg_pts": -169.68,
+   "chg_pct": -0.2
   },
   {
    "name": "INDIA VIX",
-   "ltp": 14.4,
-   "chg_pts": -0.05,
-   "chg_pct": -0.35
+   "ltp": 14.37,
+   "chg_pts": -0.08,
+   "chg_pct": -0.55
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7626,
-   "chg_pts": -2,
-   "chg_pct": -0.03
+   "ltp": 7622,
+   "chg_pts": -6,
+   "chg_pct": -0.08
   },
   {
    "name": "GOLD",
-   "ltp": 130375,
-   "chg_pts": 293,
-   "chg_pct": 0.23
+   "ltp": 130488,
+   "chg_pts": 406,
+   "chg_pct": 0.31
   },
   {
    "name": "SILVER",
-   "ltp": 160826,
-   "chg_pts": 81,
-   "chg_pct": 0.05
+   "ltp": 160900,
+   "chg_pts": 155,
+   "chg_pct": 0.1
   }
  ],
  "oc": {
-  "spot": 25866.7,
+  "spot": 25875.8,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 13126230,
-  "res_pct": 0.52,
+  "res_oi": 13159185,
+  "res_pct": 0.48,
   "sup_strike": 25900.0,
-  "sup_oi": 9220380,
-  "sup_pct": -0.13,
+  "sup_oi": 9128600,
+  "sup_pct": -0.09,
   "max_pain": 25950.0,
-  "mp_pct": 0.32,
-  "pcr": 0.83,
+  "mp_pct": 0.29,
+  "pcr": 0.826,
   "suggests": "Balanced"
  },
  "charts": {
@@ -235,28 +235,35 @@
     "open": 25880.7,
     "high": 25880.7,
     "low": 25864.75,
-    "close": 25868.05
+    "close": 25866.1
+   },
+   {
+    "time": 1796878800,
+    "open": 25868.2,
+    "high": 25876.2,
+    "low": 25867.2,
+    "close": 25875.65
    }
   ]
  },
  "mtf": {
   "3": {
    "cls": "LONG UNWINDING",
-   "time": "10:27",
-   "d_price": "-5.1",
-   "d_oi": "-520"
+   "time": "10:30",
+   "d_price": "-6.2",
+   "d_oi": "-455"
   },
   "5": {
-   "cls": "SHORT COVERING",
-   "time": "10:25",
-   "d_price": "11",
-   "d_oi": "-2275"
+   "cls": "LONG UNWINDING",
+   "time": "10:30",
+   "d_price": "-10.2",
+   "d_oi": "-1300"
   },
   "15": {
-   "cls": "LONG BUILDUP",
-   "time": "10:15",
-   "d_price": "24.2",
-   "d_oi": "1170"
+   "cls": "SHORT BUILDUP",
+   "time": "10:30",
+   "d_price": "-30.5",
+   "d_oi": "4615"
   },
   "60": {
    "cls": "LONG BUILDUP",
@@ -265,8 +272,8 @@
    "d_oi": "122590"
   }
  },
- "decision": "LONG",
- "decision_score": 2,
+ "decision": "SHORT",
+ "decision_score": -2,
  "signals": [
   {
    "time": "09:18",
@@ -912,6 +919,51 @@
    "score": "-1",
    "decision_score": "2",
    "decision": "LONG"
+  },
+  {
+   "time": "10:30",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25982",
+   "close": "25975.8",
+   "oi_start": "12194910",
+   "oi_end": "12194455",
+   "d_price": "-6.2",
+   "d_oi": "-455",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "10:30",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25986",
+   "close": "25975.8",
+   "oi_start": "12195755",
+   "oi_end": "12194455",
+   "d_price": "-10.2",
+   "d_oi": "-1300",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "10:30",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "26006.3",
+   "close": "25975.8",
+   "oi_start": "12189840",
+   "oi_end": "12194455",
+   "d_price": "-30.5",
+   "d_oi": "4615",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-2",
+   "decision": "SHORT"
   }
  ],
  "trades": [
@@ -959,12 +1011,12 @@
    "entry_px": 170.4,
    "score": 4,
    "spot_entry": 25875.3,
-   "strat": "v1",
-   "exit_t": null,
-   "exit_px": null,
-   "reason": "OPEN",
-   "pts": null,
-   "rs": null
+   "exit_t": "10:30",
+   "exit_px": 165.7,
+   "reason": "score flip (-2)",
+   "pts": -4.7,
+   "rs": -456,
+   "strat": "v1"
   },
   {
    "date": "2026-12-10",
@@ -976,12 +1028,12 @@
    "entry_px": 170.4,
    "score": 3,
    "spot_entry": 25875.3,
-   "strat": "v2",
-   "exit_t": null,
-   "exit_px": 162.8,
-   "reason": "OPEN",
-   "pts": -7.6,
-   "rs": -494
+   "exit_t": "10:30",
+   "exit_px": 165.7,
+   "reason": "score flip (-1)",
+   "pts": -4.7,
+   "rs": -456,
+   "strat": "v2"
   },
   {
    "date": "2026-12-10",
@@ -993,12 +1045,12 @@
    "entry_px": 170.4,
    "score": 4,
    "spot_entry": 25875.3,
-   "strat": "C",
-   "exit_t": null,
-   "exit_px": 162.8,
-   "reason": "OPEN",
-   "pts": -7.6,
-   "rs": -494
+   "exit_t": "10:30",
+   "exit_px": 165.7,
+   "reason": "score flip (-2)",
+   "pts": -4.7,
+   "rs": -456,
+   "strat": "C"
   }
  ],
  "instrument": {
@@ -1009,21 +1061,21 @@
   "books": {
    "v1": {
     "desc": "3/5/15/60m, enter at |score|>=3",
-    "open": true,
-    "total_trades": 121,
-    "total_rs": -14016
+    "open": false,
+    "total_trades": 122,
+    "total_rs": -14472
    },
    "v2": {
     "desc": "5/15/60m all agree, max 2/day",
-    "open": true,
-    "total_trades": 22,
-    "total_rs": -13434
+    "open": false,
+    "total_trades": 23,
+    "total_rs": -13890
    },
    "C": {
     "desc": "3/5/15/60m all 4 agree, 15-min wait after exit, max 2/day",
-    "open": true,
-    "total_trades": 22,
-    "total_rs": -9430
+    "open": false,
+    "total_trades": 23,
+    "total_rs": -9886
    }
   },
   "cost_rs": 150,
