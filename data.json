@@ -1,19 +1,63 @@
 {
- "updated": "2026-12-11 15:04:55",
+ "updated": "2026-12-11 15:06:09",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25909.3,
+   "chg_pts": 189.85,
+   "chg_pct": 0.74
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 64445.85,
+   "chg_pts": 576.3,
+   "chg_pct": 0.9
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 84553.13,
+   "chg_pts": 713.36,
+   "chg_pct": 0.85
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 14.93,
+   "chg_pts": 0.41,
+   "chg_pct": 2.82
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7209,
+   "chg_pts": -404,
+   "chg_pct": -5.31
+  },
+  {
+   "name": "GOLD",
+   "ltp": 127831,
+   "chg_pts": -536,
+   "chg_pct": -0.42
+  },
+  {
+   "name": "SILVER",
+   "ltp": 154004,
+   "chg_pts": -2179,
+   "chg_pct": -1.4
+  }
+ ],
  "oc": {
-  "spot": 25903.4,
+  "spot": 25908.8,
   "expiry": "2026-12-15",
   "res_strike": 27000.0,
-  "res_oi": 15999685,
-  "res_pct": 4.23,
+  "res_oi": 16047070,
+  "res_pct": 4.21,
   "sup_strike": 25500.0,
-  "sup_oi": 14554800,
-  "sup_pct": 1.56,
+  "sup_oi": 14500980,
+  "sup_pct": 1.58,
   "max_pain": 25900.0,
-  "mp_pct": -0.01,
-  "pcr": 1.284,
+  "mp_pct": -0.03,
+  "pcr": 1.275,
   "suggests": "PUT side heavy - CALL bias"
  },
  "charts": {
@@ -833,24 +877,31 @@
    {
     "time": 1796981580,
     "open": 25902.9,
-    "high": 25906.95,
+    "high": 25910.45,
     "low": 25901.2,
-    "close": 25904.2
+    "close": 25909.45
+   },
+   {
+    "time": 1796981760,
+    "open": 25910.45,
+    "high": 25911.3,
+    "low": 25907.3,
+    "close": 25907.45
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "SHORT BUILDUP",
-   "time": "15:04",
-   "d_price": "-23.3",
-   "d_oi": "7020"
+   "cls": "SHORT COVERING",
+   "time": "15:06",
+   "d_price": "0",
+   "d_oi": "-130"
   },
   "5": {
-   "cls": "LONG BUILDUP",
-   "time": "15:00",
-   "d_price": "10.5",
-   "d_oi": "3965"
+   "cls": "SHORT BUILDUP",
+   "time": "15:05",
+   "d_price": "-24.3",
+   "d_oi": "6695"
   },
   "15": {
    "cls": "LONG BUILDUP",
@@ -868,36 +919,6 @@
  "decision": "LONG",
  "decision_score": 2,
  "signals": [
-  {
-   "time": "11:50",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "25795",
-   "close": "25786.5",
-   "oi_start": "11678875",
-   "oi_end": "11683945",
-   "d_price": "-8.5",
-   "d_oi": "5070",
-   "classification": "SHORT BUILDUP",
-   "score": "-1",
-   "decision_score": "-2",
-   "decision": "SHORT"
-  },
-  {
-   "time": "11:51",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25792.8",
-   "close": "25790",
-   "oi_start": "11683165",
-   "oi_end": "11682905",
-   "d_price": "-2.8",
-   "d_oi": "-260",
-   "classification": "LONG UNWINDING",
-   "score": "-1",
-   "decision_score": "-2",
-   "decision": "SHORT"
-  },
   {
    "time": "11:54",
    "symbol": "NIFTY",
@@ -2667,6 +2688,36 @@
    "score": "-1",
    "decision_score": "2",
    "decision": "LONG"
+  },
+  {
+   "time": "15:05",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "26021.3",
+   "close": "25997",
+   "oi_start": "11891230",
+   "oi_end": "11897925",
+   "d_price": "-24.3",
+   "d_oi": "6695",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "15:06",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25998",
+   "close": "25998",
+   "oi_start": "11898250",
+   "oi_end": "11898120",
+   "d_price": "0",
+   "d_oi": "-130",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
   }
  ],
  "trades": [
@@ -2784,10 +2835,10 @@
    "spot_entry": 25933.4,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 130.35,
+   "exit_px": 136,
    "reason": "OPEN",
-   "pts": -20.25,
-   "rs": -1316
+   "pts": -14.6,
+   "rs": -949
   },
   {
    "date": "2026-12-11",
@@ -2887,12 +2938,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
