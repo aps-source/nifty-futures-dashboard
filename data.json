@@ -1,62 +1,18 @@
 {
- "updated": "2026-12-11 14:58:34",
+ "updated": "2026-12-11 14:59:44",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25924.15,
-   "chg_pts": 204.7,
-   "chg_pct": 0.8
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 64450.35,
-   "chg_pts": 580.8,
-   "chg_pct": 0.91
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84603.26,
-   "chg_pts": 763.49,
-   "chg_pct": 0.91
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 14.91,
-   "chg_pts": 0.39,
-   "chg_pct": 2.69
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7224,
-   "chg_pts": -389,
-   "chg_pct": -5.11
-  },
-  {
-   "name": "GOLD",
-   "ltp": 127970,
-   "chg_pts": -397,
-   "chg_pct": -0.31
-  },
-  {
-   "name": "SILVER",
-   "ltp": 154294,
-   "chg_pts": -1889,
-   "chg_pct": -1.21
-  }
- ],
  "oc": {
-  "spot": 25922.8,
+  "spot": 25920.4,
   "expiry": "2026-12-15",
   "res_strike": 27000.0,
-  "res_oi": 15865330,
-  "res_pct": 4.16,
+  "res_oi": 15938715,
+  "res_pct": 4.17,
   "sup_strike": 25700.0,
-  "sup_oi": 14634295,
-  "sup_pct": 0.86,
+  "sup_oi": 14676220,
+  "sup_pct": 0.85,
   "max_pain": 25900.0,
-  "mp_pct": -0.09,
+  "mp_pct": -0.08,
   "pcr": 1.29,
   "suggests": "PUT side heavy - CALL bias"
  },
@@ -864,8 +820,8 @@
     "time": 1796981220,
     "open": 25928.0,
     "high": 25929.15,
-    "low": 25922.6,
-    "close": 25922.95
+    "low": 25919.75,
+    "close": 25919.75
    }
   ]
  },
@@ -2814,10 +2770,10 @@
    "spot_entry": 25933.4,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 137.8,
+   "exit_px": 137.2,
    "reason": "OPEN",
-   "pts": -12.8,
-   "rs": -832
+   "pts": -13.4,
+   "rs": -871
   },
   {
    "date": "2026-12-11",
@@ -2917,10 +2873,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
