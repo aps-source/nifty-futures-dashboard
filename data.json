@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-11 13:40:42",
+ "updated": "2026-12-11 13:41:52",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25889.3,
-   "chg_pts": 169.85,
-   "chg_pct": 0.66
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 64342.5,
-   "chg_pts": 472.95,
-   "chg_pct": 0.74
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84482.54,
-   "chg_pts": 642.77,
-   "chg_pct": 0.77
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 14.88,
-   "chg_pts": 0.36,
-   "chg_pct": 2.48
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7229,
-   "chg_pts": -384,
-   "chg_pct": -5.04
-  },
-  {
-   "name": "GOLD",
-   "ltp": 127523,
-   "chg_pts": -844,
-   "chg_pct": -0.66
-  },
-  {
-   "name": "SILVER",
-   "ltp": 153181,
-   "chg_pts": -3002,
-   "chg_pct": -1.92
-  }
- ],
  "oc": {
-  "spot": 25889.8,
+  "spot": 25901.2,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 16483480,
-  "res_pct": 0.43,
+  "res_oi": 16542695,
+  "res_pct": 0.38,
   "sup_strike": 25700.0,
-  "sup_oi": 16886155,
-  "sup_pct": 0.73,
+  "sup_oi": 16890250,
+  "sup_pct": 0.78,
   "max_pain": 25850.0,
-  "mp_pct": -0.15,
-  "pcr": 1.254,
+  "mp_pct": -0.2,
+  "pcr": 1.258,
   "suggests": "PUT side heavy - CALL bias"
  },
  "charts": {
@@ -681,9 +637,16 @@
    {
     "time": 1796976540,
     "open": 25889.65,
-    "high": 25900.55,
-    "low": 25887.05,
-    "close": 25889.05
+    "high": 25904.5,
+    "low": 25886.95,
+    "close": 25900.5
+   },
+   {
+    "time": 1796976720,
+    "open": 25900.5,
+    "high": 25901.75,
+    "low": 25900.5,
+    "close": 25901.75
    }
   ]
  },
@@ -2615,10 +2578,10 @@
    "spot_entry": 25758.7,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 214.5,
+   "exit_px": 221.35,
    "reason": "OPEN",
-   "pts": 81.0,
-   "rs": 5265
+   "pts": 87.85,
+   "rs": 5710
   },
   {
    "date": "2026-12-11",
@@ -2718,10 +2681,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
