@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-11 13:27:29",
+ "updated": "2026-12-11 13:28:48",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25878,
-   "chg_pts": 158.55,
+   "ltp": 25878.35,
+   "chg_pts": 158.9,
    "chg_pct": 0.62
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 64260.35,
-   "chg_pts": 390.8,
-   "chg_pct": 0.61
+   "ltp": 64268.2,
+   "chg_pts": 398.65,
+   "chg_pct": 0.62
   },
   {
    "name": "SENSEX",
-   "ltp": 84447.19,
-   "chg_pts": 607.42,
-   "chg_pct": 0.72
+   "ltp": 84432.76,
+   "chg_pts": 592.99,
+   "chg_pct": 0.71
   },
   {
    "name": "INDIA VIX",
@@ -29,23 +29,37 @@
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7271,
-   "chg_pts": -342,
-   "chg_pct": -4.49
+   "ltp": 7265,
+   "chg_pts": -348,
+   "chg_pct": -4.57
   },
   {
    "name": "GOLD",
-   "ltp": 126842,
-   "chg_pts": -1525,
-   "chg_pct": -1.19
+   "ltp": 126944,
+   "chg_pts": -1423,
+   "chg_pct": -1.11
   },
   {
    "name": "SILVER",
-   "ltp": 152846,
-   "chg_pts": -3337,
-   "chg_pct": -2.14
+   "ltp": 152985,
+   "chg_pts": -3198,
+   "chg_pct": -2.05
   }
  ],
+ "oc": {
+  "spot": 25879.5,
+  "expiry": "2026-12-15",
+  "res_strike": 26000.0,
+  "res_oi": 16536065,
+  "res_pct": 0.47,
+  "sup_strike": 25700.0,
+  "sup_oi": 16894020,
+  "sup_pct": 0.69,
+  "max_pain": 25850.0,
+  "mp_pct": -0.11,
+  "pcr": 1.245,
+  "suggests": "PUT side heavy - CALL bias"
+ },
  "charts": {
   "NIFTY": [
    {
@@ -640,8 +654,8 @@
     "time": 1796975820,
     "open": 25885.3,
     "high": 25888.3,
-    "low": 25876.95,
-    "close": 25878.55
+    "low": 25874.7,
+    "close": 25879.85
    }
   ]
  },
@@ -2573,10 +2587,10 @@
    "spot_entry": 25758.7,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 208.05,
+   "exit_px": 208,
    "reason": "OPEN",
-   "pts": 74.55,
-   "rs": 4846
+   "pts": 74.5,
+   "rs": 4842
   },
   {
    "date": "2026-12-11",
@@ -2676,13 +2690,11 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "oc: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/optionchain"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": false,
+  "oc_ok": true,
   "tracker_running": true,
   "weekday": true
  }
