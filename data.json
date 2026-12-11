@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-11 12:14:55",
+ "updated": "2026-12-11 12:16:06",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25691.1,
-   "chg_pts": -28.35,
-   "chg_pct": -0.11
+   "ltp": 25696.25,
+   "chg_pts": -23.2,
+   "chg_pct": -0.09
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63630.4,
-   "chg_pts": -239.15,
-   "chg_pct": -0.37
+   "ltp": 63639.9,
+   "chg_pts": -229.65,
+   "chg_pct": -0.36
   },
   {
    "name": "SENSEX",
-   "ltp": 83749.03,
-   "chg_pts": -90.74,
-   "chg_pct": -0.11
+   "ltp": 83752.81,
+   "chg_pts": -86.96,
+   "chg_pct": -0.1
   },
   {
    "name": "INDIA VIX",
@@ -29,35 +29,35 @@
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7353,
-   "chg_pts": -260,
-   "chg_pct": -3.42
+   "ltp": 7347,
+   "chg_pts": -266,
+   "chg_pct": -3.49
   },
   {
    "name": "GOLD",
-   "ltp": 126372,
-   "chg_pts": -1995,
-   "chg_pct": -1.55
+   "ltp": 126435,
+   "chg_pts": -1932,
+   "chg_pct": -1.51
   },
   {
    "name": "SILVER",
-   "ltp": 152100,
-   "chg_pts": -4083,
-   "chg_pct": -2.61
+   "ltp": 152373,
+   "chg_pts": -3810,
+   "chg_pct": -2.44
   }
  ],
  "oc": {
-  "spot": 25689.7,
+  "spot": 25695.0,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 21204755,
-  "res_pct": 1.21,
+  "res_oi": 21205925,
+  "res_pct": 1.19,
   "sup_strike": 25700.0,
-  "sup_oi": 16609710,
-  "sup_pct": -0.04,
-  "max_pain": 25750.0,
-  "mp_pct": 0.23,
-  "pcr": 0.882,
+  "sup_oi": 16671655,
+  "sup_pct": -0.02,
+  "max_pain": 25700.0,
+  "mp_pct": 0.02,
+  "pcr": 0.884,
   "suggests": "Balanced"
  },
  "charts": {
@@ -485,36 +485,36 @@
    {
     "time": 1796971500,
     "open": 25690.45,
-    "high": 25690.85,
-    "low": 25687.0,
-    "close": 25687.0
+    "high": 25697.6,
+    "low": 25685.6,
+    "close": 25693.7
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG BUILDUP",
-   "time": "12:12",
-   "d_price": "3.2",
-   "d_oi": "1755"
+   "cls": "SHORT BUILDUP",
+   "time": "12:15",
+   "d_price": "-12.1",
+   "d_oi": "1170"
   },
   "5": {
-   "cls": "LONG BUILDUP",
-   "time": "12:10",
-   "d_price": "5",
-   "d_oi": "4680"
+   "cls": "SHORT BUILDUP",
+   "time": "12:15",
+   "d_price": "-18.1",
+   "d_oi": "455"
   },
   "15": {
-   "cls": "SHORT BUILDUP",
-   "time": "12:00",
-   "d_price": "-14.6",
-   "d_oi": "9620"
+   "cls": "LONG BUILDUP",
+   "time": "12:15",
+   "d_price": "1.5",
+   "d_oi": "6825"
   },
   "60": {
-   "cls": "SHORT BUILDUP",
-   "time": "11:15",
-   "d_price": "-56.4",
-   "d_oi": "64025"
+   "cls": "SHORT COVERING",
+   "time": "12:15",
+   "d_price": "50.7",
+   "d_oi": "-1885"
   }
  },
  "decision": "NEUTRAL",
@@ -2124,6 +2124,66 @@
    "score": "1",
    "decision_score": "0",
    "decision": "NEUTRAL"
+  },
+  {
+   "time": "12:15",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25794",
+   "close": "25781.9",
+   "oi_start": "11694150",
+   "oi_end": "11695320",
+   "d_price": "-12.1",
+   "d_oi": "1170",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-2",
+   "decision": "SHORT"
+  },
+  {
+   "time": "12:15",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25800",
+   "close": "25781.9",
+   "oi_start": "11694865",
+   "oi_end": "11695320",
+   "d_price": "-18.1",
+   "d_oi": "455",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-4",
+   "decision": "STRONG SHORT"
+  },
+  {
+   "time": "12:15",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "25780.4",
+   "close": "25781.9",
+   "oi_start": "11688495",
+   "oi_end": "11695320",
+   "d_price": "1.5",
+   "d_oi": "6825",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "-2",
+   "decision": "SHORT"
+  },
+  {
+   "time": "12:15",
+   "symbol": "NIFTY",
+   "tf_min": "60",
+   "open": "25731.2",
+   "close": "25781.9",
+   "oi_start": "11697205",
+   "oi_end": "11695320",
+   "d_price": "50.7",
+   "d_oi": "-1885",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
   }
  ],
  "trades": [
@@ -2207,10 +2267,10 @@
    "spot_entry": 25692.25,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 113.6,
+   "exit_px": 110.85,
    "reason": "OPEN",
-   "pts": -0.05,
-   "rs": -3
+   "pts": -2.8,
+   "rs": -182
   },
   {
    "date": "2026-12-11",
@@ -2275,10 +2335,10 @@
    "spot_entry": 25692.25,
    "strat": "C",
    "exit_t": null,
-   "exit_px": 113.6,
+   "exit_px": 110.85,
    "reason": "OPEN",
-   "pts": -0.05,
-   "rs": -3
+   "pts": -2.8,
+   "rs": -182
   }
  ],
  "instrument": {
