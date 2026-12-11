@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-11 09:43:51",
+ "updated": "2026-12-11 09:45:03",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25702.75,
-   "chg_pts": -16.7,
-   "chg_pct": -0.06
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63677.45,
-   "chg_pts": -192.1,
-   "chg_pct": -0.3
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 83824.22,
-   "chg_pts": -15.55,
-   "chg_pct": -0.02
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 15.11,
-   "chg_pts": 0.59,
-   "chg_pct": 4.06
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7431,
-   "chg_pts": -182,
-   "chg_pct": -2.39
-  },
-  {
-   "name": "GOLD",
-   "ltp": 125800,
-   "chg_pts": -2567,
-   "chg_pct": -2.0
-  },
-  {
-   "name": "SILVER",
-   "ltp": 151146,
-   "chg_pts": -5037,
-   "chg_pct": -3.23
-  }
- ],
  "oc": {
-  "spot": 25704.5,
+  "spot": 25711.7,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 18294055,
-  "res_pct": 1.15,
+  "res_oi": 18303155,
+  "res_pct": 1.12,
   "sup_strike": 25500.0,
-  "sup_oi": 14774045,
-  "sup_pct": 0.8,
+  "sup_oi": 15184910,
+  "sup_pct": 0.82,
   "max_pain": 25750.0,
-  "mp_pct": 0.18,
-  "pcr": 0.863,
+  "mp_pct": 0.15,
+  "pcr": 0.873,
   "suggests": "Balanced"
  },
  "charts": {
@@ -129,8 +85,15 @@
     "time": 1796962320,
     "open": 25718.2,
     "high": 25729.1,
-    "low": 25702.75,
-    "close": 25703.75
+    "low": 25698.65,
+    "close": 25711.85
+   },
+   {
+    "time": 1796962500,
+    "open": 25711.7,
+    "high": 25713.5,
+    "low": 25708.2,
+    "close": 25713.1
    }
   ]
  },
@@ -396,10 +359,10 @@
    "spot_entry": 25716.2,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 143.7,
+   "exit_px": 151.55,
    "reason": "OPEN",
-   "pts": -10.6,
-   "rs": -689
+   "pts": -2.75,
+   "rs": -179
   }
  ],
  "instrument": {
@@ -431,10 +394,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000024559BE1BD0>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
