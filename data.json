@@ -1,21 +1,51 @@
 {
- "updated": "2026-12-11 11:29:58",
+ "updated": "2026-12-11 11:31:29",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "oc": {
-  "spot": 25669.2,
-  "expiry": "2026-12-15",
-  "res_strike": 26000.0,
-  "res_oi": 21119410,
-  "res_pct": 1.29,
-  "sup_strike": 25500.0,
-  "sup_oi": 15837250,
-  "sup_pct": 0.66,
-  "max_pain": 25750.0,
-  "mp_pct": 0.31,
-  "pcr": 0.863,
-  "suggests": "Balanced"
- },
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25670.7,
+   "chg_pts": -48.75,
+   "chg_pct": -0.19
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 63588.8,
+   "chg_pts": -280.75,
+   "chg_pct": -0.44
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 83665.47,
+   "chg_pts": -174.3,
+   "chg_pct": -0.21
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 14.9,
+   "chg_pts": 0.38,
+   "chg_pct": 2.62
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7338,
+   "chg_pts": -275,
+   "chg_pct": -3.61
+  },
+  {
+   "name": "GOLD",
+   "ltp": 125822,
+   "chg_pts": -2545,
+   "chg_pct": -1.98
+  },
+  {
+   "name": "SILVER",
+   "ltp": 151151,
+   "chg_pts": -5032,
+   "chg_pct": -3.22
+  }
+ ],
  "charts": {
   "NIFTY": [
    {
@@ -336,9 +366,9 @@
    {
     "time": 1796968800,
     "open": 25666.05,
-    "high": 25671.0,
-    "low": 25666.05,
-    "close": 25669.3
+    "high": 25672.5,
+    "low": 25662.8,
+    "close": 25669.85
    }
   ]
  },
@@ -1681,10 +1711,10 @@
    "spot_entry": 25639.75,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 104.4,
+   "exit_px": 102.6,
    "reason": "OPEN",
-   "pts": -14.6,
-   "rs": -949
+   "pts": -16.4,
+   "rs": -1066
   },
   {
    "date": "2026-12-11",
@@ -1768,12 +1798,12 @@
   "live_book": "v2"
  },
  "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000024559BE0E10>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+  "oc: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/optionchain"
  ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
-  "oc_ok": true,
+  "quotes_ok": true,
+  "oc_ok": false,
   "tracker_running": true,
   "weekday": true
  }
