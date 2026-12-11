@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-11 14:35:30",
+ "updated": "2026-12-11 14:36:53",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25888.65,
-   "chg_pts": 169.2,
-   "chg_pct": 0.66
+   "ltp": 25901.9,
+   "chg_pts": 182.45,
+   "chg_pct": 0.71
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 64364.6,
-   "chg_pts": 495.05,
-   "chg_pct": 0.78
+   "ltp": 64400.75,
+   "chg_pts": 531.2,
+   "chg_pct": 0.83
   },
   {
    "name": "SENSEX",
-   "ltp": 84472.16,
-   "chg_pts": 632.39,
-   "chg_pct": 0.75
+   "ltp": 84510.3,
+   "chg_pts": 670.53,
+   "chg_pct": 0.8
   },
   {
    "name": "INDIA VIX",
-   "ltp": 14.98,
-   "chg_pts": 0.46,
-   "chg_pct": 3.17
+   "ltp": 14.94,
+   "chg_pts": 0.42,
+   "chg_pct": 2.89
   },
   {
    "name": "CRUDEOIL",
@@ -35,17 +35,31 @@
   },
   {
    "name": "GOLD",
-   "ltp": 127705,
-   "chg_pts": -662,
-   "chg_pct": -0.52
+   "ltp": 127688,
+   "chg_pts": -679,
+   "chg_pct": -0.53
   },
   {
    "name": "SILVER",
-   "ltp": 153486,
-   "chg_pts": -2697,
-   "chg_pct": -1.73
+   "ltp": 153511,
+   "chg_pts": -2672,
+   "chg_pct": -1.71
   }
  ],
+ "oc": {
+  "spot": 25899.9,
+  "expiry": "2026-12-15",
+  "res_strike": 26000.0,
+  "res_oi": 15969980,
+  "res_pct": 0.39,
+  "sup_strike": 25700.0,
+  "sup_oi": 15905565,
+  "sup_pct": 0.77,
+  "max_pain": 25900.0,
+  "mp_pct": 0.0,
+  "pcr": 1.318,
+  "suggests": "PUT side heavy - CALL bias"
+ },
  "charts": {
   "NIFTY": [
    {
@@ -795,22 +809,29 @@
     "open": 25894.4,
     "high": 25899.65,
     "low": 25885.15,
-    "close": 25891.5
+    "close": 25895.1
+   },
+   {
+    "time": 1796979960,
+    "open": 25895.2,
+    "high": 25903.3,
+    "low": 25892.05,
+    "close": 25899.75
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG UNWINDING",
-   "time": "14:33",
-   "d_price": "-18.7",
-   "d_oi": "-2535"
+   "cls": "LONG BUILDUP",
+   "time": "14:36",
+   "d_price": "0.8",
+   "d_oi": "1430"
   },
   "5": {
    "cls": "LONG UNWINDING",
-   "time": "14:30",
-   "d_price": "-17.2",
-   "d_oi": "-6370"
+   "time": "14:36",
+   "d_price": "-17.9",
+   "d_oi": "-1105"
   },
   "15": {
    "cls": "SHORT BUILDUP",
@@ -825,39 +846,9 @@
    "d_oi": "57720"
   }
  },
- "decision": "SHORT",
- "decision_score": -2,
+ "decision": "NEUTRAL",
+ "decision_score": 0,
  "signals": [
-  {
-   "time": "11:20",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "25731.2",
-   "close": "25759.8",
-   "oi_start": "11697205",
-   "oi_end": "11699155",
-   "d_price": "28.6",
-   "d_oi": "1950",
-   "classification": "LONG BUILDUP",
-   "score": "1",
-   "decision_score": "0",
-   "decision": "NEUTRAL"
-  },
-  {
-   "time": "11:21",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25752",
-   "close": "25760",
-   "oi_start": "11699480",
-   "oi_end": "11700845",
-   "d_price": "8",
-   "d_oi": "1365",
-   "classification": "LONG BUILDUP",
-   "score": "1",
-   "decision_score": "0",
-   "decision": "NEUTRAL"
-  },
   {
    "time": "11:24",
    "symbol": "NIFTY",
@@ -2627,6 +2618,36 @@
    "score": "-1",
    "decision_score": "-2",
    "decision": "SHORT"
+  },
+  {
+   "time": "14:36",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25979.1",
+   "close": "25979.9",
+   "oi_start": "11860355",
+   "oi_end": "11861785",
+   "d_price": "0.8",
+   "d_oi": "1430",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "14:36",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25997.8",
+   "close": "25979.9",
+   "oi_start": "11862890",
+   "oi_end": "11861785",
+   "d_price": "-17.9",
+   "d_oi": "-1105",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
   }
  ],
  "trades": [
@@ -2830,13 +2851,11 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000024559BE1950>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": false,
+  "oc_ok": true,
   "tracker_running": true,
   "weekday": true
  }
