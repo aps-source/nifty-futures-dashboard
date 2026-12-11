@@ -1,19 +1,63 @@
 {
- "updated": "2026-12-11 14:44:06",
+ "updated": "2026-12-11 14:45:25",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25912.15,
+   "chg_pts": 192.7,
+   "chg_pct": 0.75
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 64444.05,
+   "chg_pts": 574.5,
+   "chg_pct": 0.9
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 84556.56,
+   "chg_pts": 716.79,
+   "chg_pct": 0.85
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 14.97,
+   "chg_pts": 0.45,
+   "chg_pct": 3.1
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7199,
+   "chg_pts": -414,
+   "chg_pct": -5.44
+  },
+  {
+   "name": "GOLD",
+   "ltp": 127996,
+   "chg_pts": -371,
+   "chg_pct": -0.29
+  },
+  {
+   "name": "SILVER",
+   "ltp": 154250,
+   "chg_pts": -1933,
+   "chg_pct": -1.24
+  }
+ ],
  "oc": {
-  "spot": 25908.9,
+  "spot": 25914.5,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 15939365,
-  "res_pct": 0.35,
+  "res_oi": 15981290,
+  "res_pct": 0.33,
   "sup_strike": 25700.0,
-  "sup_oi": 15327975,
-  "sup_pct": 0.81,
+  "sup_oi": 15351700,
+  "sup_pct": 0.83,
   "max_pain": 25900.0,
-  "mp_pct": -0.03,
-  "pcr": 1.285,
+  "mp_pct": -0.06,
+  "pcr": 1.283,
   "suggests": "PUT side heavy - CALL bias"
  },
  "charts": {
@@ -786,7 +830,14 @@
     "open": 25914.7,
     "high": 25916.4,
     "low": 25905.05,
-    "close": 25908.55
+    "close": 25906.25
+   },
+   {
+    "time": 1796980500,
+    "open": 25906.65,
+    "high": 25914.55,
+    "low": 25906.05,
+    "close": 25913.4
    }
   ]
  },
@@ -2821,12 +2872,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000024559BE0E10>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
