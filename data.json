@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-14 12:15:37",
+ "updated": "2026-12-14 12:16:55",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25807.05,
-   "chg_pts": -114.75,
-   "chg_pct": -0.44
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63941.95,
-   "chg_pts": -610.95,
-   "chg_pct": -0.95
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84132.8,
-   "chg_pts": -472.39,
-   "chg_pct": -0.56
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 15.08,
-   "chg_pts": 0.23,
-   "chg_pct": 1.55
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7186,
-   "chg_pts": 40,
-   "chg_pct": 0.56
-  },
-  {
-   "name": "GOLD",
-   "ltp": 126923,
-   "chg_pts": -765,
-   "chg_pct": -0.6
-  },
-  {
-   "name": "SILVER",
-   "ltp": 151958,
-   "chg_pts": -1666,
-   "chg_pct": -1.08
-  }
- ],
  "oc": {
-  "spot": 25807.0,
+  "spot": 25806.5,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 33923305,
+  "res_oi": 34210020,
   "res_pct": 0.75,
   "sup_strike": 25800.0,
-  "sup_oi": 14850680,
-  "sup_pct": 0.03,
+  "sup_oi": 14976715,
+  "sup_pct": 0.02,
   "max_pain": 25850.0,
   "mp_pct": 0.17,
-  "pcr": 0.713,
+  "pcr": 0.708,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -486,8 +442,8 @@
     "time": 1797230700,
     "open": 25806.4,
     "high": 25809.25,
-    "low": 25803.9,
-    "close": 25807.05
+    "low": 25798.1,
+    "close": 25807.0
    }
   ]
  },
@@ -2284,10 +2240,10 @@
    "spot_entry": 25851.55,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 125.35,
+   "exit_px": 124.4,
    "reason": "OPEN",
-   "pts": 32.15,
-   "rs": 2090
+   "pts": 31.2,
+   "rs": 2028
   },
   {
    "date": "2026-12-14",
@@ -2387,10 +2343,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
