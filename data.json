@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-14 12:12:56",
+ "updated": "2026-12-14 12:14:15",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25803.3,
-   "chg_pts": -118.5,
-   "chg_pct": -0.46
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63930.4,
-   "chg_pts": -622.5,
-   "chg_pct": -0.96
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84122.83,
-   "chg_pts": -482.36,
-   "chg_pct": -0.57
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 15.1,
-   "chg_pts": 0.25,
-   "chg_pct": 1.68
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7194,
-   "chg_pts": 48,
-   "chg_pct": 0.67
-  },
-  {
-   "name": "GOLD",
-   "ltp": 126811,
-   "chg_pts": -877,
-   "chg_pct": -0.69
-  },
-  {
-   "name": "SILVER",
-   "ltp": 151850,
-   "chg_pts": -1774,
-   "chg_pct": -1.15
-  }
- ],
  "oc": {
-  "spot": 25802.3,
+  "spot": 25808.6,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 33085975,
-  "res_pct": 0.77,
+  "res_oi": 33486635,
+  "res_pct": 0.74,
   "sup_strike": 25800.0,
-  "sup_oi": 15119585,
-  "sup_pct": 0.01,
-  "max_pain": 25900.0,
-  "mp_pct": 0.38,
-  "pcr": 0.738,
+  "sup_oi": 14638390,
+  "sup_pct": 0.03,
+  "max_pain": 25850.0,
+  "mp_pct": 0.16,
+  "pcr": 0.716,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -478,9 +434,9 @@
    {
     "time": 1797230520,
     "open": 25807.75,
-    "high": 25809.0,
-    "low": 25801.85,
-    "close": 25802.1
+    "high": 25811.2,
+    "low": 25801.2,
+    "close": 25808.85
    }
   ]
  },
@@ -2217,10 +2173,10 @@
    "spot_entry": 25851.55,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 128.3,
+   "exit_px": 123.4,
    "reason": "OPEN",
-   "pts": 35.1,
-   "rs": 2282
+   "pts": 30.2,
+   "rs": 1963
   },
   {
    "date": "2026-12-14",
@@ -2320,10 +2276,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
