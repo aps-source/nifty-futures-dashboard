@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-14 14:14:50",
+ "updated": "2026-12-14 14:15:59",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25832.8,
-   "chg_pts": -89.0,
-   "chg_pct": -0.34
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 64083.45,
-   "chg_pts": -469.45,
-   "chg_pct": -0.73
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84252.86,
-   "chg_pts": -352.33,
-   "chg_pct": -0.42
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 15.03,
-   "chg_pts": 0.18,
-   "chg_pct": 1.21
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7194,
-   "chg_pts": 48,
-   "chg_pct": 0.67
-  },
-  {
-   "name": "GOLD",
-   "ltp": 126489,
-   "chg_pts": -1199,
-   "chg_pct": -0.94
-  },
-  {
-   "name": "SILVER",
-   "ltp": 151100,
-   "chg_pts": -2524,
-   "chg_pct": -1.64
-  }
- ],
  "oc": {
-  "spot": 25829.2,
+  "spot": 25822.0,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 34679710,
-  "res_pct": 0.66,
+  "res_oi": 34393060,
+  "res_pct": 0.69,
   "sup_strike": 25800.0,
-  "sup_oi": 17000945,
-  "sup_pct": 0.11,
-  "max_pain": 25900.0,
-  "mp_pct": 0.27,
-  "pcr": 0.748,
+  "sup_oi": 16502525,
+  "sup_pct": 0.09,
+  "max_pain": 25850.0,
+  "mp_pct": 0.11,
+  "pcr": 0.734,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -759,100 +715,47 @@
     "time": 1797237720,
     "open": 25849.2,
     "high": 25855.3,
-    "low": 25827.45,
-    "close": 25827.45
+    "low": 25823.55,
+    "close": 25824.0
+   },
+   {
+    "time": 1797237900,
+    "open": 25824.0,
+    "high": 25827.95,
+    "low": 25820.4,
+    "close": 25822.1
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "SHORT COVERING",
-   "time": "14:12",
-   "d_price": "5",
-   "d_oi": "-910"
+   "cls": "SHORT BUILDUP",
+   "time": "14:15",
+   "d_price": "-35",
+   "d_oi": "5785"
   },
   "5": {
    "cls": "SHORT BUILDUP",
-   "time": "14:10",
-   "d_price": "-12",
-   "d_oi": "1430"
+   "time": "14:15",
+   "d_price": "-33",
+   "d_oi": "5590"
   },
   "15": {
    "cls": "SHORT BUILDUP",
-   "time": "14:00",
-   "d_price": "-15.7",
-   "d_oi": "4225"
+   "time": "14:15",
+   "d_price": "-45.2",
+   "d_oi": "7475"
   },
   "60": {
-   "cls": "LONG BUILDUP",
-   "time": "13:15",
-   "d_price": "74.1",
-   "d_oi": "7735"
+   "cls": "SHORT BUILDUP",
+   "time": "14:15",
+   "d_price": "-55",
+   "d_oi": "14755"
   }
  },
- "decision": "NEUTRAL",
- "decision_score": 0,
+ "decision": "STRONG SHORT",
+ "decision_score": -4,
  "signals": [
-  {
-   "time": "11:00",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25960.1",
-   "close": "25969.1",
-   "oi_start": "11838710",
-   "oi_end": "11837020",
-   "d_price": "9.0",
-   "d_oi": "-1690",
-   "classification": "SHORT COVERING",
-   "score": "1",
-   "decision_score": "-2",
-   "decision": "SHORT"
-  },
-  {
-   "time": "11:00",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "25940",
-   "close": "25969.1",
-   "oi_start": "11829870",
-   "oi_end": "11837020",
-   "d_price": "29.1",
-   "d_oi": "7150",
-   "classification": "LONG BUILDUP",
-   "score": "1",
-   "decision_score": "0",
-   "decision": "NEUTRAL"
-  },
-  {
-   "time": "11:00",
-   "symbol": "NIFTY",
-   "tf_min": "15",
-   "open": "25968.9",
-   "close": "25969.1",
-   "oi_start": "11821225",
-   "oi_end": "11837020",
-   "d_price": "0.2",
-   "d_oi": "15795",
-   "classification": "LONG BUILDUP",
-   "score": "1",
-   "decision_score": "2",
-   "decision": "LONG"
-  },
-  {
-   "time": "11:03",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25969.1",
-   "close": "25968.6",
-   "oi_start": "11837020",
-   "oi_end": "11838385",
-   "d_price": "-0.5",
-   "d_oi": "1365",
-   "classification": "SHORT BUILDUP",
-   "score": "-1",
-   "decision_score": "0",
-   "decision": "NEUTRAL"
-  },
   {
    "time": "11:05",
    "symbol": "NIFTY",
@@ -2592,6 +2495,66 @@
    "score": "1",
    "decision_score": "0",
    "decision": "NEUTRAL"
+  },
+  {
+   "time": "14:15",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25925",
+   "close": "25890",
+   "oi_start": "11831560",
+   "oi_end": "11837345",
+   "d_price": "-35",
+   "d_oi": "5785",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-2",
+   "decision": "SHORT"
+  },
+  {
+   "time": "14:15",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25923",
+   "close": "25890",
+   "oi_start": "11831755",
+   "oi_end": "11837345",
+   "d_price": "-33",
+   "d_oi": "5590",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-2",
+   "decision": "SHORT"
+  },
+  {
+   "time": "14:15",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "25935.2",
+   "close": "25890",
+   "oi_start": "11829870",
+   "oi_end": "11837345",
+   "d_price": "-45.2",
+   "d_oi": "7475",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-2",
+   "decision": "SHORT"
+  },
+  {
+   "time": "14:15",
+   "symbol": "NIFTY",
+   "tf_min": "60",
+   "open": "25945",
+   "close": "25890",
+   "oi_start": "11822590",
+   "oi_end": "11837345",
+   "d_price": "-55",
+   "d_oi": "14755",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-4",
+   "decision": "STRONG SHORT"
   }
  ],
  "trades": [
@@ -2846,10 +2809,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000023943610F50>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
