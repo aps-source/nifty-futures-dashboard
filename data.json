@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-14 10:40:43",
+ "updated": "2026-12-14 10:43:23",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "oc": {
-  "spot": 25903.8,
+  "spot": 25899.0,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 30853485,
-  "res_pct": 0.37,
+  "res_oi": 31142215,
+  "res_pct": 0.39,
   "sup_strike": 25900.0,
-  "sup_oi": 18388175,
-  "sup_pct": 0.01,
+  "sup_oi": 18553340,
+  "sup_pct": -0.0,
   "max_pain": 25900.0,
-  "mp_pct": -0.01,
-  "pcr": 0.899,
+  "mp_pct": 0.0,
+  "pcr": 0.896,
   "suggests": "Balanced"
  },
  "charts": {
@@ -219,16 +219,23 @@
     "open": 25927.25,
     "high": 25927.85,
     "low": 25900.85,
-    "close": 25903.45
+    "close": 25901.25
+   },
+   {
+    "time": 1797225120,
+    "open": 25901.6,
+    "high": 25903.9,
+    "low": 25894.2,
+    "close": 25898.5
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "SHORT BUILDUP",
-   "time": "10:39",
-   "d_price": "-8.8",
-   "d_oi": "2860"
+   "cls": "LONG UNWINDING",
+   "time": "10:42",
+   "d_price": "-25.2",
+   "d_oi": "-910"
   },
   "5": {
    "cls": "SHORT BUILDUP",
@@ -1016,6 +1023,21 @@
    "score": "-1",
    "decision_score": "-4",
    "decision": "STRONG SHORT"
+  },
+  {
+   "time": "10:42",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25995.2",
+   "close": "25970",
+   "oi_start": "11822005",
+   "oi_end": "11821095",
+   "d_price": "-25.2",
+   "d_oi": "-910",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "-4",
+   "decision": "STRONG SHORT"
   }
  ],
  "trades": [
@@ -1101,7 +1123,7 @@
   "live_book": "v2"
  },
  "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000023943611590>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
  ],
  "checklist": {
   "within_window": true,
