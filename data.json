@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-14 12:48:19",
+ "updated": "2026-12-14 12:49:28",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25875.55,
-   "chg_pts": -46.25,
-   "chg_pct": -0.18
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 64155.95,
-   "chg_pts": -396.95,
-   "chg_pct": -0.61
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84371.86,
-   "chg_pts": -233.33,
-   "chg_pct": -0.28
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 14.96,
-   "chg_pts": 0.11,
-   "chg_pct": 0.74
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7160,
-   "chg_pts": 14,
-   "chg_pct": 0.2
-  },
-  {
-   "name": "GOLD",
-   "ltp": 126935,
-   "chg_pts": -753,
-   "chg_pct": -0.59
-  },
-  {
-   "name": "SILVER",
-   "ltp": 152191,
-   "chg_pts": -1433,
-   "chg_pct": -0.93
-  }
- ],
  "oc": {
-  "spot": 25876.8,
+  "spot": 25886.2,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 33255560,
-  "res_pct": 0.48,
+  "res_oi": 33357935,
+  "res_pct": 0.44,
   "sup_strike": 25800.0,
-  "sup_oi": 17379440,
-  "sup_pct": 0.3,
+  "sup_oi": 17490655,
+  "sup_pct": 0.33,
   "max_pain": 25900.0,
-  "mp_pct": 0.09,
-  "pcr": 0.77,
+  "mp_pct": 0.05,
+  "pcr": 0.772,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -562,9 +518,9 @@
    {
     "time": 1797232680,
     "open": 25875.15,
-    "high": 25877.4,
-    "low": 25873.95,
-    "close": 25876.4
+    "high": 25887.05,
+    "low": 25872.0,
+    "close": 25886.75
    }
   ]
  },
@@ -2599,10 +2555,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000023943610F50>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
