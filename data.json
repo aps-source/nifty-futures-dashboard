@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-15 13:28:00",
+ "updated": "2026-12-15 13:29:11",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25976.25,
-   "chg_pts": 44.75,
-   "chg_pct": 0.17
+   "ltp": 25973.1,
+   "chg_pts": 41.6,
+   "chg_pct": 0.16
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 64250.9,
-   "chg_pts": -140.75,
-   "chg_pct": -0.22
+   "ltp": 64221.5,
+   "chg_pts": -170.15,
+   "chg_pct": -0.26
   },
   {
    "name": "SENSEX",
-   "ltp": 84666.44,
-   "chg_pts": 63.89,
-   "chg_pct": 0.08
+   "ltp": 84664.3,
+   "chg_pts": 61.75,
+   "chg_pct": 0.07
   },
   {
    "name": "INDIA VIX",
@@ -29,9 +29,9 @@
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7176,
-   "chg_pts": -7,
-   "chg_pct": -0.1
+   "ltp": 7178,
+   "chg_pts": -5,
+   "chg_pct": -0.07
   },
   {
    "name": "GOLD",
@@ -46,20 +46,6 @@
    "chg_pct": 1.68
   }
  ],
- "oc": {
-  "spot": 25975.4,
-  "expiry": "2026-12-15",
-  "res_strike": 26000.0,
-  "res_oi": 48171305,
-  "res_pct": 0.09,
-  "sup_strike": 25900.0,
-  "sup_oi": 38839255,
-  "sup_pct": 0.29,
-  "max_pain": 25950.0,
-  "mp_pct": -0.1,
-  "pcr": 0.938,
-  "suggests": "Balanced"
- },
  "charts": {
   "NIFTY": [
    {
@@ -655,7 +641,7 @@
     "open": 25975.7,
     "high": 25982.3,
     "low": 25969.5,
-    "close": 25974.0
+    "close": 25973.7
    }
   ]
  },
@@ -2587,10 +2573,10 @@
    "spot_entry": 25986.85,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 28.85,
+   "exit_px": null,
    "reason": "OPEN",
-   "pts": -9.0,
-   "rs": -585
+   "pts": null,
+   "rs": null
   },
   {
    "date": "2026-12-15",
@@ -2690,11 +2676,13 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002256F51B4D0>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": true,
+  "oc_ok": false,
   "tracker_running": true,
   "weekday": true
  }
