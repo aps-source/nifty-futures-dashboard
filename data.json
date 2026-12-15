@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-15 14:49:45",
+ "updated": "2026-12-15 14:51:08",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "oc": {
-  "spot": 25936.7,
+  "spot": 25934.8,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 63838905,
-  "res_pct": 0.24,
+  "res_oi": 64415260,
+  "res_pct": 0.25,
   "sup_strike": 25900.0,
-  "sup_oi": 55847285,
-  "sup_pct": 0.14,
+  "sup_oi": 55745950,
+  "sup_pct": 0.13,
   "max_pain": 25950.0,
-  "mp_pct": 0.05,
-  "pcr": 0.862,
+  "mp_pct": 0.06,
+  "pcr": 0.864,
   "suggests": "Balanced"
  },
  "charts": {
@@ -800,22 +800,29 @@
     "open": 25931.35,
     "high": 25941.4,
     "low": 25930.65,
-    "close": 25936.8
+    "close": 25935.7
+   },
+   {
+    "time": 1797326460,
+    "open": 25936.7,
+    "high": 25936.75,
+    "low": 25932.05,
+    "close": 25934.6
    }
   ]
  },
  "mtf": {
   "3": {
    "cls": "LONG BUILDUP",
-   "time": "14:48",
-   "d_price": "4.7",
-   "d_oi": "520"
+   "time": "14:51",
+   "d_price": "2.3",
+   "d_oi": "2015"
   },
   "5": {
-   "cls": "LONG UNWINDING",
-   "time": "14:45",
-   "d_price": "-15.7",
-   "d_oi": "-520"
+   "cls": "LONG BUILDUP",
+   "time": "14:50",
+   "d_price": "11.3",
+   "d_oi": "1560"
   },
   "15": {
    "cls": "SHORT BUILDUP",
@@ -830,39 +837,9 @@
    "d_oi": "520"
   }
  },
- "decision": "SHORT",
- "decision_score": -2,
+ "decision": "NEUTRAL",
+ "decision_score": 0,
  "signals": [
-  {
-   "time": "11:35",
-   "symbol": "NIFTY",
-   "tf_min": "5",
-   "open": "25944",
-   "close": "25953.6",
-   "oi_start": "11855025",
-   "oi_end": "11853595",
-   "d_price": "9.6",
-   "d_oi": "-1430",
-   "classification": "SHORT COVERING",
-   "score": "1",
-   "decision_score": "4",
-   "decision": "STRONG LONG"
-  },
-  {
-   "time": "11:36",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25960",
-   "close": "25968.2",
-   "oi_start": "11851645",
-   "oi_end": "11852815",
-   "d_price": "8.2",
-   "d_oi": "1170",
-   "classification": "LONG BUILDUP",
-   "score": "1",
-   "decision_score": "4",
-   "decision": "STRONG LONG"
-  },
   {
    "time": "11:39",
    "symbol": "NIFTY",
@@ -2632,6 +2609,36 @@
    "score": "1",
    "decision_score": "-2",
    "decision": "SHORT"
+  },
+  {
+   "time": "14:50",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "26013",
+   "close": "26024.3",
+   "oi_start": "11840595",
+   "oi_end": "11842155",
+   "d_price": "11.3",
+   "d_oi": "1560",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "14:51",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "26017.7",
+   "close": "26020",
+   "oi_start": "11841115",
+   "oi_end": "11843130",
+   "d_price": "2.3",
+   "d_oi": "2015",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
   }
  ],
  "trades": [
@@ -2783,10 +2790,10 @@
    "spot_entry": 25934.6,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 2.95,
+   "exit_px": 3.85,
    "reason": "OPEN",
-   "pts": -0.3,
-   "rs": -20
+   "pts": 0.6,
+   "rs": 39
   },
   {
    "date": "2026-12-15",
