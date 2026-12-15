@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-15 13:41:29",
+ "updated": "2026-12-15 13:42:52",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "oc": {
+  "spot": 25960.1,
+  "expiry": "2026-12-15",
+  "res_strike": 26000.0,
+  "res_oi": 54529995,
+  "res_pct": 0.15,
+  "sup_strike": 25900.0,
+  "sup_oi": 38428325,
+  "sup_pct": 0.23,
+  "max_pain": 25950.0,
+  "mp_pct": -0.04,
+  "pcr": 0.898,
+  "suggests": "Balanced"
+ },
  "charts": {
   "NIFTY": [
    {
@@ -624,17 +638,24 @@
     "time": 1797322140,
     "open": 25980.5,
     "high": 25980.95,
-    "low": 25970.65,
-    "close": 25978.0
+    "low": 25968.55,
+    "close": 25968.55
+   },
+   {
+    "time": 1797322320,
+    "open": 25968.4,
+    "high": 25969.1,
+    "low": 25958.0,
+    "close": 25961.35
    }
   ]
  },
  "mtf": {
   "3": {
    "cls": "SHORT BUILDUP",
-   "time": "13:39",
-   "d_price": "-1.1",
-   "d_oi": "1430"
+   "time": "13:42",
+   "d_price": "-23.9",
+   "d_oi": "3835"
   },
   "5": {
    "cls": "SHORT BUILDUP",
@@ -658,21 +679,6 @@
  "decision": "SHORT",
  "decision_score": -2,
  "signals": [
-  {
-   "time": "10:27",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25920",
-   "close": "25918.3",
-   "oi_start": "11824215",
-   "oi_end": "11828635",
-   "d_price": "-1.7",
-   "d_oi": "4420",
-   "classification": "SHORT BUILDUP",
-   "score": "-1",
-   "decision_score": "-4",
-   "decision": "STRONG SHORT"
-  },
   {
    "time": "10:30",
    "symbol": "NIFTY",
@@ -2457,6 +2463,21 @@
    "score": "-1",
    "decision_score": "-2",
    "decision": "SHORT"
+  },
+  {
+   "time": "13:42",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "26063.9",
+   "close": "26040",
+   "oi_start": "11822265",
+   "oi_end": "11826100",
+   "d_price": "-23.9",
+   "d_oi": "3835",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "-2",
+   "decision": "SHORT"
   }
  ],
  "trades": [
@@ -2661,13 +2682,12 @@
   "live_book": "v2"
  },
  "errors": [
-  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote",
-  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain/expirylist (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000022569C61BD0>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
  ],
  "checklist": {
   "within_window": true,
   "quotes_ok": false,
-  "oc_ok": false,
+  "oc_ok": true,
   "tracker_running": true,
   "weekday": true
  }
