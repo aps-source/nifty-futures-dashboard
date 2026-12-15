@@ -1,51 +1,65 @@
 {
- "updated": "2026-12-15 14:11:27",
+ "updated": "2026-12-15 14:12:42",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25960.55,
-   "chg_pts": 29.05,
-   "chg_pct": 0.11
+   "ltp": 25955.45,
+   "chg_pts": 23.95,
+   "chg_pct": 0.09
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 64245.95,
-   "chg_pts": -145.7,
-   "chg_pct": -0.23
+   "ltp": 64235.9,
+   "chg_pts": -155.75,
+   "chg_pct": -0.24
   },
   {
    "name": "SENSEX",
-   "ltp": 84624.47,
-   "chg_pts": 21.92,
-   "chg_pct": 0.03
+   "ltp": 84609.53,
+   "chg_pts": 6.98,
+   "chg_pct": 0.01
   },
   {
    "name": "INDIA VIX",
-   "ltp": 14.4,
-   "chg_pts": -0.57,
-   "chg_pct": -3.81
+   "ltp": 14.41,
+   "chg_pts": -0.56,
+   "chg_pct": -3.74
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7111,
-   "chg_pts": -72,
-   "chg_pct": -1.0
+   "ltp": 7119,
+   "chg_pts": -64,
+   "chg_pct": -0.89
   },
   {
    "name": "GOLD",
-   "ltp": 126640,
-   "chg_pts": 993,
-   "chg_pct": 0.79
+   "ltp": 126609,
+   "chg_pts": 962,
+   "chg_pct": 0.77
   },
   {
    "name": "SILVER",
-   "ltp": 150679,
-   "chg_pts": 2270,
-   "chg_pct": 1.53
+   "ltp": 150580,
+   "chg_pts": 2171,
+   "chg_pct": 1.46
   }
  ],
+ "oc": {
+  "spot": 25956,
+  "expiry": "2026-12-15",
+  "res_strike": 26000.0,
+  "res_oi": 67338115,
+  "res_pct": 0.17,
+  "sup_strike": 25900.0,
+  "sup_oi": 41719340,
+  "sup_pct": 0.22,
+  "max_pain": 25950.0,
+  "mp_pct": -0.02,
+  "pcr": 0.837,
+  "suggests": "Balanced"
+ },
  "charts": {
   "NIFTY": [
    {
@@ -738,8 +752,15 @@
     "time": 1797323940,
     "open": 25959.25,
     "high": 25964.9,
-    "low": 25957.4,
-    "close": 25957.9
+    "low": 25954.85,
+    "close": 25956.2
+   },
+   {
+    "time": 1797324120,
+    "open": 25957.7,
+    "high": 25958.15,
+    "low": 25952.7,
+    "close": 25954.4
    }
   ]
  },
@@ -2688,10 +2709,10 @@
    "spot_entry": 25972.7,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 10.55,
+   "exit_px": 10.1,
    "reason": "OPEN",
-   "pts": -7.4,
-   "rs": -481
+   "pts": -7.85,
+   "rs": -510
   },
   {
    "date": "2026-12-15",
@@ -2791,13 +2812,11 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "oc: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/optionchain"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": false,
+  "oc_ok": true,
   "tracker_running": true,
   "weekday": true
  }
