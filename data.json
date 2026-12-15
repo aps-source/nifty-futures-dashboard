@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-15 14:25:21",
+ "updated": "2026-12-15 14:26:32",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25949.05,
-   "chg_pts": 17.55,
-   "chg_pct": 0.07
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 64245,
-   "chg_pts": -146.65,
-   "chg_pct": -0.23
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 84582.16,
-   "chg_pts": -20.39,
-   "chg_pct": -0.02
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 14.41,
-   "chg_pts": -0.56,
-   "chg_pct": -3.74
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7124,
-   "chg_pts": -59,
-   "chg_pct": -0.82
-  },
-  {
-   "name": "GOLD",
-   "ltp": 126593,
-   "chg_pts": 946,
-   "chg_pct": 0.75
-  },
-  {
-   "name": "SILVER",
-   "ltp": 150415,
-   "chg_pts": 2006,
-   "chg_pct": 1.35
-  }
- ],
  "oc": {
-  "spot": 25949.2,
+  "spot": 25948.5,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 66071135,
+  "res_oi": 65584025,
   "res_pct": 0.2,
   "sup_strike": 25900.0,
-  "sup_oi": 47971235,
+  "sup_oi": 48707620,
   "sup_pct": 0.19,
   "max_pain": 25950.0,
-  "mp_pct": 0.0,
-  "pcr": 0.832,
+  "mp_pct": 0.01,
+  "pcr": 0.841,
   "suggests": "Balanced"
  },
  "charts": {
@@ -786,9 +742,9 @@
    {
     "time": 1797324840,
     "open": 25943.85,
-    "high": 25951.85,
+    "high": 25952.6,
     "low": 25942.25,
-    "close": 25951.0
+    "close": 25948.65
    }
   ]
  },
@@ -2754,10 +2710,10 @@
    "spot_entry": 25925,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 3.75,
+   "exit_px": 4.15,
    "reason": "OPEN",
-   "pts": -6.05,
-   "rs": -393
+   "pts": -5.65,
+   "rs": -367
   },
   {
    "date": "2026-12-15",
@@ -2857,10 +2813,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
