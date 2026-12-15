@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-15 15:33:24",
+ "updated": "2026-12-15 15:34:59",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25939.65,
+   "chg_pts": 8.15,
+   "chg_pct": 0.03
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 64233.6,
+   "chg_pts": -158.05,
+   "chg_pct": -0.25
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 84551.91,
+   "chg_pts": 121.52,
+   "chg_pct": 0.14
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 14.19,
+   "chg_pts": -0.78,
+   "chg_pct": -5.21
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7089,
+   "chg_pts": -94,
+   "chg_pct": -1.31
+  },
+  {
+   "name": "GOLD",
+   "ltp": 126707,
+   "chg_pts": 1060,
+   "chg_pct": 0.84
+  },
+  {
+   "name": "SILVER",
+   "ltp": 150800,
+   "chg_pts": 2391,
+   "chg_pct": 1.61
+  }
+ ],
  "oc": {
   "spot": 25939.7,
   "expiry": "2026-12-15",
@@ -2984,12 +3028,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000022503EFDE50>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
