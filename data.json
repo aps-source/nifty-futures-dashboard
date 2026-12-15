@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-15 10:47:58",
+ "updated": "2026-12-15 10:49:11",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25868.55,
-   "chg_pts": -62.95,
-   "chg_pct": -0.24
+   "ltp": 25874.25,
+   "chg_pts": -57.25,
+   "chg_pct": -0.22
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 64125.05,
-   "chg_pts": -266.6,
+   "ltp": 64127.15,
+   "chg_pts": -264.5,
    "chg_pct": -0.41
   },
   {
    "name": "SENSEX",
-   "ltp": 84348.56,
-   "chg_pts": -253.99,
-   "chg_pct": -0.3
+   "ltp": 84364.66,
+   "chg_pts": -237.89,
+   "chg_pct": -0.28
   },
   {
    "name": "INDIA VIX",
-   "ltp": 14.89,
-   "chg_pts": -0.08,
-   "chg_pct": -0.53
+   "ltp": 14.85,
+   "chg_pts": -0.12,
+   "chg_pct": -0.8
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7194,
-   "chg_pts": 11,
-   "chg_pct": 0.15
+   "ltp": 7193,
+   "chg_pts": 10,
+   "chg_pct": 0.14
   },
   {
    "name": "GOLD",
-   "ltp": 126850,
-   "chg_pts": 1203,
-   "chg_pct": 0.96
+   "ltp": 126860,
+   "chg_pts": 1213,
+   "chg_pct": 0.97
   },
   {
    "name": "SILVER",
-   "ltp": 150420,
-   "chg_pts": 2011,
-   "chg_pct": 1.36
+   "ltp": 150252,
+   "chg_pts": 1843,
+   "chg_pct": 1.24
   }
  ],
  "oc": {
-  "spot": 25869.0,
+  "spot": 25874.7,
   "expiry": "2026-12-15",
   "res_strike": 26000.0,
-  "res_oi": 59125560,
-  "res_pct": 0.51,
+  "res_oi": 58770140,
+  "res_pct": 0.48,
   "sup_strike": 25800.0,
-  "sup_oi": 25562615,
-  "sup_pct": 0.27,
+  "sup_oi": 25239825,
+  "sup_pct": 0.29,
   "max_pain": 25850.0,
-  "mp_pct": -0.07,
-  "pcr": 0.591,
+  "mp_pct": -0.1,
+  "pcr": 0.593,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -282,18 +282,18 @@
    {
     "time": 1797311880,
     "open": 25868.85,
-    "high": 25871.65,
+    "high": 25877.1,
     "low": 25868.7,
-    "close": 25871.25
+    "close": 25875.7
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG UNWINDING",
-   "time": "10:45",
-   "d_price": "-4",
-   "d_oi": "-390"
+   "cls": "LONG BUILDUP",
+   "time": "10:48",
+   "d_price": "20",
+   "d_oi": "1495"
   },
   "5": {
    "cls": "LONG BUILDUP",
@@ -314,8 +314,8 @@
    "d_oi": "38740"
   }
  },
- "decision": "NEUTRAL",
- "decision_score": 0,
+ "decision": "LONG",
+ "decision_score": 2,
  "signals": [
   {
    "time": "09:18",
@@ -1141,6 +1141,21 @@
    "score": "1",
    "decision_score": "0",
    "decision": "NEUTRAL"
+  },
+  {
+   "time": "10:48",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25906",
+   "close": "25926",
+   "oi_start": "11838255",
+   "oi_end": "11839750",
+   "d_price": "20",
+   "d_oi": "1495",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
   }
  ],
  "trades": [
@@ -1171,12 +1186,12 @@
    "entry_px": 44.05,
    "score": -3,
    "spot_entry": 25835.15,
-   "strat": "v1",
-   "exit_t": null,
-   "exit_px": 27.8,
-   "reason": "OPEN",
-   "pts": -16.25,
-   "rs": -1056
+   "exit_t": "10:49",
+   "exit_px": 26.1,
+   "reason": "score flip (+2)",
+   "pts": -17.95,
+   "rs": -1317,
+   "strat": "v1"
   },
   {
    "date": "2026-12-15",
@@ -1205,12 +1220,12 @@
    "entry_px": 55.65,
    "score": -4,
    "spot_entry": 25859.55,
-   "strat": "C",
-   "exit_t": null,
-   "exit_px": 46.2,
-   "reason": "OPEN",
-   "pts": -9.45,
-   "rs": -614
+   "exit_t": "10:49",
+   "exit_px": 45.55,
+   "reason": "score flip (+2)",
+   "pts": -10.1,
+   "rs": -806,
+   "strat": "C"
   }
  ],
  "instrument": {
@@ -1221,9 +1236,9 @@
   "books": {
    "v1": {
     "desc": "3/5/15/60m, enter at |score|>=3",
-    "open": true,
-    "total_trades": 143,
-    "total_rs": -15252
+    "open": false,
+    "total_trades": 144,
+    "total_rs": -16569
    },
    "v2": {
     "desc": "5/15/60m all agree, max 2/day",
@@ -1233,9 +1248,9 @@
    },
    "C": {
     "desc": "3/5/15/60m all 4 agree, 15-min wait after exit, max 2/day",
-    "open": true,
-    "total_trades": 28,
-    "total_rs": -11517
+    "open": false,
+    "total_trades": 29,
+    "total_rs": -12323
    }
   },
   "cost_rs": 150,
