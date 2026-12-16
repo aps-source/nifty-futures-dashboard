@@ -1,18 +1,62 @@
 {
- "updated": "2026-12-16 13:46:43",
+ "updated": "2026-12-16 13:47:54",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25710.45,
+   "chg_pts": -190.15,
+   "chg_pct": -0.73
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 63385.85,
+   "chg_pts": -695.9,
+   "chg_pct": -1.09
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 83741.65,
+   "chg_pts": -718.26,
+   "chg_pct": -0.85
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 14.57,
+   "chg_pts": 0.32,
+   "chg_pct": 2.25
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7056,
+   "chg_pts": 55,
+   "chg_pct": 0.79
+  },
+  {
+   "name": "GOLD",
+   "ltp": 125750,
+   "chg_pts": -1405,
+   "chg_pct": -1.1
+  },
+  {
+   "name": "SILVER",
+   "ltp": 149148,
+   "chg_pts": -3034,
+   "chg_pct": -1.99
+  }
+ ],
  "oc": {
-  "spot": 25715.9,
+  "spot": 25710.8,
   "expiry": "2026-12-22",
   "res_strike": 27500.0,
-  "res_oi": 12258285,
-  "res_pct": 6.94,
+  "res_oi": 12241645,
+  "res_pct": 6.96,
   "sup_strike": 25000.0,
-  "sup_oi": 6736600,
-  "sup_pct": 2.78,
+  "sup_oi": 6687005,
+  "sup_pct": 2.76,
   "max_pain": 25800.0,
-  "mp_pct": 0.33,
+  "mp_pct": 0.35,
   "pcr": 0.652,
   "suggests": "CALL side heavy - PUT bias"
  },
@@ -651,9 +695,16 @@
    {
     "time": 1797408900,
     "open": 25708.45,
-    "high": 25718.4,
+    "high": 25720.5,
     "low": 25707.65,
-    "close": 25718.4
+    "close": 25711.1
+   },
+   {
+    "time": 1797409080,
+    "open": 25710.6,
+    "high": 25711.35,
+    "low": 25710.45,
+    "close": 25711.35
    }
   ]
  },
@@ -2602,10 +2653,10 @@
    "spot_entry": 25731.05,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 181.5,
+   "exit_px": 177,
    "reason": "OPEN",
-   "pts": -1.6,
-   "rs": -104
+   "pts": -6.1,
+   "rs": -396
   },
   {
    "date": "2026-12-16",
@@ -2705,12 +2756,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
