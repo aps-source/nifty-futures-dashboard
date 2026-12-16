@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-16 09:59:58",
+ "updated": "2026-12-16 10:01:10",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25752.05,
-   "chg_pts": -148.55,
-   "chg_pct": -0.57
+   "ltp": 25756.2,
+   "chg_pts": -144.4,
+   "chg_pct": -0.56
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63432.05,
-   "chg_pts": -649.7,
-   "chg_pct": -1.01
+   "ltp": 63478.15,
+   "chg_pts": -603.6,
+   "chg_pct": -0.94
   },
   {
    "name": "SENSEX",
-   "ltp": 83848.94,
-   "chg_pts": -610.97,
-   "chg_pct": -0.72
+   "ltp": 83868.21,
+   "chg_pts": -591.7,
+   "chg_pct": -0.7
   },
   {
    "name": "INDIA VIX",
@@ -35,29 +35,29 @@
   },
   {
    "name": "GOLD",
-   "ltp": 126420,
-   "chg_pts": -735,
-   "chg_pct": -0.58
+   "ltp": 126350,
+   "chg_pts": -805,
+   "chg_pct": -0.63
   },
   {
    "name": "SILVER",
-   "ltp": 150686,
-   "chg_pts": -1496,
-   "chg_pct": -0.98
+   "ltp": 150550,
+   "chg_pts": -1632,
+   "chg_pct": -1.07
   }
  ],
  "oc": {
-  "spot": 25753.9,
+  "spot": 25757.0,
   "expiry": "2026-12-22",
   "res_strike": 26000.0,
-  "res_oi": 10103340,
-  "res_pct": 0.96,
+  "res_oi": 10092745,
+  "res_pct": 0.94,
   "sup_strike": 25000.0,
-  "sup_oi": 6621355,
-  "sup_pct": 2.93,
+  "sup_oi": 6661785,
+  "sup_pct": 2.94,
   "max_pain": 25800.0,
-  "mp_pct": 0.18,
-  "pcr": 0.692,
+  "mp_pct": 0.17,
+  "pcr": 0.691,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -170,34 +170,34 @@
    {
     "time": 1797395400,
     "open": 25752.95,
-    "high": 25755.4,
-    "low": 25752.4,
-    "close": 25753.55
+    "high": 25758.6,
+    "low": 25748.6,
+    "close": 25757.1
    }
   ]
  },
  "mtf": {
   "3": {
    "cls": "LONG BUILDUP",
-   "time": "09:57",
-   "d_price": "5.3",
-   "d_oi": "7995"
+   "time": "10:00",
+   "d_price": "14.7",
+   "d_oi": "4485"
   },
   "5": {
-   "cls": "SHORT BUILDUP",
-   "time": "09:55",
-   "d_price": "-12.7",
-   "d_oi": "23855"
+   "cls": "LONG BUILDUP",
+   "time": "10:00",
+   "d_price": "30",
+   "d_oi": "4810"
   },
   "15": {
-   "cls": "SHORT BUILDUP",
-   "time": "09:45",
-   "d_price": "-78.4",
-   "d_oi": "74360"
+   "cls": "LONG BUILDUP",
+   "time": "10:00",
+   "d_price": "19.9",
+   "d_oi": "70720"
   }
  },
- "decision": "SHORT",
- "decision_score": -1,
+ "decision": "STRONG LONG",
+ "decision_score": 3,
  "signals": [
   {
    "time": "09:18",
@@ -558,6 +558,51 @@
    "score": "1",
    "decision_score": "-1",
    "decision": "SHORT"
+  },
+  {
+   "time": "10:00",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25815.3",
+   "close": "25830",
+   "oi_start": "11983920",
+   "oi_end": "11988405",
+   "d_price": "14.7",
+   "d_oi": "4485",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "-1",
+   "decision": "SHORT"
+  },
+  {
+   "time": "10:00",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25800",
+   "close": "25830",
+   "oi_start": "11983595",
+   "oi_end": "11988405",
+   "d_price": "30",
+   "d_oi": "4810",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "1",
+   "decision": "LONG"
+  },
+  {
+   "time": "10:00",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "25810.1",
+   "close": "25830",
+   "oi_start": "11917685",
+   "oi_end": "11988405",
+   "d_price": "19.9",
+   "d_oi": "70720",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "3",
+   "decision": "STRONG LONG"
   }
  ],
  "trades": [
@@ -577,6 +622,23 @@
    "pts": 43.5,
    "rs": 2678,
    "strat": "v1"
+  },
+  {
+   "date": "2026-12-16",
+   "expiry": "2026-12-22",
+   "side": "LONG",
+   "opt_type": "CE",
+   "strike": 25800,
+   "entry_t": "10:01",
+   "entry_px": 180.3,
+   "score": 3,
+   "spot_entry": 25756.2,
+   "strat": "v1",
+   "exit_t": null,
+   "exit_px": 180.3,
+   "reason": "OPEN",
+   "pts": 0.0,
+   "rs": 0
   }
  ],
  "instrument": {
@@ -587,7 +649,7 @@
   "books": {
    "v1": {
     "desc": "3/5/15/60m, enter at |score|>=3",
-    "open": false,
+    "open": true,
     "total_trades": 152,
     "total_rs": -17157
    },
