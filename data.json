@@ -1,51 +1,65 @@
 {
- "updated": "2026-12-16 14:19:29",
+ "updated": "2026-12-16 14:20:51",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25656.8,
-   "chg_pts": -243.8,
+   "ltp": 25658.15,
+   "chg_pts": -242.45,
    "chg_pct": -0.94
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63202.95,
-   "chg_pts": -878.8,
-   "chg_pct": -1.37
+   "ltp": 63209.75,
+   "chg_pts": -872.0,
+   "chg_pct": -1.36
   },
   {
    "name": "SENSEX",
-   "ltp": 83544.39,
-   "chg_pts": -915.52,
+   "ltp": 83547.52,
+   "chg_pts": -912.39,
    "chg_pct": -1.08
   },
   {
    "name": "INDIA VIX",
-   "ltp": 14.71,
-   "chg_pts": 0.46,
-   "chg_pct": 3.23
+   "ltp": 14.72,
+   "chg_pts": 0.47,
+   "chg_pct": 3.3
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7054,
-   "chg_pts": 53,
-   "chg_pct": 0.76
+   "ltp": 7051,
+   "chg_pts": 50,
+   "chg_pct": 0.71
   },
   {
    "name": "GOLD",
-   "ltp": 125702,
-   "chg_pts": -1453,
-   "chg_pct": -1.14
+   "ltp": 125645,
+   "chg_pts": -1510,
+   "chg_pct": -1.19
   },
   {
    "name": "SILVER",
-   "ltp": 148672,
-   "chg_pts": -3510,
-   "chg_pct": -2.31
+   "ltp": 148750,
+   "chg_pts": -3432,
+   "chg_pct": -2.26
   }
  ],
+ "oc": {
+  "spot": 25658.8,
+  "expiry": "2026-12-22",
+  "res_strike": 27500.0,
+  "res_oi": 12475450,
+  "res_pct": 7.18,
+  "sup_strike": 25000.0,
+  "sup_oi": 6840925,
+  "sup_pct": 2.57,
+  "max_pain": 25800.0,
+  "mp_pct": 0.55,
+  "pcr": 0.626,
+  "suggests": "CALL side heavy - PUT bias"
+ },
  "charts": {
   "NIFTY": [
    {
@@ -758,9 +772,9 @@
    {
     "time": 1797410880,
     "open": 25650.3,
-    "high": 25659.8,
+    "high": 25660.85,
     "low": 25649.55,
-    "close": 25657.3
+    "close": 25658.35
    }
   ]
  },
@@ -772,10 +786,10 @@
    "d_oi": "-1365"
   },
   "5": {
-   "cls": "LONG BUILDUP",
-   "time": "14:15",
-   "d_price": "2.5",
-   "d_oi": "1690"
+   "cls": "LONG UNWINDING",
+   "time": "14:20",
+   "d_price": "-11.7",
+   "d_oi": "-2145"
   },
   "15": {
    "cls": "SHORT BUILDUP",
@@ -790,24 +804,9 @@
    "d_oi": "15535"
   }
  },
- "decision": "SHORT",
- "decision_score": -2,
+ "decision": "STRONG SHORT",
+ "decision_score": -4,
  "signals": [
-  {
-   "time": "11:06",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25857.3",
-   "close": "25839.2",
-   "oi_start": "11997960",
-   "oi_end": "11997960",
-   "d_price": "-18.1",
-   "d_oi": "0",
-   "classification": "SHORT BUILDUP",
-   "score": "-1",
-   "decision_score": "-4",
-   "decision": "STRONG SHORT"
-  },
   {
    "time": "11:09",
    "symbol": "NIFTY",
@@ -2592,6 +2591,21 @@
    "score": "-1",
    "decision_score": "-2",
    "decision": "SHORT"
+  },
+  {
+   "time": "14:20",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25742.5",
+   "close": "25730.8",
+   "oi_start": "12108525",
+   "oi_end": "12106380",
+   "d_price": "-11.7",
+   "d_oi": "-2145",
+   "classification": "LONG UNWINDING",
+   "score": "-1",
+   "decision_score": "-4",
+   "decision": "STRONG SHORT"
   }
  ],
  "trades": [
@@ -2719,6 +2733,23 @@
    "expiry": "2026-12-22",
    "side": "SHORT",
    "opt_type": "PE",
+   "strike": 25650,
+   "entry_t": "14:20",
+   "entry_px": 158.05,
+   "score": -4,
+   "spot_entry": 25658.15,
+   "strat": "v1",
+   "exit_t": null,
+   "exit_px": 158.05,
+   "reason": "OPEN",
+   "pts": 0.0,
+   "rs": 0
+  },
+  {
+   "date": "2026-12-16",
+   "expiry": "2026-12-22",
+   "side": "SHORT",
+   "opt_type": "PE",
    "strike": 25750,
    "entry_t": "10:18",
    "entry_px": 160.4,
@@ -2791,7 +2822,7 @@
   "books": {
    "v1": {
     "desc": "3/5/15/60m, enter at |score|>=3",
-    "open": false,
+    "open": true,
     "total_trades": 158,
     "total_rs": -21346
    },
@@ -2812,13 +2843,11 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "oc: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/optionchain"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": false,
+  "oc_ok": true,
   "tracker_running": true,
   "weekday": true
  }
