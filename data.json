@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-16 12:48:07",
+ "updated": "2026-12-16 12:49:27",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25705.35,
-   "chg_pts": -195.25,
-   "chg_pct": -0.75
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63180.8,
-   "chg_pts": -900.95,
-   "chg_pct": -1.41
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 83721.01,
-   "chg_pts": -738.9,
-   "chg_pct": -0.87
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 14.61,
-   "chg_pts": 0.36,
-   "chg_pct": 2.53
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7030,
-   "chg_pts": 29,
-   "chg_pct": 0.41
-  },
-  {
-   "name": "GOLD",
-   "ltp": 125840,
-   "chg_pts": -1315,
-   "chg_pct": -1.03
-  },
-  {
-   "name": "SILVER",
-   "ltp": 149285,
-   "chg_pts": -2897,
-   "chg_pct": -1.9
-  }
- ],
  "oc": {
-  "spot": 25703.6,
+  "spot": 25695.9,
   "expiry": "2026-12-22",
   "res_strike": 26000.0,
-  "res_oi": 12211225,
-  "res_pct": 1.15,
+  "res_oi": 12229490,
+  "res_pct": 1.18,
   "sup_strike": 25000.0,
-  "sup_oi": 7126145,
-  "sup_pct": 2.74,
+  "sup_oi": 7126535,
+  "sup_pct": 2.71,
   "max_pain": 25800.0,
-  "mp_pct": 0.38,
-  "pcr": 0.634,
+  "mp_pct": 0.41,
+  "pcr": 0.632,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -563,8 +519,8 @@
     "time": 1797405480,
     "open": 25704.25,
     "high": 25706.75,
-    "low": 25702.55,
-    "close": 25703.45
+    "low": 25694.15,
+    "close": 25696.7
    }
   ]
  },
@@ -2582,10 +2538,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000020CD6BE1BD0>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
