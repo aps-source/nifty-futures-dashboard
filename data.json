@@ -1,19 +1,63 @@
 {
- "updated": "2026-12-16 13:15:34",
+ "updated": "2026-12-16 13:17:01",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25731.05,
+   "chg_pts": -169.55,
+   "chg_pct": -0.65
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 63333.4,
+   "chg_pts": -748.35,
+   "chg_pct": -1.17
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 83769.88,
+   "chg_pts": -690.03,
+   "chg_pct": -0.82
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 14.52,
+   "chg_pts": 0.27,
+   "chg_pct": 1.89
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7040,
+   "chg_pts": 39,
+   "chg_pct": 0.56
+  },
+  {
+   "name": "GOLD",
+   "ltp": 125865,
+   "chg_pts": -1290,
+   "chg_pct": -1.01
+  },
+  {
+   "name": "SILVER",
+   "ltp": 149597,
+   "chg_pts": -2585,
+   "chg_pct": -1.7
+  }
+ ],
  "oc": {
-  "spot": 25727.2,
+  "spot": 25731.5,
   "expiry": "2026-12-22",
   "res_strike": 26000.0,
-  "res_oi": 12146420,
-  "res_pct": 1.06,
+  "res_oi": 12049570,
+  "res_pct": 1.04,
   "sup_strike": 25000.0,
-  "sup_oi": 6582550,
-  "sup_pct": 2.83,
+  "sup_oi": 6589050,
+  "sup_pct": 2.84,
   "max_pain": 25800.0,
-  "mp_pct": 0.28,
-  "pcr": 0.629,
+  "mp_pct": 0.27,
+  "pcr": 0.63,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -581,9 +625,9 @@
    {
     "time": 1797407100,
     "open": 25723.8,
-    "high": 25729.0,
+    "high": 25738.15,
     "low": 25722.7,
-    "close": 25728.2
+    "close": 25731.05
    }
   ]
  },
@@ -2523,6 +2567,23 @@
   {
    "date": "2026-12-16",
    "expiry": "2026-12-22",
+   "side": "LONG",
+   "opt_type": "CE",
+   "strike": 25750,
+   "entry_t": "13:17",
+   "entry_px": 183.1,
+   "score": 4,
+   "spot_entry": 25731.05,
+   "strat": "v1",
+   "exit_t": null,
+   "exit_px": 183.1,
+   "reason": "OPEN",
+   "pts": 0.0,
+   "rs": 0
+  },
+  {
+   "date": "2026-12-16",
+   "expiry": "2026-12-22",
    "side": "SHORT",
    "opt_type": "PE",
    "strike": 25750,
@@ -2597,7 +2658,7 @@
   "books": {
    "v1": {
     "desc": "3/5/15/60m, enter at |score|>=3",
-    "open": false,
+    "open": true,
     "total_trades": 157,
     "total_rs": -20708
    },
@@ -2618,12 +2679,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
