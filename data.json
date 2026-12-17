@@ -1,51 +1,65 @@
 {
- "updated": "2026-12-17 12:36:52",
+ "updated": "2026-12-17 12:38:15",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25626.4,
-   "chg_pts": -40.3,
-   "chg_pct": -0.16
+   "ltp": 25627.6,
+   "chg_pts": -39.1,
+   "chg_pct": -0.15
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63518.95,
-   "chg_pts": 268.0,
-   "chg_pct": 0.42
+   "ltp": 63512.6,
+   "chg_pts": 261.65,
+   "chg_pct": 0.41
   },
   {
    "name": "SENSEX",
-   "ltp": 83482.62,
-   "chg_pts": -54.7,
-   "chg_pct": -0.07
+   "ltp": 83511.4,
+   "chg_pts": -25.92,
+   "chg_pct": -0.03
   },
   {
    "name": "INDIA VIX",
-   "ltp": 14.26,
-   "chg_pts": -0.32,
-   "chg_pct": -2.19
+   "ltp": 14.28,
+   "chg_pts": -0.3,
+   "chg_pct": -2.06
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7361,
-   "chg_pts": 116,
-   "chg_pct": 1.6
+   "ltp": 7365,
+   "chg_pts": 120,
+   "chg_pct": 1.66
   },
   {
    "name": "GOLD",
-   "ltp": 126145,
-   "chg_pts": 1742,
-   "chg_pct": 1.4
+   "ltp": 126110,
+   "chg_pts": 1707,
+   "chg_pct": 1.37
   },
   {
    "name": "SILVER",
-   "ltp": 151954,
-   "chg_pts": 4376,
-   "chg_pct": 2.97
+   "ltp": 151873,
+   "chg_pts": 4295,
+   "chg_pct": 2.91
   }
  ],
+ "oc": {
+  "spot": 25628.8,
+  "expiry": "2026-12-22",
+  "res_strike": 27000.0,
+  "res_oi": 13669565,
+  "res_pct": 5.35,
+  "sup_strike": 25500.0,
+  "sup_oi": 10376795,
+  "sup_pct": 0.5,
+  "max_pain": 25700.0,
+  "mp_pct": 0.28,
+  "pcr": 0.682,
+  "suggests": "CALL side heavy - PUT bias"
+ },
  "charts": {
   "NIFTY": [
    {
@@ -521,8 +535,8 @@
     "time": 1797491160,
     "open": 25627.25,
     "high": 25630.5,
-    "low": 25624.05,
-    "close": 25626.85
+    "low": 25623.1,
+    "close": 25627.5
    }
   ]
  },
@@ -2540,13 +2554,11 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain/expirylist (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000026284657890>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": false,
+  "oc_ok": true,
   "tracker_running": true,
   "weekday": true
  }
