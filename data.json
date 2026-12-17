@@ -1,18 +1,62 @@
 {
- "updated": "2026-12-17 14:22:04",
+ "updated": "2026-12-17 14:23:23",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25646,
+   "chg_pts": -20.7,
+   "chg_pct": -0.08
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 63610.25,
+   "chg_pts": 359.3,
+   "chg_pct": 0.57
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 83567.03,
+   "chg_pts": 29.71,
+   "chg_pct": 0.04
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 14.12,
+   "chg_pts": -0.46,
+   "chg_pct": -3.16
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7357,
+   "chg_pts": 112,
+   "chg_pct": 1.55
+  },
+  {
+   "name": "GOLD",
+   "ltp": 126248,
+   "chg_pts": 1845,
+   "chg_pct": 1.48
+  },
+  {
+   "name": "SILVER",
+   "ltp": 152074,
+   "chg_pts": 4496,
+   "chg_pct": 3.05
+  }
+ ],
  "oc": {
-  "spot": 25644.2,
+  "spot": 25646.3,
   "expiry": "2026-12-22",
   "res_strike": 27000.0,
-  "res_oi": 14242345,
-  "res_pct": 5.29,
+  "res_oi": 14205620,
+  "res_pct": 5.28,
   "sup_strike": 25500.0,
-  "sup_oi": 10741445,
-  "sup_pct": 0.56,
+  "sup_oi": 10750025,
+  "sup_pct": 0.57,
   "max_pain": 25700.0,
-  "mp_pct": 0.22,
+  "mp_pct": 0.21,
   "pcr": 0.685,
   "suggests": "CALL side heavy - PUT bias"
  },
@@ -737,7 +781,7 @@
     "open": 25652.2,
     "high": 25653.15,
     "low": 25637.55,
-    "close": 25644.15
+    "close": 25646.6
    }
   ]
  },
@@ -2720,10 +2764,10 @@
    "spot_entry": 25657.1,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 139.4,
+   "exit_px": 141.6,
    "reason": "OPEN",
-   "pts": -6.65,
-   "rs": -432
+   "pts": -4.45,
+   "rs": -289
   },
   {
    "date": "2026-12-17",
@@ -2823,12 +2867,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000026284657390>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
