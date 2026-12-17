@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-17 14:45:44",
+ "updated": "2026-12-17 14:47:02",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25647.4,
-   "chg_pts": -19.3,
-   "chg_pct": -0.08
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63594.6,
-   "chg_pts": 343.65,
-   "chg_pct": 0.54
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 83584.81,
-   "chg_pts": 47.49,
-   "chg_pct": 0.06
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 14.21,
-   "chg_pts": -0.37,
-   "chg_pct": -2.54
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7386,
-   "chg_pts": 141,
-   "chg_pct": 1.95
-  },
-  {
-   "name": "GOLD",
-   "ltp": 126029,
-   "chg_pts": 1626,
-   "chg_pct": 1.31
-  },
-  {
-   "name": "SILVER",
-   "ltp": 151790,
-   "chg_pts": 4212,
-   "chg_pct": 2.85
-  }
- ],
  "oc": {
-  "spot": 25650.3,
+  "spot": 25649.8,
   "expiry": "2026-12-22",
   "res_strike": 27000.0,
-  "res_oi": 14247480,
+  "res_oi": 14249820,
   "res_pct": 5.26,
   "sup_strike": 25500.0,
-  "sup_oi": 10658115,
-  "sup_pct": 0.59,
+  "sup_oi": 10640240,
+  "sup_pct": 0.58,
   "max_pain": 25700.0,
-  "mp_pct": 0.19,
-  "pcr": 0.684,
+  "mp_pct": 0.2,
+  "pcr": 0.683,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -835,9 +791,9 @@
    {
     "time": 1797498900,
     "open": 25647.25,
-    "high": 25650.75,
+    "high": 25653.35,
     "low": 25643.8,
-    "close": 25650.55
+    "close": 25649.5
    }
   ]
  },
@@ -2820,10 +2776,10 @@
    "spot_entry": 25657.1,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": null,
+   "exit_px": 140.1,
    "reason": "OPEN",
-   "pts": null,
-   "rs": null
+   "pts": -5.95,
+   "rs": -387
   },
   {
    "date": "2026-12-17",
@@ -2923,10 +2879,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000026284657D90>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
