@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-17 15:02:45",
+ "updated": "2026-12-17 15:03:55",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "oc": {
-  "spot": 25629.5,
+  "spot": 25622.9,
   "expiry": "2026-12-22",
   "res_strike": 27000.0,
-  "res_oi": 14033435,
-  "res_pct": 5.35,
+  "res_oi": 14048450,
+  "res_pct": 5.37,
   "sup_strike": 25500.0,
-  "sup_oi": 9904830,
-  "sup_pct": 0.51,
+  "sup_oi": 9901775,
+  "sup_pct": 0.48,
   "max_pain": 25700.0,
-  "mp_pct": 0.27,
-  "pcr": 0.664,
+  "mp_pct": 0.3,
+  "pcr": 0.666,
   "suggests": "CALL side heavy - PUT bias"
  },
  "charts": {
@@ -828,16 +828,23 @@
     "open": 25615.6,
     "high": 25632.8,
     "low": 25611.8,
-    "close": 25629.45
+    "close": 25629.75
+   },
+   {
+    "time": 1797499980,
+    "open": 25627.9,
+    "high": 25629.6,
+    "low": 25621.65,
+    "close": 25624.75
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG UNWINDING",
-   "time": "15:00",
-   "d_price": "-18",
-   "d_oi": "-1625"
+   "cls": "SHORT COVERING",
+   "time": "15:03",
+   "d_price": "23",
+   "d_oi": "-4485"
   },
   "5": {
    "cls": "LONG UNWINDING",
@@ -858,24 +865,9 @@
    "d_oi": "-13910"
   }
  },
- "decision": "SHORT",
- "decision_score": -2,
+ "decision": "NEUTRAL",
+ "decision_score": 0,
  "signals": [
-  {
-   "time": "11:48",
-   "symbol": "NIFTY",
-   "tf_min": "3",
-   "open": "25649",
-   "close": "25645",
-   "oi_start": "12171575",
-   "oi_end": "12171770",
-   "d_price": "-4",
-   "d_oi": "195",
-   "classification": "SHORT BUILDUP",
-   "score": "-1",
-   "decision_score": "0",
-   "decision": "NEUTRAL"
-  },
   {
    "time": "11:50",
    "symbol": "NIFTY",
@@ -2660,6 +2652,21 @@
    "score": "-1",
    "decision_score": "-2",
    "decision": "SHORT"
+  },
+  {
+   "time": "15:03",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25672",
+   "close": "25695",
+   "oi_start": "12123735",
+   "oi_end": "12119250",
+   "d_price": "23",
+   "d_oi": "-4485",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
   }
  ],
  "trades": [
@@ -2915,7 +2922,7 @@
   "live_book": "v2"
  },
  "errors": [
-  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000026284657D90>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
  ],
  "checklist": {
   "within_window": true,
