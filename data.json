@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-18 11:20:00",
+ "updated": "2026-12-18 11:21:12",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25765.85,
-   "chg_pts": 105.6,
-   "chg_pct": 0.41
+   "ltp": 25762.45,
+   "chg_pts": 102.2,
+   "chg_pct": 0.4
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63869.9,
-   "chg_pts": 290.15,
-   "chg_pct": 0.46
+   "ltp": 63887.15,
+   "chg_pts": 307.4,
+   "chg_pct": 0.48
   },
   {
    "name": "SENSEX",
-   "ltp": 83883.78,
-   "chg_pts": 297.23,
-   "chg_pct": 0.36
+   "ltp": 83875.01,
+   "chg_pts": 288.46,
+   "chg_pct": 0.35
   },
   {
    "name": "INDIA VIX",
-   "ltp": 13.82,
-   "chg_pts": -0.34,
-   "chg_pct": -2.4
+   "ltp": 13.78,
+   "chg_pts": -0.38,
+   "chg_pct": -2.68
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7504,
-   "chg_pts": -1,
-   "chg_pct": -0.01
+   "ltp": 7502,
+   "chg_pts": -3,
+   "chg_pct": -0.04
   },
   {
    "name": "GOLD",
-   "ltp": 125883,
-   "chg_pts": -1190,
-   "chg_pct": -0.94
+   "ltp": 125851,
+   "chg_pts": -1222,
+   "chg_pct": -0.96
   },
   {
    "name": "SILVER",
-   "ltp": 150341,
-   "chg_pts": -2384,
-   "chg_pct": -1.56
+   "ltp": 150200,
+   "chg_pts": -2525,
+   "chg_pct": -1.65
   }
  ],
  "oc": {
-  "spot": 25765.8,
+  "spot": 25762.0,
   "expiry": "2026-12-22",
   "res_strike": 26000.0,
-  "res_oi": 16622645,
-  "res_pct": 0.91,
+  "res_oi": 16700645,
+  "res_pct": 0.92,
   "sup_strike": 25600.0,
-  "sup_oi": 15630420,
-  "sup_pct": 0.64,
+  "sup_oi": 15647840,
+  "sup_pct": 0.63,
   "max_pain": 25700.0,
-  "mp_pct": -0.26,
-  "pcr": 0.872,
+  "mp_pct": -0.24,
+  "pcr": 0.87,
   "suggests": "Balanced"
  },
  "charts": {
@@ -354,22 +354,29 @@
     "open": 25756.7,
     "high": 25769.65,
     "low": 25751.0,
-    "close": 25766.3
+    "close": 25760.0
+   },
+   {
+    "time": 1797573060,
+    "open": 25762.0,
+    "high": 25765.25,
+    "low": 25760.8,
+    "close": 25761.65
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG UNWINDING",
-   "time": "11:18",
-   "d_price": "-11.6",
-   "d_oi": "-4160"
+   "cls": "SHORT COVERING",
+   "time": "11:21",
+   "d_price": "5.6",
+   "d_oi": "-3575"
   },
   "5": {
    "cls": "SHORT COVERING",
-   "time": "11:15",
-   "d_price": "4",
-   "d_oi": "-3965"
+   "time": "11:20",
+   "d_price": "11",
+   "d_oi": "-8385"
   },
   "15": {
    "cls": "LONG BUILDUP",
@@ -384,8 +391,8 @@
    "d_oi": "15080"
   }
  },
- "decision": "LONG",
- "decision_score": 2,
+ "decision": "STRONG LONG",
+ "decision_score": 4,
  "signals": [
   {
    "time": "09:18",
@@ -1511,6 +1518,36 @@
    "score": "-1",
    "decision_score": "2",
    "decision": "LONG"
+  },
+  {
+   "time": "11:20",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25795",
+   "close": "25806",
+   "oi_start": "12124515",
+   "oi_end": "12116130",
+   "d_price": "11",
+   "d_oi": "-8385",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "11:21",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25783.4",
+   "close": "25789",
+   "oi_start": "12120355",
+   "oi_end": "12116780",
+   "d_price": "5.6",
+   "d_oi": "-3575",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "4",
+   "decision": "STRONG LONG"
   }
  ],
  "trades": [
@@ -1560,10 +1597,10 @@
    "spot_entry": 25762,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 117.95,
+   "exit_px": 114.8,
    "reason": "OPEN",
-   "pts": 3.3,
-   "rs": 214
+   "pts": 0.15,
+   "rs": 10
   },
   {
    "date": "2026-12-18",
@@ -1577,10 +1614,10 @@
    "spot_entry": 25762,
    "strat": "v2",
    "exit_t": null,
-   "exit_px": 117.95,
+   "exit_px": 114.8,
    "reason": "OPEN",
-   "pts": 3.3,
-   "rs": 214
+   "pts": 0.15,
+   "rs": 10
   },
   {
    "date": "2026-12-18",
@@ -1594,10 +1631,10 @@
    "spot_entry": 25762,
    "strat": "C",
    "exit_t": null,
-   "exit_px": 117.95,
+   "exit_px": 114.8,
    "reason": "OPEN",
-   "pts": 3.3,
-   "rs": 214
+   "pts": 0.15,
+   "rs": 10
   }
  ],
  "instrument": {
