@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-18 12:51:27",
+ "updated": "2026-12-18 12:52:39",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25730.7,
-   "chg_pts": 70.45,
+   "ltp": 25730.6,
+   "chg_pts": 70.35,
    "chg_pct": 0.27
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63722.7,
-   "chg_pts": 142.95,
-   "chg_pct": 0.22
+   "ltp": 63725.95,
+   "chg_pts": 146.2,
+   "chg_pct": 0.23
   },
   {
    "name": "SENSEX",
-   "ltp": 83737.26,
-   "chg_pts": 150.71,
-   "chg_pct": 0.18
+   "ltp": 83728.5,
+   "chg_pts": 141.95,
+   "chg_pct": 0.17
   },
   {
    "name": "INDIA VIX",
@@ -29,23 +29,37 @@
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7513,
-   "chg_pts": 8,
-   "chg_pct": 0.11
+   "ltp": 7515,
+   "chg_pts": 10,
+   "chg_pct": 0.13
   },
   {
    "name": "GOLD",
-   "ltp": 125871,
-   "chg_pts": -1202,
-   "chg_pct": -0.95
+   "ltp": 125910,
+   "chg_pts": -1163,
+   "chg_pct": -0.92
   },
   {
    "name": "SILVER",
-   "ltp": 150371,
-   "chg_pts": -2354,
+   "ltp": 150370,
+   "chg_pts": -2355,
    "chg_pct": -1.54
   }
  ],
+ "oc": {
+  "spot": 25730.7,
+  "expiry": "2026-12-22",
+  "res_strike": 26000.0,
+  "res_oi": 16726320,
+  "res_pct": 1.05,
+  "sup_strike": 25600.0,
+  "sup_oi": 14762865,
+  "sup_pct": 0.51,
+  "max_pain": 25700.0,
+  "mp_pct": -0.12,
+  "pcr": 0.878,
+  "suggests": "Balanced"
+ },
  "charts": {
   "NIFTY": [
    {
@@ -556,8 +570,8 @@
     "time": 1797578460,
     "open": 25726.35,
     "high": 25734.25,
-    "low": 25726.35,
-    "close": 25732.65
+    "low": 25725.1,
+    "close": 25729.7
    }
   ]
  },
@@ -2472,10 +2486,10 @@
    "spot_entry": 25738.6,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 96.3,
+   "exit_px": null,
    "reason": "OPEN",
-   "pts": 1.1,
-   "rs": 72
+   "pts": null,
+   "rs": null
   },
   {
    "date": "2026-12-18",
@@ -2575,13 +2589,11 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "oc: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/optionchain"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": false,
+  "oc_ok": true,
   "tracker_running": true,
   "weekday": true
  }
