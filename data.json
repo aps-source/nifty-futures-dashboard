@@ -1,124 +1,64 @@
 {
- "updated": "2026-12-18 09:36:00",
+ "updated": "2026-12-18 09:37:20",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25555.2,
-   "chg_pts": -105.05,
-   "chg_pct": -0.41
+   "ltp": 25547.5,
+   "chg_pts": -112.75,
+   "chg_pct": -0.44
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63338,
-   "chg_pts": -241.75,
-   "chg_pct": -0.38
+   "ltp": 63309.55,
+   "chg_pts": -270.2,
+   "chg_pct": -0.42
   },
   {
    "name": "SENSEX",
-   "ltp": 83212.31,
-   "chg_pts": -374.24,
-   "chg_pct": -0.45
+   "ltp": 83178.35,
+   "chg_pts": -408.2,
+   "chg_pct": -0.49
   },
   {
    "name": "INDIA VIX",
-   "ltp": 14.35,
-   "chg_pts": 0.19,
-   "chg_pct": 1.34
+   "ltp": 14.37,
+   "chg_pts": 0.21,
+   "chg_pct": 1.48
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7504,
-   "chg_pts": -1,
-   "chg_pct": -0.01
+   "ltp": 7503,
+   "chg_pts": -2,
+   "chg_pct": -0.03
   },
   {
    "name": "GOLD",
-   "ltp": 125765,
-   "chg_pts": -1308,
-   "chg_pct": -1.03
+   "ltp": 125849,
+   "chg_pts": -1224,
+   "chg_pct": -0.96
   },
   {
    "name": "SILVER",
-   "ltp": 150225,
-   "chg_pts": -2500,
-   "chg_pct": -1.64
+   "ltp": 150349,
+   "chg_pts": -2376,
+   "chg_pct": -1.56
   }
  ],
  "oc": {
-  "spot": 25554.8,
+  "spot": 25546.5,
   "expiry": "2026-12-22",
   "res_strike": 26000.0,
-  "res_oi": 17510870,
-  "res_pct": 1.74,
+  "res_oi": 17532060,
+  "res_pct": 1.78,
   "sup_strike": 25600.0,
-  "sup_oi": 11993475,
-  "sup_pct": -0.18,
+  "sup_oi": 11996985,
+  "sup_pct": -0.21,
   "max_pain": 25600.0,
-  "mp_pct": 0.18,
-  "pcr": 0.633,
+  "mp_pct": 0.21,
+  "pcr": 0.631,
   "suggests": "CALL side heavy - PUT bias"
- },
- "charts": {
-  "NIFTY": [
-   {
-    "time": 1797565500,
-    "open": 25709.6,
-    "high": 25716.7,
-    "low": 25565.75,
-    "close": 25566.75
-   },
-   {
-    "time": 1797565680,
-    "open": 25569.8,
-    "high": 25603.2,
-    "low": 25564.15,
-    "close": 25578.65
-   },
-   {
-    "time": 1797565860,
-    "open": 25578.5,
-    "high": 25585.4,
-    "low": 25564.6,
-    "close": 25569.15
-   },
-   {
-    "time": 1797566040,
-    "open": 25571.8,
-    "high": 25577.15,
-    "low": 25559.0,
-    "close": 25568.5
-   },
-   {
-    "time": 1797566220,
-    "open": 25571.3,
-    "high": 25598.85,
-    "low": 25568.55,
-    "close": 25591.05
-   },
-   {
-    "time": 1797566400,
-    "open": 25592.35,
-    "high": 25594.95,
-    "low": 25570.9,
-    "close": 25587.35
-   },
-   {
-    "time": 1797566580,
-    "open": 25588.9,
-    "high": 25589.0,
-    "low": 25555.5,
-    "close": 25557.05
-   },
-   {
-    "time": 1797566760,
-    "open": 25558.0,
-    "high": 25559.35,
-    "low": 25552.0,
-    "close": 25554.45
-   }
-  ]
  },
  "mtf": {
   "3": {
@@ -337,10 +277,10 @@
    "spot_entry": 25555.2,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 130.8,
+   "exit_px": 134.85,
    "reason": "OPEN",
-   "pts": 0.0,
-   "rs": 0
+   "pts": 4.05,
+   "rs": 263
   }
  ],
  "instrument": {
@@ -372,7 +312,9 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "charts: 429 Client Error:  for url: https://api.dhan.co/v2/charts/intraday"
+ ],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
