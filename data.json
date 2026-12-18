@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-18 09:28:58",
+ "updated": "2026-12-18 09:30:11",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25592.15,
-   "chg_pts": -68.1,
-   "chg_pct": -0.27
+   "ltp": 25593.6,
+   "chg_pts": -66.65,
+   "chg_pct": -0.26
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63391.05,
-   "chg_pts": -188.7,
-   "chg_pct": -0.3
+   "ltp": 63362.35,
+   "chg_pts": -217.4,
+   "chg_pct": -0.34
   },
   {
    "name": "SENSEX",
-   "ltp": 83334.59,
-   "chg_pts": -251.96,
-   "chg_pct": -0.3
+   "ltp": 83328.57,
+   "chg_pts": -257.98,
+   "chg_pct": -0.31
   },
   {
    "name": "INDIA VIX",
@@ -29,53 +29,105 @@
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7502,
-   "chg_pts": -3,
-   "chg_pct": -0.04
+   "ltp": 7501,
+   "chg_pts": -4,
+   "chg_pct": -0.05
   },
   {
    "name": "GOLD",
-   "ltp": 125920,
-   "chg_pts": -1153,
-   "chg_pct": -0.91
+   "ltp": 125944,
+   "chg_pts": -1129,
+   "chg_pct": -0.89
   },
   {
    "name": "SILVER",
-   "ltp": 150447,
-   "chg_pts": -2278,
-   "chg_pct": -1.49
+   "ltp": 150469,
+   "chg_pts": -2256,
+   "chg_pct": -1.48
   }
  ],
  "oc": {
-  "spot": 25593,
+  "spot": 25587.4,
   "expiry": "2026-12-22",
   "res_strike": 26000.0,
-  "res_oi": 17093050,
-  "res_pct": 1.59,
+  "res_oi": 17182555,
+  "res_pct": 1.61,
   "sup_strike": 25600.0,
-  "sup_oi": 10288395,
-  "sup_pct": -0.03,
-  "max_pain": 25650.0,
-  "mp_pct": 0.22,
-  "pcr": 0.622,
+  "sup_oi": 11079315,
+  "sup_pct": -0.05,
+  "max_pain": 25600.0,
+  "mp_pct": 0.05,
+  "pcr": 0.629,
   "suggests": "CALL side heavy - PUT bias"
+ },
+ "charts": {
+  "NIFTY": [
+   {
+    "time": 1797565500,
+    "open": 25709.6,
+    "high": 25716.7,
+    "low": 25565.75,
+    "close": 25566.75
+   },
+   {
+    "time": 1797565680,
+    "open": 25569.8,
+    "high": 25603.2,
+    "low": 25564.15,
+    "close": 25578.65
+   },
+   {
+    "time": 1797565860,
+    "open": 25578.5,
+    "high": 25585.4,
+    "low": 25564.6,
+    "close": 25569.15
+   },
+   {
+    "time": 1797566040,
+    "open": 25571.8,
+    "high": 25577.15,
+    "low": 25559.0,
+    "close": 25568.5
+   },
+   {
+    "time": 1797566220,
+    "open": 25571.3,
+    "high": 25598.85,
+    "low": 25568.55,
+    "close": 25591.05
+   },
+   {
+    "time": 1797566400,
+    "open": 25592.35,
+    "high": 25594.95,
+    "low": 25586.9,
+    "close": 25589.05
+   }
+  ]
  },
  "mtf": {
   "3": {
-   "cls": "SHORT BUILDUP",
-   "time": "09:27",
-   "d_price": "-6",
-   "d_oi": "8450"
+   "cls": "LONG BUILDUP",
+   "time": "09:30",
+   "d_price": "19",
+   "d_oi": "6175"
   },
   "5": {
+   "cls": "LONG BUILDUP",
+   "time": "09:30",
+   "d_price": "15.1",
+   "d_oi": "14625"
+  },
+  "15": {
    "cls": "SHORT BUILDUP",
-   "time": "09:25",
-   "d_price": "-25.5",
-   "d_oi": "27625"
+   "time": "09:30",
+   "d_price": "-65",
+   "d_oi": "60775"
   }
  },
- "decision": "SHORT",
- "decision_score": -2,
+ "decision": "LONG",
+ "decision_score": 1,
  "signals": [
   {
    "time": "09:18",
@@ -166,6 +218,51 @@
    "score": "-1",
    "decision_score": "-2",
    "decision": "SHORT"
+  },
+  {
+   "time": "09:30",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25616",
+   "close": "25635",
+   "oi_start": "12092795",
+   "oi_end": "12098970",
+   "d_price": "19",
+   "d_oi": "6175",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "0",
+   "decision": "NEUTRAL"
+  },
+  {
+   "time": "09:30",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25619.9",
+   "close": "25635",
+   "oi_start": "12084345",
+   "oi_end": "12098970",
+   "d_price": "15.1",
+   "d_oi": "14625",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "09:30",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "25700",
+   "close": "25635",
+   "oi_start": "12038195",
+   "oi_end": "12098970",
+   "d_price": "-65",
+   "d_oi": "60775",
+   "classification": "SHORT BUILDUP",
+   "score": "-1",
+   "decision_score": "1",
+   "decision": "LONG"
   }
  ],
  "trades": [],
@@ -198,9 +295,7 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "charts: 429 Client Error:  for url: https://api.dhan.co/v2/charts/intraday"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
