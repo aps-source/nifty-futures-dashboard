@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-18 12:29:40",
+ "updated": "2026-12-18 12:30:59",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25747.6,
-   "chg_pts": 87.35,
+   "ltp": 25747.75,
+   "chg_pts": 87.5,
    "chg_pct": 0.34
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63783.3,
-   "chg_pts": 203.55,
-   "chg_pct": 0.32
+   "ltp": 63773.5,
+   "chg_pts": 193.75,
+   "chg_pct": 0.3
   },
   {
    "name": "SENSEX",
-   "ltp": 83794.11,
-   "chg_pts": 207.56,
-   "chg_pct": 0.25
+   "ltp": 83812.1,
+   "chg_pts": 225.55,
+   "chg_pct": 0.27
   },
   {
    "name": "INDIA VIX",
-   "ltp": 13.64,
-   "chg_pts": -0.52,
-   "chg_pct": -3.67
+   "ltp": 13.66,
+   "chg_pts": -0.5,
+   "chg_pct": -3.53
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7500,
-   "chg_pts": -5,
-   "chg_pct": -0.07
+   "ltp": 7491,
+   "chg_pts": -14,
+   "chg_pct": -0.19
   },
   {
    "name": "GOLD",
-   "ltp": 125959,
-   "chg_pts": -1114,
-   "chg_pct": -0.88
+   "ltp": 125923,
+   "chg_pts": -1150,
+   "chg_pct": -0.9
   },
   {
    "name": "SILVER",
-   "ltp": 150390,
-   "chg_pts": -2335,
-   "chg_pct": -1.53
+   "ltp": 150353,
+   "chg_pts": -2372,
+   "chg_pct": -1.55
   }
  ],
  "oc": {
-  "spot": 25747.2,
+  "spot": 25747.5,
   "expiry": "2026-12-22",
   "res_strike": 26000.0,
-  "res_oi": 17027010,
+  "res_oi": 17057820,
   "res_pct": 0.98,
   "sup_strike": 25600.0,
-  "sup_oi": 14445080,
+  "sup_oi": 14435980,
   "sup_pct": 0.57,
   "max_pain": 25700.0,
   "mp_pct": -0.18,
-  "pcr": 0.851,
+  "pcr": 0.852,
   "suggests": "Balanced"
  },
  "charts": {
@@ -513,30 +513,37 @@
    {
     "time": 1797577020,
     "open": 25746.7,
-    "high": 25748.55,
+    "high": 25749.6,
     "low": 25734.4,
-    "close": 25747.25
+    "close": 25749.6
+   },
+   {
+    "time": 1797577200,
+    "open": 25749.3,
+    "high": 25751.75,
+    "low": 25746.1,
+    "close": 25747.55
    }
   ]
  },
  "mtf": {
   "3": {
    "cls": "SHORT COVERING",
-   "time": "12:27",
-   "d_price": "12.2",
-   "d_oi": "-650"
+   "time": "12:30",
+   "d_price": "9",
+   "d_oi": "-390"
   },
   "5": {
-   "cls": "SHORT COVERING",
-   "time": "12:25",
-   "d_price": "13.2",
-   "d_oi": "-2795"
+   "cls": "LONG BUILDUP",
+   "time": "12:30",
+   "d_price": "8",
+   "d_oi": "260"
   },
   "15": {
-   "cls": "LONG BUILDUP",
-   "time": "12:15",
-   "d_price": "7.1",
-   "d_oi": "4030"
+   "cls": "SHORT COVERING",
+   "time": "12:30",
+   "d_price": "26",
+   "d_oi": "-2925"
   },
   "60": {
    "cls": "LONG UNWINDING",
@@ -2302,6 +2309,51 @@
    "score": "1",
    "decision_score": "2",
    "decision": "LONG"
+  },
+  {
+   "time": "12:30",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25781",
+   "close": "25790",
+   "oi_start": "12079535",
+   "oi_end": "12079145",
+   "d_price": "9",
+   "d_oi": "-390",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "12:30",
+   "symbol": "NIFTY",
+   "tf_min": "5",
+   "open": "25782",
+   "close": "25790",
+   "oi_start": "12078885",
+   "oi_end": "12079145",
+   "d_price": "8",
+   "d_oi": "260",
+   "classification": "LONG BUILDUP",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
+  },
+  {
+   "time": "12:30",
+   "symbol": "NIFTY",
+   "tf_min": "15",
+   "open": "25764",
+   "close": "25790",
+   "oi_start": "12082070",
+   "oi_end": "12079145",
+   "d_price": "26",
+   "d_oi": "-2925",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "2",
+   "decision": "LONG"
   }
  ],
  "trades": [
@@ -2368,10 +2420,10 @@
    "spot_entry": 25776.3,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": null,
+   "exit_px": 105.25,
    "reason": "OPEN",
-   "pts": null,
-   "rs": null
+   "pts": -14.2,
+   "rs": -923
   },
   {
    "date": "2026-12-18",
@@ -2436,10 +2488,10 @@
    "spot_entry": 25776.3,
    "strat": "C",
    "exit_t": null,
-   "exit_px": 104.2,
+   "exit_px": 105.25,
    "reason": "OPEN",
-   "pts": -15.25,
-   "rs": -991
+   "pts": -14.2,
+   "rs": -923
   }
  ],
  "instrument": {
