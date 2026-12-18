@@ -1,27 +1,166 @@
 {
- "updated": "2026-12-18 09:50:48",
+ "updated": "2026-12-18 09:52:09",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
+ "indices": [
+  {
+   "name": "NIFTY",
+   "ltp": 25624.25,
+   "chg_pts": -36.0,
+   "chg_pct": -0.14
+  },
+  {
+   "name": "BANKNIFTY",
+   "ltp": 63368.1,
+   "chg_pts": -211.65,
+   "chg_pct": -0.33
+  },
+  {
+   "name": "SENSEX",
+   "ltp": 83403.62,
+   "chg_pts": -182.93,
+   "chg_pct": -0.22
+  },
+  {
+   "name": "INDIA VIX",
+   "ltp": 14.11,
+   "chg_pts": -0.05,
+   "chg_pct": -0.35
+  },
+  {
+   "name": "CRUDEOIL",
+   "ltp": 7492,
+   "chg_pts": -13,
+   "chg_pct": -0.17
+  },
+  {
+   "name": "GOLD",
+   "ltp": 125815,
+   "chg_pts": -1258,
+   "chg_pct": -0.99
+  },
+  {
+   "name": "SILVER",
+   "ltp": 150330,
+   "chg_pts": -2395,
+   "chg_pct": -1.57
+  }
+ ],
  "oc": {
-  "spot": 25627.5,
+  "spot": 25623.5,
   "expiry": "2026-12-22",
   "res_strike": 26000.0,
-  "res_oi": 18250700,
-  "res_pct": 1.45,
+  "res_oi": 18274035,
+  "res_pct": 1.47,
   "sup_strike": 25600.0,
-  "sup_oi": 12130430,
-  "sup_pct": 0.11,
+  "sup_oi": 12386660,
+  "sup_pct": 0.09,
   "max_pain": 25600.0,
-  "mp_pct": -0.11,
-  "pcr": 0.637,
+  "mp_pct": -0.09,
+  "pcr": 0.644,
   "suggests": "CALL side heavy - PUT bias"
+ },
+ "charts": {
+  "NIFTY": [
+   {
+    "time": 1797565500,
+    "open": 25709.6,
+    "high": 25716.7,
+    "low": 25565.75,
+    "close": 25566.75
+   },
+   {
+    "time": 1797565680,
+    "open": 25569.8,
+    "high": 25603.2,
+    "low": 25564.15,
+    "close": 25578.65
+   },
+   {
+    "time": 1797565860,
+    "open": 25578.5,
+    "high": 25585.4,
+    "low": 25564.6,
+    "close": 25569.15
+   },
+   {
+    "time": 1797566040,
+    "open": 25571.8,
+    "high": 25577.15,
+    "low": 25559.0,
+    "close": 25568.5
+   },
+   {
+    "time": 1797566220,
+    "open": 25571.3,
+    "high": 25598.85,
+    "low": 25568.55,
+    "close": 25591.05
+   },
+   {
+    "time": 1797566400,
+    "open": 25592.35,
+    "high": 25594.95,
+    "low": 25570.9,
+    "close": 25587.35
+   },
+   {
+    "time": 1797566580,
+    "open": 25588.9,
+    "high": 25589.0,
+    "low": 25555.5,
+    "close": 25557.05
+   },
+   {
+    "time": 1797566760,
+    "open": 25558.0,
+    "high": 25559.35,
+    "low": 25543.3,
+    "close": 25554.65
+   },
+   {
+    "time": 1797566940,
+    "open": 25556.45,
+    "high": 25583.75,
+    "low": 25551.6,
+    "close": 25571.45
+   },
+   {
+    "time": 1797567120,
+    "open": 25572.45,
+    "high": 25574.15,
+    "low": 25559.8,
+    "close": 25561.1
+   },
+   {
+    "time": 1797567300,
+    "open": 25562.0,
+    "high": 25598.75,
+    "low": 25559.25,
+    "close": 25598.75
+   },
+   {
+    "time": 1797567480,
+    "open": 25600.6,
+    "high": 25632.15,
+    "low": 25599.1,
+    "close": 25625.95
+   },
+   {
+    "time": 1797567660,
+    "open": 25626.0,
+    "high": 25628.25,
+    "low": 25617.3,
+    "close": 25623.45
+   }
+  ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG BUILDUP",
-   "time": "09:48",
-   "d_price": "44",
-   "d_oi": "1560"
+   "cls": "SHORT COVERING",
+   "time": "09:51",
+   "d_price": "7.4",
+   "d_oi": "-9165"
   },
   "5": {
    "cls": "SHORT COVERING",
@@ -338,6 +477,21 @@
    "score": "1",
    "decision_score": "1",
    "decision": "LONG"
+  },
+  {
+   "time": "09:51",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25645",
+   "close": "25652.4",
+   "oi_start": "12135955",
+   "oi_end": "12126790",
+   "d_price": "7.4",
+   "d_oi": "-9165",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "1",
+   "decision": "LONG"
   }
  ],
  "trades": [
@@ -388,13 +542,10 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote",
-  "charts: 429 Client Error:  for url: https://api.dhan.co/v2/charts/intraday"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
-  "quotes_ok": false,
+  "quotes_ok": true,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
