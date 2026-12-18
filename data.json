@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 09:09:25",
+ "updated": "2026-12-18 09:11:08",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
@@ -17,9 +17,9 @@
   },
   {
    "name": "SENSEX",
-   "ltp": 83705.74,
-   "chg_pts": 119.19,
-   "chg_pct": 0.14
+   "ltp": 83694.27,
+   "chg_pts": 107.72,
+   "chg_pct": 0.13
   },
   {
    "name": "INDIA VIX",
@@ -29,23 +29,40 @@
   },
   {
    "name": "CRUDEOIL",
-   "ltp": 7490,
-   "chg_pts": -15,
-   "chg_pct": -0.2
+   "ltp": 7493,
+   "chg_pts": -12,
+   "chg_pct": -0.16
   },
   {
    "name": "GOLD",
-   "ltp": 125935,
-   "chg_pts": -1138,
-   "chg_pct": -0.9
+   "ltp": 125802,
+   "chg_pts": -1271,
+   "chg_pct": -1.0
   },
   {
    "name": "SILVER",
-   "ltp": 150620,
-   "chg_pts": -2105,
-   "chg_pct": -1.38
+   "ltp": 150576,
+   "chg_pts": -2149,
+   "chg_pct": -1.41
   }
  ],
+ "oc": {
+  "spot": 25709.6,
+  "expiry": "2026-12-22",
+  "res_strike": 27000.0,
+  "res_oi": 13949065,
+  "res_pct": 5.02,
+  "sup_strike": 25500.0,
+  "sup_oi": 8437455,
+  "sup_pct": 0.82,
+  "max_pain": 25700.0,
+  "mp_pct": -0.04,
+  "pcr": 0.685,
+  "suggests": "CALL side heavy - PUT bias"
+ },
+ "charts": {
+  "NIFTY": []
+ },
  "mtf": {},
  "decision": null,
  "decision_score": null,
@@ -80,14 +97,11 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [
-  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002A7E2B51A90>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))",
-  "charts: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/charts/intraday (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002A7E2B51D10>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
- ],
+ "errors": [],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": false,
+  "oc_ok": true,
   "tracker_running": false,
   "weekday": true
  }
