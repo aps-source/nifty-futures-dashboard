@@ -1,51 +1,7 @@
 {
- "updated": "2026-12-18 15:34:04",
+ "updated": "2026-12-18 15:35:22",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25808.05,
-   "chg_pts": 147.8,
-   "chg_pct": 0.58
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63981.4,
-   "chg_pts": 401.65,
-   "chg_pct": 0.63
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 83956.3,
-   "chg_pts": 805.16,
-   "chg_pct": 0.97
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 13.4,
-   "chg_pts": -0.76,
-   "chg_pct": -5.37
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7460,
-   "chg_pts": -45,
-   "chg_pct": -0.6
-  },
-  {
-   "name": "GOLD",
-   "ltp": 125350,
-   "chg_pts": -1723,
-   "chg_pct": -1.36
-  },
-  {
-   "name": "SILVER",
-   "ltp": 149965,
-   "chg_pts": -2760,
-   "chg_pct": -1.81
-  }
- ],
  "charts": {
   "NIFTY": [
    {
@@ -2981,11 +2937,12 @@
   "live_book": "v2"
  },
  "errors": [
-  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002A783F0D6D0>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002A783F0D6D0>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))",
+  "oc: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/optionchain"
  ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": false,
   "tracker_running": true,
   "weekday": true
