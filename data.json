@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-18 10:06:20",
+ "updated": "2026-12-18 10:07:28",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25637.35,
-   "chg_pts": -22.9,
-   "chg_pct": -0.09
+   "ltp": 25639.7,
+   "chg_pts": -20.55,
+   "chg_pct": -0.08
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63410.95,
-   "chg_pts": -168.8,
-   "chg_pct": -0.27
+   "ltp": 63428.8,
+   "chg_pts": -150.95,
+   "chg_pct": -0.24
   },
   {
    "name": "SENSEX",
-   "ltp": 83443.84,
-   "chg_pts": -142.71,
-   "chg_pct": -0.17
+   "ltp": 83450.78,
+   "chg_pts": -135.77,
+   "chg_pct": -0.16
   },
   {
    "name": "INDIA VIX",
@@ -35,31 +35,17 @@
   },
   {
    "name": "GOLD",
-   "ltp": 125704,
-   "chg_pts": -1369,
-   "chg_pct": -1.08
+   "ltp": 125665,
+   "chg_pts": -1408,
+   "chg_pct": -1.11
   },
   {
    "name": "SILVER",
-   "ltp": 150120,
-   "chg_pts": -2605,
-   "chg_pct": -1.71
+   "ltp": 150080,
+   "chg_pts": -2645,
+   "chg_pct": -1.73
   }
  ],
- "oc": {
-  "spot": 25638.0,
-  "expiry": "2026-12-22",
-  "res_strike": 26000.0,
-  "res_oi": 18485805,
-  "res_pct": 1.41,
-  "sup_strike": 25600.0,
-  "sup_oi": 14146925,
-  "sup_pct": 0.15,
-  "max_pain": 25650.0,
-  "mp_pct": 0.05,
-  "pcr": 0.659,
-  "suggests": "CALL side heavy - PUT bias"
- },
  "charts": {
   "NIFTY": [
    {
@@ -184,9 +170,9 @@
    {
     "time": 1797568560,
     "open": 25635.4,
-    "high": 25638.15,
+    "high": 25644.15,
     "low": 25632.4,
-    "close": 25637.95
+    "close": 25641.7
    }
   ]
  },
@@ -712,11 +698,13 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "oc: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/optionchain"
+ ],
  "checklist": {
   "within_window": true,
   "quotes_ok": true,
-  "oc_ok": true,
+  "oc_ok": false,
   "tracker_running": true,
   "weekday": true
  }
