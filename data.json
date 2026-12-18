@@ -1,63 +1,19 @@
 {
- "updated": "2026-12-18 13:55:24",
+ "updated": "2026-12-18 13:56:35",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
- "indices": [
-  {
-   "name": "NIFTY",
-   "ltp": 25763.65,
-   "chg_pts": 103.4,
-   "chg_pct": 0.4
-  },
-  {
-   "name": "BANKNIFTY",
-   "ltp": 63895.1,
-   "chg_pts": 315.35,
-   "chg_pct": 0.5
-  },
-  {
-   "name": "SENSEX",
-   "ltp": 83816.37,
-   "chg_pts": 229.82,
-   "chg_pct": 0.27
-  },
-  {
-   "name": "INDIA VIX",
-   "ltp": 13.61,
-   "chg_pts": -0.55,
-   "chg_pct": -3.88
-  },
-  {
-   "name": "CRUDEOIL",
-   "ltp": 7464,
-   "chg_pts": -41,
-   "chg_pct": -0.55
-  },
-  {
-   "name": "GOLD",
-   "ltp": 125893,
-   "chg_pts": -1180,
-   "chg_pct": -0.93
-  },
-  {
-   "name": "SILVER",
-   "ltp": 150458,
-   "chg_pts": -2267,
-   "chg_pct": -1.48
-  }
- ],
  "oc": {
-  "spot": 25767.0,
+  "spot": 25762.5,
   "expiry": "2026-12-22",
   "res_strike": 26000.0,
-  "res_oi": 16928535,
-  "res_pct": 0.9,
+  "res_oi": 16719235,
+  "res_pct": 0.92,
   "sup_strike": 25600.0,
-  "sup_oi": 14882205,
-  "sup_pct": 0.65,
+  "sup_oi": 14896115,
+  "sup_pct": 0.63,
   "max_pain": 25750.0,
-  "mp_pct": -0.07,
-  "pcr": 0.89,
+  "mp_pct": -0.05,
+  "pcr": 0.897,
   "suggests": "Balanced"
  },
  "charts": {
@@ -718,7 +674,7 @@
     "open": 25761.85,
     "high": 25767.4,
     "low": 25759.2,
-    "close": 25767.05
+    "close": 25762.2
    }
   ]
  },
@@ -2667,10 +2623,10 @@
    "spot_entry": 25763.3,
    "strat": "v1",
    "exit_t": null,
-   "exit_px": 109.15,
+   "exit_px": 106.25,
    "reason": "OPEN",
-   "pts": 0.35,
-   "rs": 23
+   "pts": -2.55,
+   "rs": -166
   },
   {
    "date": "2026-12-18",
@@ -2770,10 +2726,12 @@
   "telegram": true,
   "live_book": "v2"
  },
- "errors": [],
+ "errors": [
+  "quotes: 429 Client Error: Too Many Requests for url: https://api.dhan.co/v2/marketfeed/quote"
+ ],
  "checklist": {
   "within_window": true,
-  "quotes_ok": true,
+  "quotes_ok": false,
   "oc_ok": true,
   "tracker_running": true,
   "weekday": true
