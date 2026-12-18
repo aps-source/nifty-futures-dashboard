@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-18 11:47:39",
+ "updated": "2026-12-18 11:48:49",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "indices": [
   {
    "name": "NIFTY",
-   "ltp": 25781.9,
-   "chg_pts": 121.65,
-   "chg_pct": 0.47
+   "ltp": 25776.3,
+   "chg_pts": 116.05,
+   "chg_pct": 0.45
   },
   {
    "name": "BANKNIFTY",
-   "ltp": 63936.45,
-   "chg_pts": 356.7,
-   "chg_pct": 0.56
+   "ltp": 63925.25,
+   "chg_pts": 345.5,
+   "chg_pct": 0.54
   },
   {
    "name": "SENSEX",
-   "ltp": 83948.47,
-   "chg_pts": 361.92,
-   "chg_pct": 0.43
+   "ltp": 83928.58,
+   "chg_pts": 342.03,
+   "chg_pct": 0.41
   },
   {
    "name": "INDIA VIX",
-   "ltp": 13.68,
-   "chg_pts": -0.48,
-   "chg_pct": -3.39
+   "ltp": 13.71,
+   "chg_pts": -0.45,
+   "chg_pct": -3.18
   },
   {
    "name": "CRUDEOIL",
@@ -35,29 +35,29 @@
   },
   {
    "name": "GOLD",
-   "ltp": 126187,
-   "chg_pts": -886,
-   "chg_pct": -0.7
+   "ltp": 126134,
+   "chg_pts": -939,
+   "chg_pct": -0.74
   },
   {
    "name": "SILVER",
-   "ltp": 150848,
-   "chg_pts": -1877,
-   "chg_pct": -1.23
+   "ltp": 150775,
+   "chg_pts": -1950,
+   "chg_pct": -1.28
   }
  ],
  "oc": {
-  "spot": 25781.3,
+  "spot": 25776.0,
   "expiry": "2026-12-22",
   "res_strike": 26000.0,
-  "res_oi": 16793985,
-  "res_pct": 0.85,
+  "res_oi": 16846245,
+  "res_pct": 0.87,
   "sup_strike": 25600.0,
-  "sup_oi": 16598985,
-  "sup_pct": 0.7,
+  "sup_oi": 16561545,
+  "sup_pct": 0.68,
   "max_pain": 25750.0,
-  "mp_pct": -0.12,
-  "pcr": 0.904,
+  "mp_pct": -0.1,
+  "pcr": 0.908,
   "suggests": "Balanced"
  },
  "charts": {
@@ -417,16 +417,23 @@
     "open": 25765.45,
     "high": 25785.55,
     "low": 25765.45,
-    "close": 25781.7
+    "close": 25777.6
+   },
+   {
+    "time": 1797574680,
+    "open": 25777.6,
+    "high": 25782.3,
+    "low": 25774.85,
+    "close": 25776.85
    }
   ]
  },
  "mtf": {
   "3": {
-   "cls": "LONG UNWINDING",
-   "time": "11:45",
-   "d_price": "-2.6",
-   "d_oi": "-390"
+   "cls": "SHORT COVERING",
+   "time": "11:48",
+   "d_price": "13.4",
+   "d_oi": "-13520"
   },
   "5": {
    "cls": "LONG BUILDUP",
@@ -447,8 +454,8 @@
    "d_oi": "15080"
   }
  },
- "decision": "LONG",
- "decision_score": 2,
+ "decision": "STRONG LONG",
+ "decision_score": 4,
  "signals": [
   {
    "time": "09:18",
@@ -1829,6 +1836,21 @@
    "score": "1",
    "decision_score": "2",
    "decision": "LONG"
+  },
+  {
+   "time": "11:48",
+   "symbol": "NIFTY",
+   "tf_min": "3",
+   "open": "25806.4",
+   "close": "25819.8",
+   "oi_start": "12091105",
+   "oi_end": "12077585",
+   "d_price": "13.4",
+   "d_oi": "-13520",
+   "classification": "SHORT COVERING",
+   "score": "1",
+   "decision_score": "4",
+   "decision": "STRONG LONG"
   }
  ],
  "trades": [
@@ -1889,6 +1911,23 @@
    "side": "LONG",
    "opt_type": "CE",
    "strike": 25800,
+   "entry_t": "11:48",
+   "entry_px": 119.45,
+   "score": 4,
+   "spot_entry": 25776.3,
+   "strat": "v1",
+   "exit_t": null,
+   "exit_px": 119.45,
+   "reason": "OPEN",
+   "pts": 0.0,
+   "rs": 0
+  },
+  {
+   "date": "2026-12-18",
+   "expiry": "2026-12-22",
+   "side": "LONG",
+   "opt_type": "CE",
+   "strike": 25800,
    "entry_t": "11:15",
    "entry_px": 114.65,
    "score": 3,
@@ -1912,10 +1951,10 @@
    "spot_entry": 25772.15,
    "strat": "v2",
    "exit_t": null,
-   "exit_px": 122.4,
+   "exit_px": 119.45,
    "reason": "OPEN",
-   "pts": 2.35,
-   "rs": 153
+   "pts": -0.6,
+   "rs": -39
   },
   {
    "date": "2026-12-18",
@@ -1933,6 +1972,23 @@
    "pts": -4.15,
    "rs": -420,
    "strat": "C"
+  },
+  {
+   "date": "2026-12-18",
+   "expiry": "2026-12-22",
+   "side": "LONG",
+   "opt_type": "CE",
+   "strike": 25800,
+   "entry_t": "11:48",
+   "entry_px": 119.45,
+   "score": 4,
+   "spot_entry": 25776.3,
+   "strat": "C",
+   "exit_t": null,
+   "exit_px": 119.45,
+   "reason": "OPEN",
+   "pts": 0.0,
+   "rs": 0
   }
  ],
  "instrument": {
@@ -1943,7 +1999,7 @@
   "books": {
    "v1": {
     "desc": "3/5/15/60m, enter at |score|>=3",
-    "open": false,
+    "open": true,
     "total_trades": 171,
     "total_rs": -32130
    },
@@ -1955,7 +2011,7 @@
    },
    "C": {
     "desc": "3/5/15/60m all 4 agree, 15-min wait after exit, max 2/day",
-    "open": false,
+    "open": true,
     "total_trades": 35,
     "total_rs": -14885
    }
