@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 14:50:05",
+ "updated": "2026-12-21 14:51:23",
  "run_window": "08:59-15:40",
  "project": "Project Nifty Futures",
  "mtf": {},
@@ -37,9 +37,9 @@
   "live_book": "v2"
  },
  "errors": [
-  "quotes: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/marketfeed/quote (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001A422BC0CD0>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))",
-  "oc: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/optionchain/expirylist (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001A422BC1310>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))",
-  "charts: HTTPSConnectionPool(host='api.dhan.co', port=443): Max retries exceeded with url: /v2/charts/intraday (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001A422BC1450>: Failed to resolve 'api.dhan.co' ([Errno 11001] getaddrinfo failed)\"))"
+  "quotes: 401 Client Error: Unauthorized for url: https://api.dhan.co/v2/marketfeed/quote",
+  "oc: 401 Client Error: Unauthorized for url: https://api.dhan.co/v2/optionchain/expirylist",
+  "charts: 401 Client Error:  for url: https://api.dhan.co/v2/charts/intraday"
  ],
  "checklist": {
   "within_window": true,
